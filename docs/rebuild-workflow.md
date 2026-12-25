@@ -47,15 +47,19 @@ shelved Rattly Tractor ~$26. Rules that would have halved it:
 | # | Rule | Saves |
 |---|---|---|
 | C1 | **Never let an image node run 4 options when you need 1–2.** `run_flow_nodes` always makes 4. For stills and any reference work use `creative_generate_in_flow` with `generations_count: 2` (1 for a small, safe change). The refs were run as 4 × 26 nodes. | ~50% of every image step |
-| C2 | **Tails without audio: `generate_audio: false`.** Priced 2026-11-12: 4s standard = **$0.80** silent vs $1.60 with audio. The sign-off audio is always the shared recording, so the tail's own audio is only used to find the mouth onset — read that off a 6–8 fps face grid instead (free). | $0.80 / Short |
-| C3 | **Price the main clip on `veo-3.1-lite-generate-001` first.** 8s 1080p with audio = **$0.64** vs $3.20 standard (resolution doesn't change the price; 720p = 1080p). Lite is untested on our cartoons: try it on the next Short and run the usual checks (eyes, wings, props, who speaks). If it holds, it's the default; if not, record why here and stay on standard. Fast (`veo-3.1-fast`, $1.20/8s) already failed on eyes, wings and mouths. | up to $2.56 / Short |
+| C2 | **Tails without audio: `generate_audio: false`.** 4s silent = **$0.20** on lite, $0.80 on standard ($1.60 standard with audio). The sign-off audio is always the shared recording, so the tail's own audio is only used to find the mouth onset — read that off a 6–8 fps face grid instead (free). | $0.80 / Short |
+| C3 | **Price the main clip on `veo-3.1-lite-generate-001` first.** 8s 1080p with audio = **$0.64** vs $3.20 standard (resolution doesn't change the price; 720p = 1080p). **Lite passed on Short 21 (Nugget, both clips) and is the first choice for main and tail.** It's proven on one character with no props, so still run every check, above all to the last frame (its quirks are under *Short 21* in *What we learned*). Fall back to standard only when lite fails, and re-quote first. Fast (`veo-3.1-fast`, $1.20/8s) already failed on eyes, wings and mouths. | up to $2.56 / Short |
 | C4 | **Skip the still** whenever the opening fits a scene ref as-is (step 3). | $1.61–$2.01 |
 | C5 | **Duplicate check before scripting** (step 0). | a whole Short |
 | C6 | **Estimate every run and tell the user the exact cost first**; never re-run a video to "see if it's better" — fix by cutting, re-timing or splicing audio (pennies). | — |
 | C7 | **One generation per audio step** (steps 11–12); transcribe only the voice-changed main and, once, the final mix. | pennies, but adds up |
 
-**Target per Short:** standard main $3.20 + silent tail $0.80 + audio ~$0.10 =
-**~$4.10** with no still; **~$1.55** if lite passes. Old typical was ~$6.50.
+**Target per Short:** lite main $0.64 + silent lite tail $0.20 + audio ~$0.06 =
+**~$0.90** with no still. On standard: ~$4.10. Old typical was ~$6.50.
+
+**Before the first paid step, check the workspace:** `account_get_usage` (balance)
+and `voices_list_mine` (all four character voices listed). There are two
+ElevenLabs workspaces and only the Pro one has the voices.
 
 **Story**
 0. **Run the duplicate check in `docs/shorts-catalog.md` before scripting —
@@ -117,7 +121,7 @@ shelved Rattly Tractor ~$26. Rules that would have halved it:
    to the flow by its `raw.githubusercontent.com/<owner>/<repo>/<sha>/…` URL
    (asset uploads are blocked).
 
-**Main clip** — `veo-3.1-generate-001`, 8s, ~$3.20 (or lite, $0.64, once it passes — rule C3)
+**Main clip** — `veo-3.1-lite-generate-001`, 8s, $0.64 (fallback: standard `veo-3.1-generate-001`, $3.20 — rule C3)
 6. Prompt:
    - **Hook in the first 0.8s** (`docs/intro-shorts-pack.md` rule 1): the
      character is already moving or speaking by 0.4s; no slow open.
@@ -142,13 +146,13 @@ shelved Rattly Tractor ~$26. Rules that would have halved it:
    - Negative: see-through wings, camera push-in, spelling out letters, objects
      appearing, second <prop>, music, cuts, text.
 7. New nodes default to 16:9 / 720p (images 1K). Set 9:16 and 1080p, read the
-   node back, then run. The standard model is worth it: the fast one drifted eye
+   node back, then run. Never the fast model: it drifted eye
    colours, smeared wings and gave lines to the wrong mouth.
 8. Check: a 4fps frame grid (staging, props, camera), full-size crops of anything
    that could smear, and a transcript of the clip's audio. Two speakers: grid both
    faces through every line.
 
-**Tail** — standard model, **4s**, silent (`generate_audio: false`), $0.80
+**Tail** — lite, **4s**, silent (`generate_audio: false`), $0.20 (standard: $0.80)
 9. Grid the main clip's last second. Cut on a frame **in the hold after the last
    line**: eyes open, mouth closed, props held the way they should stay, before
    Veo's late camera push-in (usually the last ~0.7s). Never on a blink. Save it
@@ -211,8 +215,8 @@ shelved Rattly Tractor ~$26. Rules that would have halved it:
 18. On approval: test → `shortNN_final.mp4`, delete the test files, add the
     lessons below, update the PR description and mark it ready.
 
-**Typical Short (from 2026-11-12, see *Credit rules*):** ~$4.10 — no still,
-standard main $3.20, silent 4s tail $0.80, voice and transcripts ~$0.10; add
+**Typical Short (from Short 21, see *Credit rules*):** ~$0.90 — no still, lite
+main $0.64, silent lite tail $0.20, voice and transcripts ~$0.06; add
 ~$1.00 for a still at 2 options. Before: ~$6.50 (4 stills $1.60, tail with
 audio $1.60). Short 18 cost ~$8.10, of which $1.51 was a still edit and
 $0.13 unused audio variations. Don't pay for a lip-sync pass: it usually leaves
@@ -531,3 +535,21 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 - **Veo can drop a held prop in the last ~0.4s** (Short 20: the carrot vanished
   at 7.66s). Grid the end and cut the main before it; the tail prompt should say
   the prop "never disappears".
+
+### Short 21 (Dec 2026) — first Short on Veo lite
+
+- **Lite held Nugget on-model** from a scene ref: eyes, chest patch, tuft, opaque
+  wings and a camera that never moved. The whole Short listed at ~$0.90 (~$0.47
+  charged with a 50% launch offer).
+- **Lite can swap the whole scene near the end.** At 3.33s of the 4s tail Nugget
+  vanished and a pinwheel stood in his place. Grid every clip to its last frame
+  and cut early (the tail was used to 2.7s; the sign-off was done by 2.3s).
+- **It ignored "both feet stay on the grass"**: asked for a tiptoe stretch, it
+  flapped and hovered for 2s. Don't build a lesson on a small, precise movement.
+- **Check that the words match the action, not just the script.** Every word was
+  right, but Veo said "and down" while he was up in the air. Fixed for pennies: a
+  new `eleven_v3` "Uuup!" in his voice, `atempo` 0.87, on the open beak.
+- **A silent tail still syncs.** With the sign-off quoted and a 2.0s SPEAKING
+  window, the beak ran 0.38-2.30s and the 2.0s recording fitted at `atempo` 1.05.
+- **Voice changer, simpler:** after `creative_update_node` sets the voice,
+  `run_flow_nodes` takes `generations_count: 1`.
