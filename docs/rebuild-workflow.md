@@ -148,7 +148,7 @@ shelved Rattly Tractor ~$26. Rules that would have halved it:
    that could smear, and a transcript of the clip's audio. Two speakers: grid both
    faces through every line.
 
-**Tail** — same model, **4s**, $1.60 (picture only)
+**Tail** — standard model, **4s**, silent (`generate_audio: false`), $0.80
 9. Grid the main clip's last second. Cut on a frame **in the hold after the last
    line**: eyes open, mouth closed, props held the way they should stay, before
    Veo's late camera push-in (usually the last ~0.7s). Never on a blink. Save it
