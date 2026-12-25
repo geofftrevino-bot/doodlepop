@@ -9,30 +9,40 @@
     "id": "wHdWNyHIEKti3ZPcVIFa",
     "model": "Veo native dialogue, isolated and re-voiced with eleven_multilingual_sts_v2"
   },
-  "take": "short21_vo_nugget_sts_main.mp3",
+  "take": "short21_vo_nugget_take.mp3",
   "lines": [
     {
       "text": "Watch me go up!",
       "take": [
-        0.2,
-        1.9
+        0.0,
+        1.2
       ],
-      "at": 0.2,
-      "note": "PLAN: reset from the real clip."
+      "at": 0.0,
+      "note": "0.00-1.04, where spoken."
     },
     {
-      "text": "And down! Down is easy.",
+      "text": "Uuup!",
       "take": [
-        4.7,
-        6.9
+        1.42,
+        2.8
       ],
-      "at": 4.7,
-      "note": "PLAN: reset from the real clip."
+      "at": 1.42,
+      "note": "1.50-2.63. New eleven_v3 read (atempo 0.87) replacing Veo's 'and down', which it said while he was in the air."
+    },
+    {
+      "text": "Down is easy.",
+      "take": [
+        3.85,
+        5.55
+      ],
+      "at": 3.85,
+      "note": "3.92-5.42, as he lands and sinks down."
     }
   ],
   "signoff": {
-    "file": "audio/signoffs/signoff_nugget.mp3",
-    "at": null
+    "file": "short21_vo_nugget_signoff.mp3",
+    "at": 6.88,
+    "note": "Shared audio/signoffs/signoff_nugget.mp3 at atempo 1.05 (1.93s). Tail beak runs 0.38-2.30 (face grid). at = cut 6.50 + 0.38."
   },
   "sfx": [],
   "music": "audio/theme/theme_sting.mp3",
@@ -59,29 +69,42 @@
   "beats": [
     {
       "from": 0,
-      "to": 2,
+      "to": 1.4,
       "mouth": "open",
-      "action": "already bobbing eagerly on his toes from the first instant, he says brightly to the camera: \"watch me go up!\""
+      "action": "ACCEPTED v1: bobbing on the lawn: 'Watch me go up!'"
     },
     {
-      "from": 2,
-      "to": 4.5,
-      "mouth": "closed",
-      "action": "silently he stretches up as tall as he can on his tiptoes, both wings reaching high above his head, wobbling a little with effort, beak shut tight"
-    },
-    {
-      "from": 4.5,
-      "to": 7,
+      "from": 1.4,
+      "to": 3.6,
       "mouth": "open",
-      "action": "he sinks down into a low round fluffy ball, wings folding in, and says happily to the camera: \"and down! down is easy.\""
+      "action": "ACCEPTED v1: flaps up and hovers just off the grass: 'Uuup!'"
     },
     {
-      "from": 7,
-      "to": 8,
+      "from": 3.6,
+      "to": 5.6,
+      "mouth": "open",
+      "action": "ACCEPTED v1: lands and sinks low: 'Down is easy.'"
+    },
+    {
+      "from": 5.6,
+      "to": 6.5,
       "mouth": "closed",
-      "action": "he stays low and perfectly still, facing the camera, eyes open, beak closed in a contented smile"
+      "action": "ACCEPTED v1: holds still, low."
     }
   ],
-  "notes": "8 words + sign-off. Teaches: opposites (up / down). Duplicate check: closest is Short 17 (same lead only; different problem, fix, lesson, prop); feet stay on the ground so it doesn't read as the flying Short. No still: starts from the scene ref. First test of Veo lite (rule C3); standard model is the fallback.",
-  "shots": []
+  "notes": "7 words + sign-off. Teaches: opposites (up / down). Closest Short is 17 (same lead); he does leave the ground here (asked for tiptoes), but the lesson differs. No still: starts from the scene ref. First Short made on Veo lite.",
+  "shots": [
+    {
+      "clip": "short21_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.5,
+      "start_frame": "refs/scenes/nugget_fence_lawn.png",
+      "note": "Cut at 6.50 (frame 156: eyes open, beak closed), the tail's exact start frame."
+    }
+  ],
+  "tail": {
+    "clip": "short21_clip_tail.mp4",
+    "use": 2.7,
+    "note": "Lite, silent. Cut before the blink at 2.75; at 3.33 Nugget VANISHES and a pinwheel appears, so never use past 3.2."
+  }
 }
