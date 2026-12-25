@@ -44,13 +44,14 @@ the user ("closest existing: Short 14 — different because …").
 | 18 | Sprocket's Wobbly Wheel | Sprocket | workshop | wheelbarrow wheel wobbles | tighten the loose bolt | loose part → wobble | wheelbarrow, wrench |
 | 19 | Everything Has a Place | Rocco | workshop | a hammer left out | hang it in its outline | tidy up / put things back | hammer, pegboard |
 | 20 | Clover and the Stuck Carrot | Clover | garden | a carrot won't come out | keeps pulling | keep trying | one big carrot |
+| 21 | Nugget Goes Up and Down | Nugget (hero) | fence lawn | how do you go up and down? | flap up, land and sink low | opposites: up / down | — (his own body) |
 | ~~21~~ | The Rattly Tractor — **SHELVED** | Sprocket | tractor yard | tractor rattles | tighten a loose bolt | listen for the problem | tractor, screwdriver |
 
 **The Rattly Tractor was shelved (2026-11-12)**: a duplicate of Short 14 (same
 lead, problem, fix and hero prop; 18 shares the fix and lesson too). Its files
 are in `archive/shorts/short21_rattly_tractor_shelved/` (it was the first test
 of starting from a scene reference, which worked). It won't be uploaded, and
-**the number 21 is free** for the next Short. It stays listed here so the idea
+the number 21 was reused for *Nugget Goes Up and Down*. It stays listed here so the idea
 isn't tried a fourth time.
 
 ## Retired premises (used up — don't reuse for that character)
@@ -59,7 +60,8 @@ isn't tried a fourth time.
   14, 21); "what is this tool?" (6, 10).
 - **Rocco:** the tractor's sound (11); job lists / routines (9, 15).
 - **Clover:** watering a plant / what plants need (3, 8, 16); naming colours (13).
-- **Nugget:** counting carrots (12); sorting bolts (7); flying (17).
+- **Nugget:** counting carrots (12); sorting bolts (7); flying (17);
+  up and down (21).
 - **Any character:** "this is <name>" intros (1–5).
 
 ## Fresh ground (not yet done — starting points, not scripts)
@@ -73,4 +75,4 @@ isn't tried a fourth time.
 - **Clover:** bees and flowers; seasons; planting a seed in a row; sharing
   the harvest; how tall is a sunflower (measuring).
 - **Nugget:** shapes on the farm; helping Rocco tidy (sidekick); trying a new
-  food; being brave in the dark barn; opposites (up/down, in/out).
+  food; being brave in the dark barn; opposites other than up/down (in/out, big/little).
