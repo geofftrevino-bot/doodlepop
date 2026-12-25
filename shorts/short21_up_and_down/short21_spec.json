@@ -1,0 +1,87 @@
+{
+  "title": "Nugget Goes Up and Down",
+  "character": "nugget",
+  "cast": [
+    "nugget"
+  ],
+  "voice": {
+    "name": "Nugget",
+    "id": "wHdWNyHIEKti3ZPcVIFa",
+    "model": "Veo native dialogue, isolated and re-voiced with eleven_multilingual_sts_v2"
+  },
+  "take": "short21_vo_nugget_sts_main.mp3",
+  "lines": [
+    {
+      "text": "Watch me go up!",
+      "take": [
+        0.2,
+        1.9
+      ],
+      "at": 0.2,
+      "note": "PLAN: reset from the real clip."
+    },
+    {
+      "text": "And down! Down is easy.",
+      "take": [
+        4.7,
+        6.9
+      ],
+      "at": 4.7,
+      "note": "PLAN: reset from the real clip."
+    }
+  ],
+  "signoff": {
+    "file": "audio/signoffs/signoff_nugget.mp3",
+    "at": null
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "video": {
+    "start_frame": "refs/scenes/nugget_fence_lawn.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "NUGGET: a round fluffy yellow cartoon chick with soft fuzzy texture, a three-feather tuft on top of his head, oversized glossy dark brown eyes, an orange beak, peachy-orange blush cheeks, small yellow wings, orange legs and feet, and a soft pale cream circular patch of lighter downy feathers across his chest and belly. He is alone on a green lawn in front of a wooden fence. His wings are SOLID, OPAQUE fluff, never see-through, even when he moves them. BOTH FEET STAY ON THE GRASS the whole time: he never jumps, flies or walks. He holds nothing and no new objects appear. He speaks in ordinary words, never spelling anything out. Audio: only Nugget's small cheerful voice and quiet farmyard birdsong. No music.",
+    "negative": [
+      "see-through wings",
+      "transparent wings",
+      "motion-blurred wings",
+      "flying",
+      "jumping",
+      "walking away",
+      "missing chest patch",
+      "blue eyes",
+      "objects appearing",
+      "extra chicks",
+      "spelling out letters",
+      "extra words",
+      "music"
+    ]
+  },
+  "beats": [
+    {
+      "from": 0,
+      "to": 2,
+      "mouth": "open",
+      "action": "already bobbing eagerly on his toes from the first instant, he says brightly to the camera: \"watch me go up!\""
+    },
+    {
+      "from": 2,
+      "to": 4.5,
+      "mouth": "closed",
+      "action": "silently he stretches up as tall as he can on his tiptoes, both wings reaching high above his head, wobbling a little with effort, beak shut tight"
+    },
+    {
+      "from": 4.5,
+      "to": 7,
+      "mouth": "open",
+      "action": "he sinks down into a low round fluffy ball, wings folding in, and says happily to the camera: \"and down! down is easy.\""
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "mouth": "closed",
+      "action": "he stays low and perfectly still, facing the camera, eyes open, beak closed in a contented smile"
+    }
+  ],
+  "notes": "8 words + sign-off. Teaches: opposites (up / down). Duplicate check: closest is Short 17 (same lead only; different problem, fix, lesson, prop); feet stay on the ground so it doesn't read as the flying Short. No still: starts from the scene ref. First test of Veo lite (rule C3); standard model is the fallback.",
+  "shots": []
+}

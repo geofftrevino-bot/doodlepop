@@ -68,6 +68,7 @@ archive/                  superseded takes, old doc versions, exact duplicates
 | 18 | `short18_wobbly_wheel` | Sprocket |
 | 19 | `short19_everything_has_a_place` | Rocco |
 | 20 | `short20_stuck_carrot` | Clover |
+| 21 | `short21_up_and_down` | Nugget (in production) |
 
 ## Naming convention
 
