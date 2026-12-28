@@ -1,0 +1,46 @@
+{
+  "title": "Rocco's New Year Countdown",
+  "character": "rocco",
+  "cast": ["rocco"],
+  "voice": {
+    "name": "Rocco",
+    "id": "YaTcUhI4B60lebDaAPcL",
+    "model": "Veo native dialogue, isolated and re-voiced with eleven_multilingual_sts_v2"
+  },
+  "take": "short22_vo_rocco_take.mp3",
+  "lines": [
+    { "text": "Count down with me!", "take": [0.15, 1.45], "at": 0.15, "note": "0.21-1.34, where spoken." },
+    { "text": "Three.", "take": [1.55, 2.4], "at": 1.55, "note": "1.63-2.28." },
+    { "text": "Two.", "take": [2.5, 3.25], "at": 2.5, "note": "2.58-3.15." },
+    { "text": "One.", "take": [3.3, 4.5], "at": 3.3, "note": "3.36-4.36." },
+    { "text": "Happy New Year!", "take": [4.65, 7.4], "at": 4.65, "note": "4.75-7.25, wings up. The take is silenced from 7.35: the voice changer turned farm ambience into a stray sound at 7.78 (user caught it)." }
+  ],
+  "signoff": {
+    "file": "short22_vo_rocco_signoff.mp3",
+    "at": 7.81,
+    "note": "Shared Rocco sign-off (trimmed, 2.09s) at atempo 1.1 = 1.90s. Tail beak runs 0.31-2.08 (12 fps face grid). at = cut 7.50 + 0.31."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "video": {
+    "start_frame": "refs/scenes/rocco_windmill_field.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "ROCCO: a cheerful tall cartoon rooster with an orange-red body, a long neck and a red face, big round expressive eyes with blue irises, a large yellow beak, a red comb and wattle, golden-yellow scalloped neck and chest feathers, a large curved teal-turquoise tail, teal wingtips he gestures with like hands, yellow legs and feet, and a woven straw farmer's hat with a red band. No kerchief. Alone on the farm path in front of the windmill, facing the camera. Wingtips stay on his hips for every number (so he never shows a wrong finger count), then both wings go up for 'Happy new year!'. He holds nothing. Audio: only Rocco's voice and quiet farmyard birdsong. No music.",
+    "negative": ["holding up fingers", "counting on fingers", "jumping", "flying", "walking away", "see-through wings", "kerchief", "missing hat", "fireworks", "confetti", "objects appearing", "on-screen numbers", "extra numbers", "music", "camera push-in", "scene change"]
+  },
+  "beats": [
+    { "from": 0, "to": 1.4, "mouth": "open", "action": "ACCEPTED v1: wingtips to hips: 'Count down with me!'" },
+    { "from": 1.55, "to": 4.4, "mouth": "open", "action": "ACCEPTED v1: a nod per number, beak closed between: 'Three. Two. One.'" },
+    { "from": 4.6, "to": 7.25, "mouth": "open", "action": "ACCEPTED v1: both wings thrown up: 'Happy New Year!'" },
+    { "from": 7.25, "to": 7.5, "mouth": "closed", "action": "ACCEPTED v1: wings down, eyes open, beak closed." }
+  ],
+  "notes": "10 words + sign-off. Teaches: counting backwards. Closest Short is 12 (Nugget counts carrots up): shares counting only. No still: starts from the scene ref. short22_clip_v1_clean.mp4 is the clip with two free picture fixes: the ~5px black side bars cropped off (the 1536x2752 ref is narrower than 9:16) and the see-through windmill blades at 1.4-3.3s replaced with clean blades from 3.3-4.6s of the same clip.",
+  "shots": [
+    { "clip": "short22_clip_v1_clean.mp4", "from": 0.0, "use": 7.5, "start_frame": "refs/scenes/rocco_windmill_field.png", "note": "Cut at 7.50 (frame 180: eyes open, beak closed), the tail's exact start frame." }
+  ],
+  "tail": {
+    "clip": "short22_clip_tail.mp4",
+    "use": 2.6,
+    "note": "Lite, silent. Cut before the blink at 2.7. Stable to the last frame."
+  }
+}
