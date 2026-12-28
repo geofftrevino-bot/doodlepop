@@ -1,0 +1,111 @@
+{
+  "title": "Nugget Goes Up and Down",
+  "character": "nugget",
+  "cast": [
+    "nugget"
+  ],
+  "voice": {
+    "name": "Nugget",
+    "id": "wHdWNyHIEKti3ZPcVIFa",
+    "model": "Veo native dialogue, isolated and re-voiced with eleven_multilingual_sts_v2"
+  },
+  "take": "short21_vo_nugget_take.mp3",
+  "lines": [
+    {
+      "text": "Watch me go up!",
+      "take": [
+        0.0,
+        1.2
+      ],
+      "at": 0.0,
+      "note": "0.00-1.04, where spoken."
+    },
+    {
+      "text": "Uuup!",
+      "take": [
+        1.42,
+        2.8
+      ],
+      "at": 1.42,
+      "note": "1.50-2.63. New eleven_v3 read (atempo 0.87) replacing Veo's 'and down', which it said while he was in the air."
+    },
+    {
+      "text": "Down is easy.",
+      "take": [
+        3.85,
+        5.55
+      ],
+      "at": 3.85,
+      "note": "3.92-5.42, as he lands and sinks down."
+    }
+  ],
+  "signoff": {
+    "file": "short21_vo_nugget_signoff.mp3",
+    "at": 6.88,
+    "note": "Shared audio/signoffs/signoff_nugget.mp3 at atempo 1.05 (1.93s). Tail beak runs 0.38-2.30 (face grid). at = cut 6.50 + 0.38."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "video": {
+    "start_frame": "refs/scenes/nugget_fence_lawn.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "NUGGET: a round fluffy yellow cartoon chick with soft fuzzy texture, a three-feather tuft on top of his head, oversized glossy dark brown eyes, an orange beak, peachy-orange blush cheeks, small yellow wings, orange legs and feet, and a soft pale cream circular patch of lighter downy feathers across his chest and belly. He is alone on a green lawn in front of a wooden fence. His wings are SOLID, OPAQUE fluff, never see-through, even when he moves them. BOTH FEET STAY ON THE GRASS the whole time: he never jumps, flies or walks. He holds nothing and no new objects appear. He speaks in ordinary words, never spelling anything out. Audio: only Nugget's small cheerful voice and quiet farmyard birdsong. No music.",
+    "negative": [
+      "see-through wings",
+      "transparent wings",
+      "motion-blurred wings",
+      "flying",
+      "jumping",
+      "walking away",
+      "missing chest patch",
+      "blue eyes",
+      "objects appearing",
+      "extra chicks",
+      "spelling out letters",
+      "extra words",
+      "music"
+    ]
+  },
+  "beats": [
+    {
+      "from": 0,
+      "to": 1.4,
+      "mouth": "open",
+      "action": "ACCEPTED v1: bobbing on the lawn: 'Watch me go up!'"
+    },
+    {
+      "from": 1.4,
+      "to": 3.6,
+      "mouth": "open",
+      "action": "ACCEPTED v1: flaps up and hovers just off the grass: 'Uuup!'"
+    },
+    {
+      "from": 3.6,
+      "to": 5.6,
+      "mouth": "open",
+      "action": "ACCEPTED v1: lands and sinks low: 'Down is easy.'"
+    },
+    {
+      "from": 5.6,
+      "to": 6.5,
+      "mouth": "closed",
+      "action": "ACCEPTED v1: holds still, low."
+    }
+  ],
+  "notes": "7 words + sign-off. Teaches: opposites (up / down). Closest Short is 17 (same lead); he does leave the ground here (asked for tiptoes), but the lesson differs. No still: starts from the scene ref. First Short made on Veo lite.",
+  "shots": [
+    {
+      "clip": "short21_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.5,
+      "start_frame": "refs/scenes/nugget_fence_lawn.png",
+      "note": "Cut at 6.50 (frame 156: eyes open, beak closed), the tail's exact start frame."
+    }
+  ],
+  "tail": {
+    "clip": "short21_clip_tail.mp4",
+    "use": 2.7,
+    "note": "Lite, silent. Cut before the blink at 2.75; at 3.33 Nugget VANISHES and a pinwheel appears, so never use past 3.2."
+  },
+  "history": "APPROVED FINAL 2026-12-25 (short21_final.mp4, 9.20s, -14.0 LUFS). ~$0.47 charged (2,851 credits, both clips at a 50% offer; ~$0.90 list). Main and tail on Veo lite. 'And down' was spoken while he was in the air, replaced with an eleven_v3 'Uuup!'. Tail cut at 2.7s because Nugget vanishes at 3.33s."
+}
