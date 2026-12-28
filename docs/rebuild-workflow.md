@@ -560,7 +560,7 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 ### Short 22 (Dec 2026) — Rocco on Veo lite
 
 - **Lite passed on a second character** (~$0.47 charged, ~$0.90 list): Rocco held
-  on-model in both clips, first try, no re-rolls. Still untested with props.
+  on-model in both clips, first try, no re-rolls. (Props: see Short 23.)
 - **Several one-word lines in a row worked**: "Three." / "Two." / "One." each got
   its own nod with the beak closed between. The gaps came out at 0.2-0.4s, not
   the 0.6s asked for.
@@ -578,3 +578,25 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   drift. Put "solid windmill blades that barely turn" in windmill prompts; the
   tail had that and stayed clean.
 - **Tail:** beak 0.31-2.08s, sign-off at `atempo` 1.1. Used to 2.6s, before a blink.
+
+### Short 23 (Dec 2026) — two characters and a prop on Veo lite
+
+- **Lite passed with two characters and a prop**, both clips first try: ~$0.68
+  charged, ~$1.30 list, including one still. Only one character speaks; the
+  prompt says "NUGGET NEVER SPEAKS: his beak stays closed" and tags lines by species.
+- **One still option was enough** (~$0.40 list). Its one flaw, the red line level
+  with the top of Nugget's head, was moved to his eye level locally for free. Fix
+  a flat, simple prop locally before paying for another still.
+- **Pick the tail's start frame for the silent character too.** At 7.4s Nugget's
+  beak was wide open, which would have looked like he said the sign-off. Cutting
+  at 6.92s (beak closed) kept it shut for the whole tail.
+- **Lite grows extras on background buildings**: windmill blades sprouted behind
+  the silo from ~1s. The camera is locked, so a feathered patch of the clean barn
+  from 0.33s covered them. The tail prompt said "nothing on the roof and nothing
+  turning" and stayed clean.
+- **Zoom in on small characters' blinks.** Nugget's eyes went glassy for 4 frames
+  in the tail; his own later blink, played in reverse, replaced them.
+- **The voice changer made a stray sound after the last word again** (birdsong,
+  7.2-8.0s), as in Short 22. Silencing after the last word is a standard step.
+- **Tail:** mouth 0.38-2.2s, Clover's sign-off at `atempo` 0.87, cut at 2.29s
+  before she blinks and turns away.

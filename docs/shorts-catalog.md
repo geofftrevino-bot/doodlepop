@@ -46,6 +46,7 @@ the user ("closest existing: Short 14 — different because …").
 | 20 | Clover and the Stuck Carrot | Clover | garden | a carrot won't come out | keeps pulling | keep trying | one big carrot |
 | 21 | Nugget Goes Up and Down | Nugget (hero) | fence lawn | how do you go up and down? | flap up, land and sink low | opposites: up / down | — (his own body) |
 | 22 | Rocco's New Year Countdown | Rocco | windmill field | the new year is coming | count down three, two, one, then cheer | counting backwards | — (his wings) |
+| 23 | Look How You've Grown! | Clover (+ Nugget) | garden bench | has Nugget grown? | he stands by last year's line and is taller | growing up / measuring | growing post with one red line |
 | ~~21~~ | The Rattly Tractor — **SHELVED** | Sprocket | tractor yard | tractor rattles | tighten a loose bolt | listen for the problem | tractor, screwdriver |
 
 **The Rattly Tractor was shelved (2026-11-12)**: a duplicate of Short 14 (same
@@ -61,7 +62,8 @@ isn't tried a fourth time.
   14, 21); "what is this tool?" (6, 10).
 - **Rocco:** the tractor's sound (11); job lists / routines (9, 15);
   counting down / New Year (22).
-- **Clover:** watering a plant / what plants need (3, 8, 16); naming colours (13).
+- **Clover:** watering a plant / what plants need (3, 8, 16); naming colours (13);
+  measuring how Nugget has grown (23).
 - **Nugget:** counting carrots (12); sorting bolts (7); flying (17);
   up and down (21).
 - **Any character:** "this is <name>" intros (1–5).
@@ -74,7 +76,7 @@ isn't tried a fourth time.
   doesn't work the first time.
 - **Rocco:** trying a new food (always eats corn, tries a strawberry); weather / what to wear; sharing (one bucket, two friends); saying
   sorry; patterns (fence posts); big and small (barn vs. Nugget).
-- **Clover:** "look how you've grown" (measures Nugget on a fence post); bees and flowers; seasons; planting a seed in a row; sharing
+- **Clover:** bees and flowers; seasons; planting a seed in a row; sharing
   the harvest; how tall is a sunflower (measuring).
 - **Nugget:** shapes on the farm; helping Rocco tidy (sidekick); trying a new
   food; being brave in the dark barn; opposites other than up/down (in/out, big/little).
