@@ -79,7 +79,10 @@ ElevenLabs workspaces and only the Pro one has the voices.
 3. **Start from the character's scene reference** (`refs/scenes/<character>_<set>.png`,
    see *Scene references* in `docs/location-bible.md`) when one fits the story:
    - Neutral standing start, no props in hand → use the scene ref itself as the
-     Veo start frame and skip the still (saves ~$1.61).
+     Veo start frame and skip the still (saves ~$1.61). **Crop it to true 9:16
+     first** (`crop=1536:2730,scale=1080:1920`): the refs are 1536x2752, slightly
+     too narrow, and Veo fills the difference with ~5px black bars down both
+     sides of the clip (Shorts 21 and 22).
    - Otherwise `gemini-3-pro-image` **via `creative_generate_in_flow` with
      `generations_count: 2`** (rule C1; `run_flow_nodes` would make 4), 9:16 / 2K
      set on the node: image 1 = the
@@ -553,3 +556,25 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   window, the beak ran 0.38-2.30s and the 2.0s recording fitted at `atempo` 1.05.
 - **Voice changer, simpler:** after `creative_update_node` sets the voice,
   `run_flow_nodes` takes `generations_count: 1`.
+
+### Short 22 (Dec 2026) — Rocco on Veo lite
+
+- **Lite passed on a second character** (~$0.47 charged, ~$0.90 list): Rocco held
+  on-model in both clips, first try, no re-rolls. Still untested with props.
+- **Several one-word lines in a row worked**: "Three." / "Two." / "One." each got
+  its own nod with the beak closed between. The gaps came out at 0.2-0.4s, not
+  the 0.6s asked for.
+- **Counting? Give the wings a job** ("wingtips stay on his hips for every
+  number"), so a wrong number of fingers can't appear.
+- **Listen past the last word.** The voice changer turned farm ambience into a
+  stray vocal burst 0.5s after the last line (the user caught it). Fade out and
+  silence the take after the last word, before sending any preview.
+- **Black side bars** come from a scene ref that isn't exactly 9:16: crop it first
+  (step 3). To fix a finished clip: `crop=1062:1888:9:16,scale=1080:1920`, and take
+  the tail start frame from the cropped picture.
+- **Check moving background parts.** The windmill blades went see-through at
+  1.4-3.3s. Fixed for free by laying clean blades from later in the same clip
+  over them (locked camera), replacing only the blade pixels because the clouds
+  drift. Put "solid windmill blades that barely turn" in windmill prompts; the
+  tail had that and stayed clean.
+- **Tail:** beak 0.31-2.08s, sign-off at `atempo` 1.1. Used to 2.6s, before a blink.

@@ -69,6 +69,7 @@ archive/                  superseded takes, old doc versions, exact duplicates
 | 19 | `short19_everything_has_a_place` | Rocco |
 | 20 | `short20_stuck_carrot` | Clover |
 | 21 | `short21_up_and_down` | Nugget |
+| 22 | `short22_new_year_countdown` | Rocco |
 
 ## Naming convention
 
