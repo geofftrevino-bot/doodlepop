@@ -45,6 +45,7 @@ the user ("closest existing: Short 14 — different because …").
 | 19 | Everything Has a Place | Rocco | workshop | a hammer left out | hang it in its outline | tidy up / put things back | hammer, pegboard |
 | 20 | Clover and the Stuck Carrot | Clover | garden | a carrot won't come out | keeps pulling | keep trying | one big carrot |
 | 21 | Nugget Goes Up and Down | Nugget (hero) | fence lawn | how do you go up and down? | flap up, land and sink low | opposites: up / down | — (his own body) |
+| 22 | Rocco's New Year Countdown | Rocco | windmill field | the new year is coming | count down three, two, one, then cheer | counting backwards | — (his wings) |
 | ~~21~~ | The Rattly Tractor — **SHELVED** | Sprocket | tractor yard | tractor rattles | tighten a loose bolt | listen for the problem | tractor, screwdriver |
 
 **The Rattly Tractor was shelved (2026-11-12)**: a duplicate of Short 14 (same
@@ -58,7 +59,8 @@ isn't tried a fourth time.
 
 - **Sprocket:** a loose bolt / tighten it (14, 18, 21); fixing the tractor (4,
   14, 21); "what is this tool?" (6, 10).
-- **Rocco:** the tractor's sound (11); job lists / routines (9, 15).
+- **Rocco:** the tractor's sound (11); job lists / routines (9, 15);
+  counting down / New Year (22).
 - **Clover:** watering a plant / what plants need (3, 8, 16); naming colours (13).
 - **Nugget:** counting carrots (12); sorting bolts (7); flying (17);
   up and down (21).
@@ -70,9 +72,9 @@ isn't tried a fourth time.
   leaky bucket; measure twice (a too-short plank); the right tool for the job
   (a hammer won't turn a screw); fixing something *with* a friend; a fix that
   doesn't work the first time.
-- **Rocco:** weather / what to wear; sharing (one bucket, two friends); saying
+- **Rocco:** trying a new food (always eats corn, tries a strawberry); weather / what to wear; sharing (one bucket, two friends); saying
   sorry; patterns (fence posts); big and small (barn vs. Nugget).
-- **Clover:** bees and flowers; seasons; planting a seed in a row; sharing
+- **Clover:** "look how you've grown" (measures Nugget on a fence post); bees and flowers; seasons; planting a seed in a row; sharing
   the harvest; how tall is a sunflower (measuring).
 - **Nugget:** shapes on the farm; helping Rocco tidy (sidekick); trying a new
   food; being brave in the dark barn; opposites other than up/down (in/out, big/little).
