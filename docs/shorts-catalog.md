@@ -49,6 +49,7 @@ the user ("closest existing: Short 14 — different because …").
 | 23 | Look How You've Grown! | Clover (+ Nugget) | garden bench | has Nugget grown? | he stands by last year's line and is taller | growing up / measuring | growing post with one red line |
 | 24 | Sprocket's Secret Spinner | Sprocket | workshop | what makes a pinwheel spin? | he blows on it | moving air (wind) pushes things | yellow pinwheel |
 | 25 | Rocco's Quiet Voice | Rocco (+ Nugget) | barn interior | he booms good morning beside sleeping Nugget | he drops to a whisper | use a quiet voice when someone is sleeping | hay stack (Nugget's bed) |
+| 26 | Nugget Finds a Circle | Nugget (hero) | barn interior | what shape is the wheel? | it's a circle, round and round | shapes: circles; wheels are circles | wagon wheel on a hay bale |
 | ~~21~~ | The Rattly Tractor — **SHELVED** | Sprocket | tractor yard | tractor rattles | tighten a loose bolt | listen for the problem | tractor, screwdriver |
 
 **The Rattly Tractor was shelved (2026-11-12)**: a duplicate of Short 14 (same
@@ -68,7 +69,7 @@ isn't tried a fourth time.
 - **Clover:** watering a plant / what plants need (3, 8, 16); naming colours (13);
   measuring how Nugget has grown (23).
 - **Nugget:** counting carrots (12); sorting bolts (7); flying (17);
-  up and down (21).
+  up and down (21); circles / the wagon wheel (26).
 - **Any character:** "this is <name>" intros (1–5).
 
 ## Fresh ground (not yet done — starting points, not scripts)
@@ -81,5 +82,5 @@ isn't tried a fourth time.
   sorry; patterns (fence posts); big and small (barn vs. Nugget).
 - **Clover:** bees and flowers; seasons; planting a seed in a row; sharing
   the harvest; how tall is a sunflower (measuring).
-- **Nugget:** shapes on the farm; helping Rocco tidy (sidekick); trying a new
+- **Nugget:** shapes other than circles (square, triangle); helping Rocco tidy (sidekick); trying a new
   food; being brave in the dark barn; opposites other than up/down (in/out, big/little).

@@ -74,6 +74,7 @@ archive/                  superseded takes, old doc versions, exact duplicates
 | 23 | `short23_look_how_youve_grown` | Clover |
 | 24 | `short24_secret_spinner` | Sprocket |
 | 25 | `short25_quiet_voice` | Rocco |
+| 26 | `short26_nugget_circle` | Nugget |
 
 ## Naming convention
 

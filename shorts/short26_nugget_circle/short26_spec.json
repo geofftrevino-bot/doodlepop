@@ -1,0 +1,106 @@
+{
+  "title": "Nugget: Nugget Finds a Circle",
+  "character": "nugget",
+  "cast": [
+    "nugget"
+  ],
+  "voice": {
+    "name": "Nugget",
+    "id": "wHdWNyHIEKti3ZPcVIFa",
+    "model": "eleven_v4, classroom, fitted to Veo's mouth spans"
+  },
+  "take": "short26_vo_take.mp3",
+  "lines": [
+    {
+      "text": "I see a circle!",
+      "take": [
+        0.14,
+        1.66
+      ],
+      "at": 0.14,
+      "note": "CLASSROOM. Speech 0.20-1.56."
+    },
+    {
+      "text": "Round and round.",
+      "take": [
+        2.04,
+        3.8
+      ],
+      "at": 2.04,
+      "note": "CLASSROOM. 2.10-3.70, facing the wheel while the ring glows."
+    },
+    {
+      "text": "Wheels are circles!",
+      "take": [
+        4.14,
+        6.04
+      ],
+      "at": 4.14,
+      "note": "CLASSROOM. 4.20-5.94."
+    }
+  ],
+  "tones": [
+    "classroom",
+    "classroom",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short26_vo_nugget_signoff.mp3",
+    "at": 7.005,
+    "note": "Classroom outro at natural speed. Beak 0.42s in the re-timed tail."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "video": {
+    "start_frame": "short26_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Hero NUGGET points at one big wagon wheel on a hay bale in the barn and shows that it is a circle. A white ring glows around the rim. No music.",
+    "negative": [
+      "wheel rolling",
+      "wheel spinning",
+      "second wheel",
+      "see-through wings",
+      "camera push-in",
+      "new objects appearing",
+      "music",
+      "text"
+    ]
+  },
+  "beats": [
+    {
+      "from": 0.2,
+      "to": 1.56,
+      "mouth": "open",
+      "action": "ACCEPTED v1: points at the wheel, 'I see a circle!'"
+    },
+    {
+      "from": 2.1,
+      "to": 3.7,
+      "mouth": "open",
+      "action": "ACCEPTED v1: turns to the wheel, white ring glows 1.6-3.8, 'Round and round.'"
+    },
+    {
+      "from": 4.2,
+      "to": 5.96,
+      "mouth": "open",
+      "action": "ACCEPTED v1: back to the viewer, wings open, 'Wheels are circles!'"
+    }
+  ],
+  "notes": "10 words + sign-off. Teaches: what a circle is; wheels are circles. Closest Short is 7 (same lead, sorting bolts; different problem, answer, lesson and prop). The still had a second small wheel behind the spokes; painted out locally, free.",
+  "shots": [
+    {
+      "clip": "short26_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.625,
+      "start_frame": "short26_still.png",
+      "note": "Cut at 6.625 (frame 158 is the tail's start frame): beak closed, eyes open. Blinks at 6.75 and turns see-through from ~7.5."
+    }
+  ],
+  "tail": {
+    "clip": "short26_clip_tail_retimed.mp4",
+    "use": 3.2,
+    "note": "Lite, silent, re-timed locally (free): Veo paused 0.8s before the last word, so the pause and that word were sped up to fit the approved outro."
+  },
+  "history": "APPROVED FINAL 2026-12-29 (short26_final.mp4, 9.82s, -14.0 LUFS). Classroom all through; first use of the classroom outro. 7,476 credits, ~$1.23 charged (~$1.58 list): two stills (the first cut off the wheel), one main clip, one silent tail. ElevenLabs flow M2qPRxfBOyyfNrMB4Ns2 (Pro workspace)."
+}
