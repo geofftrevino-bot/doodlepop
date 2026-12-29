@@ -729,6 +729,12 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 - **Veo lite turned the windmill's sails in all six Shorts that show it (47-50, 54, 55)**, though
   the prompt asked for still sails. Plan the free local freeze (`tools/picture_fixes/`), and keep small
   things from flying across the windmill: those had to be redrawn (54).
+- **After freezing the sails, compare with the raw clip** round the character's whole outline, in
+  every few frames of main and outro: the first freeze cut off Rocco's hat (47) and the rainbow (48).
+  Freeze the sails' moving shadow on the tower and door as well (55).
+- **Veo re-tints every outro from its first frame.** Match the outro's colours to the main clip's last
+  frame before mixing (`tools/picture_fixes/match_outro_colours.py`, free), then compare the frames
+  on both sides of the cut.
 - **Silent tails keep talking after the outro ends.** Hold a closed-mouth pose for the last
   0.7s (47, 52), or play earlier frames backwards to a closed beak (56).
 - **Veo said a line twice** (52). Voice only the one where her mouth moves.

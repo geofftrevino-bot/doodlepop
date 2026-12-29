@@ -70,12 +70,12 @@
       "from": 0.0,
       "use": 6.958,
       "start_frame": "short47_still.png",
-      "note": "Accepted first try. The turning windmill sails were frozen locally; 3.85-4.65s sped up so his mouth stops with the voice."
+      "note": "Accepted first try. The turning windmill sails were frozen locally, with his whole hat kept in front; 3.85-4.65s sped up so his mouth stops with the voice."
     }
   ],
   "tail": {
     "clip": "short47_clip_tail.mp4",
     "use": 3.2,
-    "note": "Lite, silent, sails frozen locally. The last pose is held, because Veo kept him talking."
+    "note": "Colours matched to the main clip locally. Lite, silent, sails frozen locally. The last pose is held, because Veo kept him talking."
   }
 }

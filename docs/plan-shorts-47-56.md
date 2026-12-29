@@ -32,13 +32,16 @@ only, never by ear, so please listen to every voice and the lip sync.
 
 | # | Length | Please look at |
 |---|---|---|
-| 47 | 10.2s | Hat and wings in front of the stilled windmill; he holds nearly still at the end |
-| 48 | 10.8s | The rainbow is drawn in, growing from the right at about 2s; it stays through the outro |
+| 47 | 10.2s | Second version: his whole hat now stays. Hat and wings in front of the stilled windmill; he holds nearly still at the end |
+| 48 | 10.8s | The rainbow is drawn in, growing from the right at about 2s; it stays through the outro, now behind the windmill too |
 | 49 | 10.7s | The freeze is held a bit longer; the windmill is mostly hidden behind him after 3s |
 | 50 | 10.6s | The light switches from red to green at about 2.3s, in one step like a real light |
 | 51 | 10.5s | Leftover mud was painted out, some foam stays on his wings; he turns away while washing |
 | 52 | 10.2s | Clover smells the flower quietly for about a second; she holds nearly still at the end |
 | 53 | 10.5s | Rocco crouches beside Nugget for the whispered line |
 | 54 | 10.6s | Seeds crossing the windmill at about 3s were redrawn; Veo's own puff sound |
-| 55 | 10.5s | The last block goes on at about 2s; a second wrench on the bench was painted out |
+| 55 | 10.5s | The last block goes on at about 2s; a second wrench on the bench and the sails' moving shadow were removed |
 | 56 | 10.4s | The yawn, with Veo's own yawn sound; he ends with sleepy half-closed eyes |
+
+Second versions (Dec 29): outro colours matched to the main clip in all ten; hat fixed in 47;
+rainbow fixed in 48's outro; windmill shadow removed in 55. The sound did not change.
