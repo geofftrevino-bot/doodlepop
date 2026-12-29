@@ -48,6 +48,7 @@ the user ("closest existing: Short 14 — different because …").
 | 22 | Rocco's New Year Countdown | Rocco | windmill field | the new year is coming | count down three, two, one, then cheer | counting backwards | — (his wings) |
 | 23 | Look How You've Grown! | Clover (+ Nugget) | garden bench | has Nugget grown? | he stands by last year's line and is taller | growing up / measuring | growing post with one red line |
 | 24 | Sprocket's Secret Spinner | Sprocket | workshop | what makes a pinwheel spin? | he blows on it | moving air (wind) pushes things | yellow pinwheel |
+| 25 | Rocco's Quiet Voice | Rocco (+ Nugget) | barn interior | he booms good morning beside sleeping Nugget | he drops to a whisper | use a quiet voice when someone is sleeping | hay stack (Nugget's bed) |
 | ~~21~~ | The Rattly Tractor — **SHELVED** | Sprocket | tractor yard | tractor rattles | tighten a loose bolt | listen for the problem | tractor, screwdriver |
 
 **The Rattly Tractor was shelved (2026-11-12)**: a duplicate of Short 14 (same
@@ -62,7 +63,7 @@ isn't tried a fourth time.
 - **Sprocket:** a loose bolt / tighten it (14, 18, 21); fixing the tractor (4,
   14, 21); "what is this tool?" (6, 10);
   a pinwheel / breath makes wind (24).
-- **Rocco:** the tractor's sound (11); job lists / routines (9, 15);
+- **Rocco:** quiet voice / someone asleep (25); the tractor's sound (11); job lists / routines (9, 15);
   counting down / New Year (22).
 - **Clover:** watering a plant / what plants need (3, 8, 16); naming colours (13);
   measuring how Nugget has grown (23).

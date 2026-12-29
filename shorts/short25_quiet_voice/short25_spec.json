@@ -1,0 +1,126 @@
+{
+  "title": "Rocco: Rocco's Quiet Voice",
+  "character": "rocco",
+  "cast": [
+    "rocco",
+    "nugget"
+  ],
+  "voice": {
+    "name": "Rocco",
+    "id": "YaTcUhI4B60lebDaAPcL",
+    "model": "eleven_v4, party then secret, fitted to Veo's mouth spans"
+  },
+  "take": "short25_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Good morning, farm!",
+      "take": [
+        0.08,
+        1.84
+      ],
+      "at": 0.08,
+      "note": "PARTY. Speech 0.14-1.74."
+    },
+    {
+      "text": "Oops.",
+      "take": [
+        2.28,
+        2.92
+      ],
+      "at": 2.28,
+      "note": "SECRET. 2.34-2.82, looking down at Nugget."
+    },
+    {
+      "text": "Nugget's sleeping.",
+      "take": [
+        3.52,
+        4.74
+      ],
+      "at": 3.52,
+      "note": "SECRET. 3.58-4.66."
+    },
+    {
+      "text": "Use a quiet voice.",
+      "take": [
+        5.02,
+        6.52
+      ],
+      "at": 5.02,
+      "note": "SECRET. 5.10-6.44."
+    }
+  ],
+  "tones": [
+    "party",
+    "secret",
+    "secret",
+    "secret",
+    "lands secret"
+  ],
+  "signoff": {
+    "file": "short25_vo_rocco_signoff.mp3",
+    "at": 7.17,
+    "note": "Secret outro at natural speed, beat trimmed by 0.08s. Tail beak 0.5-2.4s with closes at 0.83 and 1.25 (12 fps face grid)."
+  },
+  "keep_dynamics": true,
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "video": {
+    "start_frame": "short25_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "ROCCO booms good morning in the barn, spots sidekick NUGGET asleep on the hay, and drops to a whisper. Only Rocco speaks. No music.",
+    "negative": [
+      "chick waking up",
+      "chick talking",
+      "chick beak moving",
+      "second chick",
+      "see-through wings",
+      "wing covering the beak",
+      "camera push-in",
+      "scene change",
+      "music",
+      "text"
+    ]
+  },
+  "beats": [
+    {
+      "from": 0.14,
+      "to": 1.74,
+      "mouth": "open",
+      "action": "ACCEPTED v1: wings up, 'Good morning, farm!'"
+    },
+    {
+      "from": 1.8,
+      "to": 3.5,
+      "mouth": "open",
+      "action": "ACCEPTED v1: turns, sees Nugget, lowers his wings, 'Oops.' at 2.3-2.8"
+    },
+    {
+      "from": 3.58,
+      "to": 4.66,
+      "mouth": "open",
+      "action": "ACCEPTED v1: back to the viewer, 'Nugget's sleeping.'"
+    },
+    {
+      "from": 5.1,
+      "to": 6.44,
+      "mouth": "open",
+      "action": "ACCEPTED v1: 'Use a quiet voice.'"
+    }
+  ],
+  "notes": "10 words + sign-off. Teaches: use a quiet voice when someone is sleeping. Closest Short is 11 (same lead, about sound; different problem, answer, lesson and prop). short25_clip_tail_clean.mp4 = the plain red hat band grew white dots at 0.29-0.63s when he dipped his head; repainted plain red (local, free).",
+  "shots": [
+    {
+      "clip": "short25_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.75,
+      "start_frame": "short25_still.png",
+      "note": "Cut at 6.75 (frame 161 is the tail's start frame): beak closed, eyes open. From ~6.8 to 7.6 Nugget's beak opens and his wings lift."
+    }
+  ],
+  "tail": {
+    "clip": "short25_clip_tail_clean.mp4",
+    "use": 3.1,
+    "note": "Lite, silent. Cut at 3.1 on the held closed smile, before the wing drops."
+  },
+  "history": "APPROVED FINAL 2026-12-28 (short25_final.mp4, 9.85s, -14.1 LUFS). Party, then secret; first use of the secret outro gesture. 4,041 credits, ~$0.67 charged (image and both clips at a 50% offer; ~$1.29 list): one still, one main clip, one silent tail, no re-rolls. ElevenLabs flow 6XkOaUutZpF9JFx2mcJw (Pro workspace)."
+}
