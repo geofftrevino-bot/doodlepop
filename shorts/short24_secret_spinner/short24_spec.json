@@ -60,6 +60,7 @@
     "at": 7.32,
     "note": "Party outro: first half atempo 1.12, beat trimmed, anything at natural speed. Tail mouth 0.25-2.6 with a close at 0.67 (12 fps face grid)."
   },
+  "keep_dynamics": true,
   "sfx": [],
   "music": "audio/theme/theme_sting.mp3",
   "video": {

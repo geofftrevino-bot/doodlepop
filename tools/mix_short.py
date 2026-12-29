@@ -456,8 +456,22 @@ def loudnorm_2pass(src, dst, i, tp):
         "-ac", "2", dst)
 
 
+def static_gain(src, dst, i, tp):
+    """One fixed gain to reach loudness i, then a peak limiter. loudnorm falls back to auto-levelling
+    when a mix has quiet and loud lines, which lifts a whisper to the level of a cheer."""
+    gain = 0.0
+    for _ in range(3):  # the limiter takes a little loudness back, so measure and correct
+        run("-i", src, "-af", f"volume={gain:.2f}dB,aresample=192000,"
+            f"alimiter=limit={10 ** (tp / 20):.4f}:attack=2:release=60:level=false,aresample={SR}", "-ac", "2", dst)
+        got = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", ffmpeg_log("-i", dst, "-af", "ebur128", "-f", "null", "-"))[-1])
+        if abs(i - got) < 0.1:
+            break
+        gain += i - got
+
+
 def cmd_mix(a):
     sp = Spec(a.spec)
+    level = static_gain if sp.d.get("keep_dynamics") else loudnorm_2pass
     pic_len = sp.picture()[2]
     lines = sp.lines()
     so_file, so_at = sp.signoff(lines)
@@ -470,7 +484,7 @@ def cmd_mix(a):
     with tempfile.TemporaryDirectory() as t:
         p = lambda n: os.path.join(t, n)
         voice_bus(sp, lines, p("bus.wav"), total, with_signoff=True)
-        loudnorm_2pass(p("bus.wav"), p("vo.wav"), -16, -2)
+        level(p("bus.wav"), p("vo.wav"), -16, -2)
         stems = [p("vo.wav")]
         for k, fx in enumerate(sp.d.get("sfx", [])):
             run("-i", sp.res(fx["file"]), "-af",
@@ -488,7 +502,7 @@ def cmd_mix(a):
         ins = sum((["-i", s] for s in stems), [])
         run(*ins, "-filter_complex",
             f"amix=inputs={len(stems)}:normalize=0:duration=longest,atrim=0:{total}", p("sum.wav"))
-        loudnorm_2pass(p("sum.wav"), p("master.wav"), -14, -1.5)
+        level(p("sum.wav"), p("master.wav"), -14, -1.5)
         ins, vf = video_join(sp.segments(), first=1)
         vf += f";[vj]tpad=stop_mode=clone:stop_duration={hold}[v]"
         run("-i", p("master.wav"), *ins, "-filter_complex", vf, "-map", "[v]", "-map", "0:a",
