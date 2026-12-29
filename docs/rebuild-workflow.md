@@ -723,7 +723,7 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   still sails, and check it against `refs/props/windmill_standard.png` in the first and last frame.
 - **Cost:** about 65,000 credits, ~$10.70 for ten (~$1.07 each) including one redo.
 
-### Shorts 47-56 (Dec 2026) — third batch of ten, test versions
+### Shorts 47-56 (Dec 2026) — third batch of ten, all approved
 
 - **Scene ref plus attached pose ref worked:** all ten stills came from the approved pairs.
 - **Veo lite turned the windmill's sails in all six Shorts that show it (47-50, 54, 55)**, though
@@ -754,4 +754,4 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   same picture: size, place and background then match (51).
 - **Things grow in the corners and behind props** (a striped stick 54, a second wrench 55). Look at
   an enlarged crop round every prop, not only the whole frame.
-- **Cost:** about 73,000 credits, ~$12 for ten (~$1.20 each) including two redos (51, 52).
+- **Cost:** about 78,000 credits, ~$13 for ten (~$1.30 each) including three redos (51 twice, 52).

@@ -25,9 +25,9 @@ and an attached pose picture (`plan-shorts-47-56.png` shows them).
 - 54: only one dandelion; the seeds leave it and the bare stem stays in her paw.
 - Windmill sails stay still. Step through every prop change frame by frame before showing it.
 
-## Review list (test versions, awaiting approval)
+## Review list (all ten approved as final, 2026-12-29)
 
-Watch `shorts/shortNN_*/shortNN_test.mp4`. The sound was checked by measurement and transcript
+Watch `shorts/shortNN_*/shortNN_final.mp4`. The sound was checked by measurement and transcript
 only, never by ear, so please listen to every voice and the lip sync.
 
 | # | Length | Please look at |

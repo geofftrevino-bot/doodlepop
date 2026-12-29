@@ -70,16 +70,16 @@ the user ("closest existing: Short 14 — different because …").
 | 44 | Clover: Will It Float? | Clover | garden_beds | will an orange float? | it floats | oranges float | orange, tub |
 | 45 | Nugget's Peekaboo | Nugget (hero) | fence_lawn | where's Nugget? | peekaboo | I always come back | barrel |
 | 46 | Sprocket's Music | Sprocket | workshop_pegboard | what sound do pots make? | taps them | pots make music | three pots, drumsticks |
-| 47 | Rocco's Morning Stretch *(test)* | Rocco | windmill_field | good morning, stretch with me | reaches up high | stretching wakes us up | — |
-| 48 | Clover's Rainbow *(test)* | Clover | garden_beds | what's up there? | a rainbow | sun and rain make rainbows | rainbow |
-| 49 | Nugget's Freeze Dance *(test)* | Nugget (hero) | fence_lawn | dance with me | freeze! | I can stop my body | — |
-| 50 | Sprocket's Stop and Go *(test)* | Sprocket | tractor_yard | red means stop | the light turns green | green means go | toy traffic light |
-| 51 | Nugget's Clean Wings *(test)* | Nugget (hero) | barn_int, day | sticky, muddy wings | washes them | soap washes dirt away | tub of bubbles |
-| 52 | Clover Says Thank You *(test)* | Clover (+ Nugget) | garden_bench | is that for me? | says thank you | thank you feels nice | pink flower |
-| 53 | Rocco: Big and Little *(test)* | Rocco (+ Nugget) | barn_int | I'm big | Nugget is little | big and little are friends | — |
-| 54 | Clover's Dandelion *(test)* | Clover | fence_flowers | ready? big puff | seeds fly away | seeds travel on the wind | dandelion |
-| 55 | Sprocket's Tall Tower *(test)* | Sprocket | workshop_bench | can I build it tall? | last block on top | big blocks go first | three blocks |
-| 56 | Nugget's Sleepy Time *(test)* | Nugget (hero) | barn_int, evening | I'm not sleepy | a big yawn | a yawn means bedtime | — |
+| 47 | Rocco's Morning Stretch | Rocco | windmill_field | good morning, stretch with me | reaches up high | stretching wakes us up | — |
+| 48 | Clover's Rainbow | Clover | garden_beds | what's up there? | a rainbow | sun and rain make rainbows | rainbow |
+| 49 | Nugget's Freeze Dance | Nugget (hero) | fence_lawn | dance with me | freeze! | I can stop my body | — |
+| 50 | Sprocket's Stop and Go | Sprocket | tractor_yard | red means stop | the light turns green | green means go | toy traffic light |
+| 51 | Nugget's Clean Wings | Nugget (hero) | barn_int, day | sticky, muddy wings | washes them | soap washes dirt away | tub of bubbles |
+| 52 | Clover Says Thank You | Clover (+ Nugget) | garden_bench | is that for me? | says thank you | thank you feels nice | pink flower |
+| 53 | Rocco: Big and Little | Rocco (+ Nugget) | barn_int | I'm big | Nugget is little | big and little are friends | — |
+| 54 | Clover's Dandelion | Clover | fence_flowers | ready? big puff | seeds fly away | seeds travel on the wind | dandelion |
+| 55 | Sprocket's Tall Tower | Sprocket | workshop_bench | can I build it tall? | last block on top | big blocks go first | three blocks |
+| 56 | Nugget's Sleepy Time | Nugget (hero) | barn_int, evening | I'm not sleepy | a big yawn | a yawn means bedtime | — |
 | ~~21~~ | The Rattly Tractor — **SHELVED** | Sprocket | tractor yard | tractor rattles | tighten a loose bolt | listen for the problem | tractor, screwdriver |
 
 **The Rattly Tractor was shelved (2026-11-12)**: a duplicate of Short 14 (same

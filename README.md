@@ -95,16 +95,16 @@ archive/                  superseded takes, old doc versions, exact duplicates
 | 44 | `short44_will_it_float` | Clover |
 | 45 | `short45_peekaboo` | Nugget |
 | 46 | `short46_music` | Sprocket |
-| 47 | `short47_stretch` | Rocco (test, awaiting approval) |
-| 48 | `short48_rainbow` | Clover (test, awaiting approval) |
-| 49 | `short49_freeze_dance` | Nugget (test, awaiting approval) |
-| 50 | `short50_stop_go` | Sprocket (test, awaiting approval) |
-| 51 | `short51_clean_wings` | Nugget (test, awaiting approval) |
-| 52 | `short52_thank_you` | Clover (test, awaiting approval) |
-| 53 | `short53_big_little` | Rocco (test, awaiting approval) |
-| 54 | `short54_dandelion` | Clover (test, awaiting approval) |
-| 55 | `short55_tall_tower` | Sprocket (test, awaiting approval) |
-| 56 | `short56_sleepy_time` | Nugget (test, awaiting approval) |
+| 47 | `short47_stretch` | Rocco |
+| 48 | `short48_rainbow` | Clover |
+| 49 | `short49_freeze_dance` | Nugget |
+| 50 | `short50_stop_go` | Sprocket |
+| 51 | `short51_clean_wings` | Nugget |
+| 52 | `short52_thank_you` | Clover |
+| 53 | `short53_big_little` | Rocco |
+| 54 | `short54_dandelion` | Clover |
+| 55 | `short55_tall_tower` | Sprocket |
+| 56 | `short56_sleepy_time` | Nugget |
 
 ## Naming convention
 
