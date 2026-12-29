@@ -70,6 +70,7 @@ all landed the same way, consider another landing, but the story decides.
 |---|---|---|---|---|
 | 23 | Clover | party all through | party | approved; main lines re-voiced after the clip |
 | 24 | Sprocket | secret, secret, party, party | party | approved; first mixed Short, the turn is the pinwheel spinning; all lines re-voiced |
+| 25 | Rocco | party, then secret, secret, secret | secret | approved; the turn is seeing Nugget asleep; whispers +6.5 dB, about 4 dB under the party line; all lines re-voiced |
 
 **Targets to match:** `audio/tones/tone_<character>_<mood>.mp3`, three typical main
 lines each. They are references: match the feeling, never reuse the lines or copy

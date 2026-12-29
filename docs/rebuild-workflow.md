@@ -638,3 +638,23 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 - **Mixed tones need `keep_dynamics`** in the spec (see `docs/tone-standard.md`).
 - **Tail:** mouth 0.25-2.6s with a close at 0.67s. Sprocket's party outro: "We can
   fix" at `atempo` 1.12, beat trimmed to ~0.1s, "anything!" at natural speed. Cut at 3.2s.
+
+### Short 25 (Dec 2026) — party to secret, with a sleeping sidekick
+
+- **Loud to hushed worked on lite**: still, main and tail all first try, 4,041 credits,
+  ~$0.67 charged, ~$1.29 list. One line before the silent beat kept the order right. Veo
+  put "Oops." on the look at Nugget instead of after it, which played better.
+- **Two refs were enough for the still** (scene + sidekick Nugget). Refs add to the
+  price: four came to $0.60 list, two to $0.40. Skip the pose and identity refs when
+  the scene ref already shows the lead on-model.
+- **Crop the still tighter to lift a small character out of the bottom 30%**, instead of
+  paying for another still (`crop=1368:2432:168:320` here).
+- **A sleeping sidekick still moves.** Nugget's eyes stayed shut, but his beak opened and
+  his wings lifted at 6.8-7.6s, once Rocco had stopped talking. Cut before it (6.75s).
+- **Rocco's hat band grew white polka dots when he dipped his head** (tail, 0.29-0.63s).
+  Repainted plain red locally, free. Say "a plain red band, no dots" in his prompts and
+  check the band whenever his head tips.
+- **Secret gesture:** name the side of the picture for the raised wing (away from the
+  other character) and ask for clear space beside the beak. It stayed clear.
+- **Tail:** beak 0.5-2.4s. Rocco's secret outro at natural speed, beat trimmed by 0.08s.
+  Cut at 3.1s, before the wing drops.
