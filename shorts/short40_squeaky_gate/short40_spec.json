@@ -72,12 +72,17 @@
       "from": 0.0,
       "use": 7.417,
       "start_frame": "short40_still.png",
-      "note": "Accepted first try. The oil fell on the ground, so the drop was redrawn landing on the hinge and the puddle painted out."
+      "note": "Accepted first try. The oil fell on the ground, so the drop was redrawn landing on the hinge and the puddle painted out. The windmill stood on a hill that faded into sky: replaced with the standard windmill (still sails) on a solid green hill, in the tail too."
     }
   ],
   "tail": {
     "clip": "short40_clip_tail.mp4",
     "use": 3.9,
     "note": "Lite, silent, natural speed. Veo dropped the oil can after 2.7s; his arm and the can are held in place locally."
+  },
+  "refs": {
+    "scene": "refs/scenes/sprocket_barn_ext.png",
+    "pose": null,
+    "pose_note": "Missed: the pose was only described in words. The user asked for pose references from Short 47 on."
   }
 }

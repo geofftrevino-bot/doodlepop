@@ -24,12 +24,12 @@ only, never by ear, so please listen to every voice and the lip sync.
 
 | # | Length | Please look at |
 |---|---|---|
-| 37 | 10.6s | A leftover closed umbrella was painted out beside the pole; he holds still for the last 0.4s while the rain falls |
+| 37 | 10.6s | **Fixed after review:** the umbrella now opens on screen. A leftover closed umbrella was painted out beside the pole; he holds still for the last 0.4s while the rain falls |
 | 38 | 11.0s | Whisper, then party, then teacher voice |
 | 39 | 10.6s | The shadow copies him |
-| 40 | 11.3s | The oil drop and shiny hinge are drawn in; in the outro his arm and the oil can are held still from 2.7s |
+| 40 | 11.3s | **Fixed after review:** standard windmill on a solid hill. The oil drop and shiny hinge are drawn in; in the outro his arm and the oil can are held still from 2.7s |
 | 41 | 9.8s | He looks calmer rather than taking a big visible breath; "I feel grumpy" is about 25% faster than recorded |
-| 42 | 10.5s | The colour words are about 20-35% faster than recorded |
+| 42 | 10.5s | Its windmill still has the old rainbow tower. The colour words are about 20-35% faster than recorded |
 | 43 | 10.4s | The ball was repainted as a plain red ball; rolling sound |
 | 44 | 9.9s | Whisper, then party, then teacher voice |
 | 45 | 11.3s | He ducks low in the barrel; his wingtips were painted out |

@@ -73,5 +73,10 @@
     "clip": "short38_clip_tail.mp4",
     "use": 3.7,
     "note": "Lite, silent, natural speed."
+  },
+  "refs": {
+    "scene": "refs/scenes/clover_windmill_field.png",
+    "pose": null,
+    "pose_note": "Missed: the pose was only described in words. The user asked for pose references from Short 47 on."
   }
 }

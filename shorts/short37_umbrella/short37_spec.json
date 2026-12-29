@@ -66,12 +66,17 @@
       "from": 0.0,
       "use": 7.5,
       "start_frame": "short37_still.png",
-      "note": "Accepted first try. A leftover closed umbrella behind the pole was painted out locally."
+      "note": "Accepted first try. A leftover closed umbrella behind the pole was painted out locally. The umbrella popped open in two frames, so a ten-frame opening (29-38) was built from its own canopy."
     }
   ],
   "tail": {
     "clip": "short37_clip_tail.mp4",
     "use": 3.1,
     "note": "Lite, silent; sped up to match the approved outro, last pose held with the rain still falling."
+  },
+  "refs": {
+    "scene": "refs/scenes/rocco_barn_ext.png",
+    "pose": null,
+    "pose_note": "Missed: the pose was only described in words. The user asked for pose references from Short 47 on."
   }
 }

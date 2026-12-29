@@ -104,8 +104,11 @@ fence. The widest, prettiest plate.
 
 ## CONTINUITY RULES
 
-1. **The windmill is always rainbow-sailed with a cream tower.** It appears in
-   six of seven plates and anchors the geography.
+1. **One windmill: `refs/props/windmill_standard.png`** (cut from
+   `rocco_windmill_field.png`). Cream tower, red cone roof with a small knob, one
+   arched blue window, brown band, brown door, four rainbow sails with red at the
+   tips. It stands on solid ground, its sails stay still, and nothing else is
+   attached to it. It appears in six of seven plates and anchors the geography.
 2. **The barn is red with a slate-grey roof and a silo.** Not brown, not
    maroon. White X-braced doors.
 3. **Fencing is natural wood split-rail.** The white picket fence only appears
@@ -169,6 +172,18 @@ in `refs/scenes/_sheets/`. Four sets per character (two for Nugget).
   tower, red barn with slate-grey roof and silo, split-rail fence, deep blue sky
   with chunky clouds; warm bright light indoors).
 - No other characters, no text.
+
+### Standard-windmill versions (`_v2`, made 2026-12-29, **waiting for the user's approval**)
+
+Nine scene refs drew the windmill differently: `rocco_fence_gate` had a rainbow tower and a
+grey roof, and `sprocket_barn_ext` had its hill fading into sky, so the windmill floated.
+Each has a `_v2` beside it with the standard windmill (and a solid hill for Sprocket); the only
+other change is one cloud removed behind the sails in `sprocket_workshop_bench`. Before and after: `_sheets/windmill_v2_before_after.png`. Once approved, start every
+new Short from the `_v2`. The other five need none: two already match, three show no windmill.
+
+`rocco_barn_ext` `rocco_fence_gate` `clover_fence_flowers` `clover_garden_beds`
+`clover_garden_bench` `sprocket_barn_ext` `sprocket_tractor_yard` `sprocket_workshop_bench`
+`nugget_fence_lawn`
 
 ### Rocco (approved 2026-11-11)
 

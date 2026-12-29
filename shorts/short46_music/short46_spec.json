@@ -79,5 +79,10 @@
     "clip": "short46_clip_tail.mp4",
     "use": 3.25,
     "note": "Lite, silent. Veo rolled a drum into the scene from 2.8s, so frames before it are slowed into the hold."
+  },
+  "refs": {
+    "scene": "refs/scenes/sprocket_workshop_pegboard.png",
+    "pose": null,
+    "pose_note": "Missed: the pose was only described in words. The user asked for pose references from Short 47 on."
   }
 }
