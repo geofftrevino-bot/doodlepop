@@ -161,18 +161,13 @@ ElevenLabs workspaces and only the Pro one has the voices.
    Veo's late camera push-in (usually the last ~0.7s). Never on a blink. Save it
    as `shortNN_tailstart.png`; **the main clip ends at this exact frame** (main
    `use` = its time), so there's no jump back at the cut.
-10. **Size the sign-off's SPEAKING window to the shared recording's real length**
-    (trim its silence and measure it): Rocco 2.09s, Nugget ~2.0s, Sprocket 1.18s,
-    Clover 1.10s. Mouth closed 0–0.3s, SPEAKING 0.3s to 0.3s + that length,
-    mouth closed after; only the sign-off in quotes; face to camera, no walking.
-    This is what made the Short 10, 2 and 19 tails sync with no lip-sync pass
-    (Short 19: a 2.1s window for Rocco's 2.09s line gave a 2.08s mouth).
-    **But Veo won't mouth "we can fix anything!" in under ~1.7s**, whatever the
-    window: Short 18 (2s window, Sprocket) gave 1.78s and Short 20 (1.1s window,
-    Clover) gave 1.72s. So Sprocket's and Clover's short recordings never fill the
-    mouth: slow them at most 15% (`atempo` 0.87), put the first word on the mouth
-    onset, and accept ~0.4s of mouth after the audio — or re-record those two
-    shared sign-offs at ~1.8s once. **Run the tail silent (`generate_audio:
+10. **Pick the outro mood first: party, classroom or secret**
+    (`docs/outro-standard.md`: when to use each, the gesture, the file lengths).
+    Name it in the plan. Then **size the SPEAKING window to that recording's
+    length** (2.0-2.35s): mouth closed 0-0.3s, SPEAKING from 0.3s, mouth closed
+    after, holding the end of the gesture; only the sign-off in quotes; face to
+    camera, no walking. The old 1.1-1.2s Clover and Sprocket recordings trailed off
+    because Veo won't mouth the line in under ~1.7s. **Run the tail silent (`generate_audio:
     false`, $0.80 — rule C2)** and read the mouth span off a 6–8 fps face grid
     of the tail (first and last frame with the mouth open). Grid it and cut before the push-in, walk-off, or any extra
     unscripted word ("Huh?", "Ha.") Veo adds after the line.
@@ -199,8 +194,8 @@ ElevenLabs workspaces and only the Pro one has the voices.
 
 **Assemble**
 14. Take = the main clip's converted voice. **Sign-off = the shared
-    `audio/signoffs/signoff_<character>.mp3`**, silence trimmed, at natural speed
-    (or `atempo` 0.9–1.1 at most), saved as `shortNN_vo_<character>_signoff.mp3`.
+    `audio/signoffs/signoff_<character>_<mood>.mp3`**, silence trimmed, at natural speed
+    (or `atempo` 0.9–1.15 at most, trimming the beat first), saved as `shortNN_vo_<character>_signoff.mp3`.
     Never voice-change the tail: on short clips the voice changer garbles words
     ("anythang", "Let him fix for me the lineman") and makes the first word
     halting. Check the shared file is in the right character's voice first

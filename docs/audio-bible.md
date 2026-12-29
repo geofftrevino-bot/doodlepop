@@ -216,7 +216,7 @@ gone. That applies to voices, music, and SFX equally.
 after a colours or counting Short is a non-sequitur; "We can fix anything!" is
 the show's promise and fits after any episode.
 
-**Record each once per character, reuse forever:**
+**Record once, reuse forever** (the sign-off has three moods per character):
 
 ```
 We can fix anything!
@@ -225,11 +225,11 @@ We can fix anything!
 Let's fix it!
 ```
 
-Files: `audio/signoffs/signoff_rocco.mp3`, `signoff_clover.mp3`, `signoff_sprocket.mp3`,
-`signoff_nugget.mp3` · `audio/catchphrases/catch_rocco.mp3` … (same pattern)
+Files: `audio/signoffs/signoff_<character>_<mood>.mp3` (three moods each: party,
+classroom, secret; see `docs/outro-standard.md`) · `audio/catchphrases/catch_rocco.mp3` … (same pattern)
 
-Delivery: bright, confident, shared — the whole cast owns it. Same energy every
-time. Kids will start saying it before the character does.
+Delivery: always "We can fix…" + a short beat + "anything!", in the mood that
+suits the Short. The shape never changes, so kids can say it along.
 
 **Existing Shorts:** the sign-off sits at the end of the mix, so swapping it is
 an audio-only remix — no video regeneration. "We can fix anything!" runs about
