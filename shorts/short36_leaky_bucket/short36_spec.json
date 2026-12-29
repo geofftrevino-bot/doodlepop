@@ -1,0 +1,76 @@
+{
+  "title": "Sprocket: Sprocket Fixes a Leak",
+  "character": "sprocket",
+  "cast": [
+    "sprocket"
+  ],
+  "voice": {
+    "name": "Sprocket",
+    "id": "7cz9fvECOZ5B0zNWkN2v",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short36_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Uh-oh. A leaky bucket!",
+      "take": [
+        0.36,
+        2.8
+      ],
+      "at": 0.36,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "No more drips!",
+      "take": [
+        3.28,
+        4.78
+      ],
+      "at": 3.28,
+      "note": "PARTY"
+    },
+    {
+      "text": "Patches fix holes!",
+      "take": [
+        4.96,
+        6.66
+      ],
+      "at": 4.96,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short36_vo_sprocket_signoff.mp3",
+    "at": 7.65,
+    "note": "Approved party outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short36_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Sprocket puts a round red patch on a leaking bucket. No music."
+  },
+  "notes": "Teaches: a patch fixes a hole. See docs/plan-shorts-27-36.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short36_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.25,
+      "start_frame": "short36_still.png",
+      "note": "Accepted first try. Veo put the patch just above the hole, so the hole is painted over locally from frame 63 (clip and tail), as if the patch covered it."
+    }
+  ],
+  "tail": {
+    "clip": "short36_clip_tail.mp4",
+    "use": 3.8,
+    "note": "Lite, silent, natural speed; hole painted over."
+  }
+}

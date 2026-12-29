@@ -50,6 +50,16 @@ the user ("closest existing: Short 14 — different because …").
 | 24 | Sprocket's Secret Spinner | Sprocket | workshop | what makes a pinwheel spin? | he blows on it | moving air (wind) pushes things | yellow pinwheel |
 | 25 | Rocco's Quiet Voice | Rocco (+ Nugget) | barn interior | he booms good morning beside sleeping Nugget | he drops to a whisper | use a quiet voice when someone is sleeping | hay stack (Nugget's bed) |
 | 26 | Nugget Finds a Circle | Nugget (hero) | barn interior | what shape is the wheel? | it's a circle, round and round | shapes: circles; wheels are circles | wagon wheel on a hay bale |
+| 27 | Clover's Busy Bee | Clover | fence_flowers | what is the bee doing? | she visits every flower | bees help flowers grow | sunflower, bee |
+| 28 | Sprocket's Sticky Magnet | Sprocket | workshop_bench | what does a magnet do? | the spoon sticks | magnets pull metal | red magnet, spoon |
+| 29 | Rocco Tries a Strawberry | Rocco | windmill_field | a food he's never tried | he eats it: yum | trying something new | strawberry |
+| 30 | Nugget's Little Light | Nugget (hero) | barn_int, evening | the barn is dark | a lantern glows | a little light helps you feel brave | lantern on a hay bale |
+| 31 | Clover Shares | Clover (+ Nugget) | garden_beds | two apples, two friends | one each | sharing is fun | two apples, bench |
+| 32 | Sprocket: Heavy and Light | Sprocket | barn_ext | the pumpkin won't lift | the feather does | opposites: heavy / light | pumpkin, feather |
+| 33 | Nugget's Puddle | Nugget (hero) | fence_lawn | a puddle! | splash | rain makes puddles | puddle |
+| 34 | Rocco Says Sorry | Rocco (+ Nugget) | barn_ext | he bumped Nugget | he says sorry | sorry helps friends feel better | hay bale |
+| 35 | Clover's Nose Knows | Clover | garden_bench | what smells good? | berry pie | sense of smell | berry pie |
+| 36 | Sprocket Fixes a Leak | Sprocket | workshop_pegboard | the bucket leaks | press on a patch | patches fix holes | blue bucket, red patch |
 | ~~21~~ | The Rattly Tractor — **SHELVED** | Sprocket | tractor yard | tractor rattles | tighten a loose bolt | listen for the problem | tractor, screwdriver |
 
 **The Rattly Tractor was shelved (2026-11-12)**: a duplicate of Short 14 (same
@@ -63,24 +73,25 @@ isn't tried a fourth time.
 
 - **Sprocket:** a loose bolt / tighten it (14, 18, 21); fixing the tractor (4,
   14, 21); "what is this tool?" (6, 10);
-  a pinwheel / breath makes wind (24).
+  a pinwheel / breath makes wind (24); magnets (28); heavy and light (32); patching a
+  leaky bucket (36).
 - **Rocco:** quiet voice / someone asleep (25); the tractor's sound (11); job lists / routines (9, 15);
-  counting down / New Year (22).
+  counting down / New Year (22); trying a new food (29); saying sorry (34).
 - **Clover:** watering a plant / what plants need (3, 8, 16); naming colours (13);
-  measuring how Nugget has grown (23).
+  measuring how Nugget has grown (23); bees and flowers (27); sharing apples (31);
+  smelling a pie (35).
 - **Nugget:** counting carrots (12); sorting bolts (7); flying (17);
-  up and down (21); circles / the wagon wheel (26).
+  up and down (21); circles / the wagon wheel (26); scared of the dark / a lantern
+  (30); puddles and rain (33).
 - **Any character:** "this is <name>" intros (1–5).
 
 ## Fresh ground (not yet done — starting points, not scripts)
 
-- **Sprocket:** oil a squeaky gate hinge (listen → oil, not tighten); patch a
-  leaky bucket; measure twice (a too-short plank); the right tool for the job
+- **Sprocket:** oil a squeaky gate hinge (listen → oil, not tighten);
+  measure twice (a too-short plank); the right tool for the job
   (a hammer won't turn a screw); fixing something *with* a friend; a fix that
   doesn't work the first time.
-- **Rocco:** trying a new food (always eats corn, tries a strawberry); weather / what to wear; sharing (one bucket, two friends); saying
-  sorry; patterns (fence posts); big and small (barn vs. Nugget).
-- **Clover:** bees and flowers; seasons; planting a seed in a row; sharing
-  the harvest; how tall is a sunflower (measuring).
-- **Nugget:** shapes other than circles (square, triangle); helping Rocco tidy (sidekick); trying a new
-  food; being brave in the dark barn; opposites other than up/down (in/out, big/little).
+- **Rocco:** weather / what to wear; patterns (fence posts); big and small (barn vs. Nugget).
+- **Clover:** seasons; planting a seed in a row; how tall is a sunflower (measuring).
+- **Nugget:** shapes other than circles (square, triangle); helping Rocco tidy (sidekick); opposites other than up/down and
+  heavy/light (in/out, big/little).

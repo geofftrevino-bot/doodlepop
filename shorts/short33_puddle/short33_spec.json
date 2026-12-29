@@ -1,0 +1,76 @@
+{
+  "title": "Nugget: Nugget's Puddle",
+  "character": "nugget",
+  "cast": [
+    "nugget"
+  ],
+  "voice": {
+    "name": "Nugget",
+    "id": "wHdWNyHIEKti3ZPcVIFa",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short33_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Ooh, a puddle!",
+      "take": [
+        0.28,
+        1.92
+      ],
+      "at": 0.28,
+      "note": "PARTY"
+    },
+    {
+      "text": "Splash!",
+      "take": [
+        2.86,
+        3.82
+      ],
+      "at": 2.86,
+      "note": "PARTY"
+    },
+    {
+      "text": "Rain makes puddles!",
+      "take": [
+        4.82,
+        6.46
+      ],
+      "at": 4.82,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "party",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short33_vo_nugget_signoff.mp3",
+    "at": 7.67,
+    "note": "Approved party outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short33_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Hero NUGGET hops into a puddle. No music."
+  },
+  "notes": "Teaches: rain makes puddles. See docs/plan-shorts-27-36.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short33_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.25,
+      "start_frame": "short33_still.png",
+      "note": "Accepted first try. The still lost its barn and fence (open lawn)."
+    }
+  ],
+  "tail": {
+    "clip": "short33_clip_tail.mp4",
+    "use": 3.46,
+    "note": "Lite, silent; the end of the last word sped up locally to match the approved outro."
+  }
+}

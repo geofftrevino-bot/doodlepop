@@ -1,0 +1,76 @@
+{
+  "title": "Sprocket: Sprocket's Sticky Magnet",
+  "character": "sprocket",
+  "cast": [
+    "sprocket"
+  ],
+  "voice": {
+    "name": "Sprocket",
+    "id": "7cz9fvECOZ5B0zNWkN2v",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short28_vo_take.mp3",
+  "lines": [
+    {
+      "text": "This is a magnet.",
+      "take": [
+        0.52,
+        2.0
+      ],
+      "at": 0.52,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "It sticks!",
+      "take": [
+        2.3,
+        3.46
+      ],
+      "at": 2.3,
+      "note": "PARTY"
+    },
+    {
+      "text": "Magnets pull metal!",
+      "take": [
+        3.5,
+        5.22
+      ],
+      "at": 3.5,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short28_vo_sprocket_signoff.mp3",
+    "at": 5.85,
+    "note": "Approved party outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short28_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Sprocket holds a red horseshoe magnet; a metal spoon jumps up and sticks to it. No music."
+  },
+  "notes": "Teaches: magnets pull metal. See docs/plan-shorts-27-36.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short28_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 5.75,
+      "start_frame": "short28_still.png",
+      "note": "Two clips joined at frame 60 (2.5s). In the first clip the spoon fell off, so the second half is the one paid redo, started from the last good frame. Veo dissolves the scene from 5.85s, so cut at 5.75."
+    }
+  ],
+  "tail": {
+    "clip": "short28_clip_tail.mp4",
+    "use": 3.46,
+    "note": "Lite, silent. Veo lowered the magnet and lost the spoon after 2.75s, so frame 65 is held with the windmill still turning."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Nugget: Nugget's Little Light",
+  "character": "nugget",
+  "cast": [
+    "nugget"
+  ],
+  "voice": {
+    "name": "Nugget",
+    "id": "wHdWNyHIEKti3ZPcVIFa",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short30_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Ooh. It's dark in here.",
+      "take": [
+        0.12,
+        2.7
+      ],
+      "at": 0.12,
+      "note": "SECRET"
+    },
+    {
+      "text": "A little light!",
+      "take": [
+        2.88,
+        4.18
+      ],
+      "at": 2.88,
+      "note": "PARTY"
+    },
+    {
+      "text": "Now I feel brave!",
+      "take": [
+        5.06,
+        6.9
+      ],
+      "at": 5.06,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "secret",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short30_vo_nugget_signoff.mp3",
+    "at": 7.51,
+    "note": "Approved party outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short30_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Hero NUGGET in the dark barn; a lantern on a hay bale starts to glow. No music."
+  },
+  "notes": "Teaches: a little light helps when the dark feels scary. See docs/plan-shorts-27-36.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short30_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.25,
+      "start_frame": "short30_still.png",
+      "note": "Accepted first try. The lantern glows from ~1.7s. Blink and step from 7.6s, so cut at 7.25."
+    }
+  ],
+  "tail": {
+    "clip": "short30_clip_tail.mp4",
+    "use": 3.9,
+    "note": "Lite, silent, natural speed."
+  }
+}

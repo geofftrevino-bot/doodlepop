@@ -1,0 +1,76 @@
+{
+  "title": "Sprocket: Heavy and Light",
+  "character": "sprocket",
+  "cast": [
+    "sprocket"
+  ],
+  "voice": {
+    "name": "Sprocket",
+    "id": "7cz9fvECOZ5B0zNWkN2v",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short32_vo_take.mp3",
+  "lines": [
+    {
+      "text": "So heavy!",
+      "take": [
+        0.36,
+        1.62
+      ],
+      "at": 0.36,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "So light!",
+      "take": [
+        2.64,
+        3.72
+      ],
+      "at": 2.64,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Heavy, and light!",
+      "take": [
+        4.42,
+        6.26
+      ],
+      "at": 4.42,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "classroom",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short32_vo_sprocket_signoff.mp3",
+    "at": 7.46,
+    "note": "Approved classroom outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short32_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Sprocket pushes at a big pumpkin, then lifts a feather. No music."
+  },
+  "notes": "Teaches: opposites, heavy and light. See docs/plan-shorts-27-36.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short32_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.0,
+      "start_frame": "short32_still.png",
+      "note": "Accepted first try. The feather vanishes at 7.6s, so cut at 7.0."
+    }
+  ],
+  "tail": {
+    "clip": "short32_clip_tail.mp4",
+    "use": 3.44,
+    "note": "Lite, silent. Blink at 3.1s and the feather vanishes at 3.3s, so 2.3-3.0s is slowed locally into the hold."
+  }
+}

@@ -675,3 +675,22 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   the picture locally (that stretch at 1.6-2.5x) fitted it to the approved recording at
   natural speed, so no second tail was needed.
 - **Cost:** 7,476 credits, ~$1.23 charged, with only the images at half price.
+
+### Shorts 27-36 (Dec 2026) — ten Shorts in one batch, all approved
+
+- **Batching works.** One flow, all stills, then all clips, then all tails. One transcript of
+  the ten joined soundtracks (fixed 8s or 12s slots) replaces ten separate ones.
+- **Lite can't be trusted to eat or drop a prop.** Rocco let the strawberry fall twice, with
+  the redo prompt saying it never falls. Don't pay for a second try: end the shot on the bite,
+  or skip the frames after it and paint out the leftover locally (Short 29).
+- **Props vanish or drop near the end of a clip** (spoon 2.6s, apple 6s, feather 7.6s, and in
+  tails after ~2.7s). Look at the last 2 seconds at 12 frames a second before choosing the cut.
+  A still prop under a locked camera can be put back from an earlier frame, free (Short 31).
+- **Restart from the last good frame.** When only the second half of a clip is wrong, start a
+  4s clip from the last good frame ($0.32) instead of redoing 8s ($0.64) (Short 28).
+- **Check the prop does its job.** The patch landed beside the hole, so the hole was painted
+  over (Short 36).
+- **Transcribe the finished mix, not only the takes.** It caught a second "shh" in Short 27. Its word times also showed three outros starting late (28, 29, 31).
+- **Patch frames in one pass.** Mixing separately extracted frames slipped by a frame and
+  left a double edge.
+- **Cost:** about 67,800 credits, ~$11.19 for ten (~$1.12 each) including two redos.

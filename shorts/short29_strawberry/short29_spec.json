@@ -1,0 +1,76 @@
+{
+  "title": "Rocco: Rocco Tries a Strawberry",
+  "character": "rocco",
+  "cast": [
+    "rocco"
+  ],
+  "voice": {
+    "name": "Rocco",
+    "id": "YaTcUhI4B60lebDaAPcL",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short29_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Hmm. A strawberry?",
+      "take": [
+        0.1,
+        1.76
+      ],
+      "at": 0.1,
+      "note": "SECRET"
+    },
+    {
+      "text": "Yum! So sweet!",
+      "take": [
+        2.54,
+        4.98
+      ],
+      "at": 2.54,
+      "note": "PARTY"
+    },
+    {
+      "text": "I tried something new!",
+      "take": [
+        5.54,
+        6.96
+      ],
+      "at": 5.54,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "secret",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short29_vo_rocco_signoff.mp3",
+    "at": 7.715,
+    "note": "Approved party outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short29_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Rocco tries a strawberry for the first time. No music."
+  },
+  "notes": "Teaches: trying a new food. See docs/plan-shorts-27-36.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short29_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.375,
+      "start_frame": "short29_still.png",
+      "note": "Veo dropped the strawberry on the path in the first clip and again in the one paid redo. The first clip is used, fixed locally: five frames skipped at the bite, two wing frames repainted, the fallen strawberry painted out."
+    }
+  ],
+  "tail": {
+    "clip": "short29_clip_tail.mp4",
+    "use": 3.75,
+    "note": "Lite, silent, natural speed."
+  }
+}

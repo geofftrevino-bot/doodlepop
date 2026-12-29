@@ -1,0 +1,77 @@
+{
+  "title": "Clover: Clover Shares",
+  "character": "clover",
+  "cast": [
+    "clover",
+    "nugget"
+  ],
+  "voice": {
+    "name": "Clover",
+    "id": "EGiEBftkMhETd6Cyyfyj",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short31_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Look, two apples!",
+      "take": [
+        0.32,
+        2.26
+      ],
+      "at": 0.32,
+      "note": "PARTY"
+    },
+    {
+      "text": "One for you, one for me.",
+      "take": [
+        2.42,
+        4.58
+      ],
+      "at": 2.42,
+      "note": "PARTY"
+    },
+    {
+      "text": "Sharing is fun!",
+      "take": [
+        5.18,
+        6.66
+      ],
+      "at": 5.18,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "party",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short31_vo_clover_signoff.mp3",
+    "at": 7.76,
+    "note": "Approved party outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short31_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Clover and sidekick Nugget share two apples at a bench. No music."
+  },
+  "notes": "Teaches: sharing, one each. See docs/plan-shorts-27-36.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short31_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.5,
+      "start_frame": "short31_still.png",
+      "note": "Clover's own apple faded away from 6.05s; put back locally from frame 132 (camera and bench never move), free."
+    }
+  ],
+  "tail": {
+    "clip": "short31_clip_tail.mp4",
+    "use": 3.8,
+    "note": "Lite, silent; the last word slowed 1.3x locally to match the approved outro."
+  }
+}
