@@ -1,0 +1,87 @@
+{
+  "title": "Sprocket's Squeaky Gate",
+  "character": "sprocket",
+  "cast": [
+    "sprocket"
+  ],
+  "voice": {
+    "name": "Sprocket",
+    "id": "7cz9fvECOZ5B0zNWkN2v",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short40_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Squeak! Hear that gate?",
+      "take": [
+        0.38,
+        2.22
+      ],
+      "at": 0.38,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "All quiet now.",
+      "take": [
+        3.38,
+        4.9
+      ],
+      "at": 3.38,
+      "note": "SECRET"
+    },
+    {
+      "text": "Oil stops the squeak!",
+      "take": [
+        5.36,
+        7.02
+      ],
+      "at": 5.36,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "secret",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short40_vo_sprocket_signoff.mp3",
+    "at": 7.797,
+    "note": "Approved classroom outro, natural speed."
+  },
+  "sfx": [
+    {
+      "file": "short40_sfx_squeak.mp3",
+      "at": 2.33,
+      "gain_db": -2
+    }
+  ],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short40_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Sprocket oils a squeaky gate hinge. No music."
+  },
+  "notes": "Teaches: oil stops a squeak. See docs/plan-shorts-37-46.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short40_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.417,
+      "start_frame": "short40_still.png",
+      "note": "Accepted first try. The oil fell on the ground, so the drop was redrawn landing on the hinge and the puddle painted out. The windmill stood on a hill that faded into sky: replaced with the standard windmill (still sails) on a solid green hill, in the tail too."
+    }
+  ],
+  "tail": {
+    "clip": "short40_clip_tail.mp4",
+    "use": 3.9,
+    "note": "Lite, silent, natural speed. Veo dropped the oil can after 2.7s; his arm and the can are held in place locally."
+  },
+  "refs": {
+    "scene": "refs/scenes/sprocket_barn_ext.png",
+    "pose": null,
+    "pose_note": "Missed: the pose was only described in words. The user asked for pose references from Short 47 on."
+  }
+}

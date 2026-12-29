@@ -1,0 +1,81 @@
+{
+  "title": "Rocco's Pattern",
+  "character": "rocco",
+  "cast": [
+    "rocco"
+  ],
+  "voice": {
+    "name": "Rocco",
+    "id": "YaTcUhI4B60lebDaAPcL",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short42_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Red, yellow, red, yellow.",
+      "take": [
+        0.12,
+        2.59
+      ],
+      "at": 0.12,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Next is red!",
+      "take": [
+        2.66,
+        4.02
+      ],
+      "at": 2.66,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "That's a pattern!",
+      "take": [
+        4.48,
+        5.66
+      ],
+      "at": 4.48,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "classroom",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short42_vo_rocco_signoff.mp3",
+    "at": 7.16,
+    "note": "Approved classroom outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short42_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Rocco reads a line of red and yellow flags. No music."
+  },
+  "notes": "Teaches: patterns, what comes next. See docs/plan-shorts-37-46.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short42_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.5,
+      "start_frame": "short42_still.png",
+      "note": "Accepted first try."
+    }
+  ],
+  "tail": {
+    "clip": "short42_clip_tail.mp4",
+    "use": 3.95,
+    "note": "Lite, silent, natural speed."
+  },
+  "refs": {
+    "scene": "refs/scenes/rocco_fence_gate.png",
+    "pose": null,
+    "pose_note": "Missed: the pose was only described in words. The user asked for pose references from Short 47 on."
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "title": "Sprocket's Ramp",
+  "character": "sprocket",
+  "cast": [
+    "sprocket"
+  ],
+  "voice": {
+    "name": "Sprocket",
+    "id": "7cz9fvECOZ5B0zNWkN2v",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short43_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Ready, little ball?",
+      "take": [
+        0.42,
+        1.6
+      ],
+      "at": 0.42,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Down it goes!",
+      "take": [
+        2.52,
+        3.76
+      ],
+      "at": 2.52,
+      "note": "PARTY"
+    },
+    {
+      "text": "Ramps help things roll!",
+      "take": [
+        4.14,
+        5.98
+      ],
+      "at": 4.14,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short43_vo_sprocket_signoff.mp3",
+    "at": 7.175,
+    "note": "Approved party outro, natural speed."
+  },
+  "sfx": [
+    {
+      "file": "short43_sfx_roll.mp3",
+      "at": 1.6,
+      "gain_db": -4
+    }
+  ],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short43_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Sprocket lets a red ball roll down a plank ramp. No music."
+  },
+  "notes": "Teaches: ramps help things roll. See docs/plan-shorts-37-46.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short43_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.875,
+      "start_frame": "short43_still.png",
+      "note": "Accepted first try. Veo gave the ball bowling-ball holes, so a plain red ball was painted in locally. The scene dissolves from 7.2s, so cut at 6.875."
+    }
+  ],
+  "tail": {
+    "clip": "short43_clip_tail.mp4",
+    "use": 3.5,
+    "note": "Lite, silent; the end of the last word sped up locally. Veo rolled the ball away at 3.5s; it is held still locally."
+  },
+  "refs": {
+    "scene": "refs/scenes/sprocket_tractor_yard.png",
+    "pose": null,
+    "pose_note": "Missed: the pose was only described in words. The user asked for pose references from Short 47 on."
+  }
+}

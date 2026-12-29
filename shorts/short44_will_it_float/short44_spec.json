@@ -1,0 +1,81 @@
+{
+  "title": "Clover: Will It Float?",
+  "character": "clover",
+  "cast": [
+    "clover"
+  ],
+  "voice": {
+    "name": "Clover",
+    "id": "EGiEBftkMhETd6Cyyfyj",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short44_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Will this orange float?",
+      "take": [
+        0.44,
+        1.98
+      ],
+      "at": 0.44,
+      "note": "SECRET"
+    },
+    {
+      "text": "It floats!",
+      "take": [
+        2.98,
+        3.9
+      ],
+      "at": 2.98,
+      "note": "PARTY"
+    },
+    {
+      "text": "Oranges can float!",
+      "take": [
+        4.44,
+        6.04
+      ],
+      "at": 4.44,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "secret",
+    "party",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short44_vo_clover_signoff.mp3",
+    "at": 6.95,
+    "note": "Approved classroom outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short44_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Clover drops an orange into a tub of water. No music."
+  },
+  "notes": "Teaches: an orange floats. See docs/plan-shorts-37-46.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short44_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.5,
+      "start_frame": "short44_still.png",
+      "note": "Accepted first try. The scene dissolves from ~7.6s, so cut at 6.5."
+    }
+  ],
+  "tail": {
+    "clip": "short44_clip_tail.mp4",
+    "use": 3.4,
+    "note": "Lite, silent; the end of the last word sped up locally to match the approved outro."
+  },
+  "refs": {
+    "scene": "refs/scenes/clover_garden_beds.png",
+    "pose": null,
+    "pose_note": "Missed: the pose was only described in words. The user asked for pose references from Short 47 on."
+  }
+}

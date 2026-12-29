@@ -1,0 +1,81 @@
+{
+  "title": "Nugget's Shadow",
+  "character": "nugget",
+  "cast": [
+    "nugget"
+  ],
+  "voice": {
+    "name": "Nugget",
+    "id": "wHdWNyHIEKti3ZPcVIFa",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short39_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Who's that?",
+      "take": [
+        0.3,
+        1.16
+      ],
+      "at": 0.3,
+      "note": "SECRET"
+    },
+    {
+      "text": "It's my shadow!",
+      "take": [
+        1.44,
+        2.76
+      ],
+      "at": 1.44,
+      "note": "PARTY"
+    },
+    {
+      "text": "My shadow copies me!",
+      "take": [
+        2.92,
+        5.01
+      ],
+      "at": 2.92,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "secret",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short39_vo_nugget_signoff.mp3",
+    "at": 7.088,
+    "note": "Approved party outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short39_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Hero NUGGET finds his shadow on a sunny wall. No music."
+  },
+  "notes": "Teaches: what a shadow is. See docs/plan-shorts-37-46.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short39_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.708,
+      "start_frame": "short39_still.png",
+      "note": "Accepted first try. The scene dissolves from 7.1s, so cut at 6.708."
+    }
+  ],
+  "tail": {
+    "clip": "short39_clip_tail.mp4",
+    "use": 3.9,
+    "note": "Lite, silent, natural speed."
+  },
+  "refs": {
+    "scene": "refs/scenes/nugget_fence_lawn.png",
+    "pose": null,
+    "pose_note": "Missed: the pose was only described in words. The user asked for pose references from Short 47 on."
+  }
+}

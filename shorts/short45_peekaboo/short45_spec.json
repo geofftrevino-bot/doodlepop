@@ -1,0 +1,81 @@
+{
+  "title": "Nugget's Peekaboo",
+  "character": "nugget",
+  "cast": [
+    "nugget"
+  ],
+  "voice": {
+    "name": "Nugget",
+    "id": "wHdWNyHIEKti3ZPcVIFa",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short45_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Where's Nugget?",
+      "take": [
+        0.32,
+        1.44
+      ],
+      "at": 0.32,
+      "note": "SECRET"
+    },
+    {
+      "text": "Peekaboo!",
+      "take": [
+        2.34,
+        3.34
+      ],
+      "at": 2.34,
+      "note": "PARTY"
+    },
+    {
+      "text": "I always come back!",
+      "take": [
+        4.68,
+        6.42
+      ],
+      "at": 4.68,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "secret",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short45_vo_nugget_signoff.mp3",
+    "at": 7.787,
+    "note": "Approved party outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short45_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Hero NUGGET ducks in a barrel and pops back up. No music."
+  },
+  "notes": "Teaches: things (and friends) come back. See docs/plan-shorts-37-46.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short45_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.417,
+      "start_frame": "short45_still.png",
+      "note": "Accepted first try. His wingtips showed beside the barrel while he hid; painted out locally."
+    }
+  ],
+  "tail": {
+    "clip": "short45_clip_tail.mp4",
+    "use": 3.9,
+    "note": "Lite, silent, natural speed."
+  },
+  "refs": {
+    "scene": "refs/scenes/nugget_fence_lawn.png",
+    "pose": null,
+    "pose_note": "Missed: the pose was only described in words. The user asked for pose references from Short 47 on."
+  }
+}

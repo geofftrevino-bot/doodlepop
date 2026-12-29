@@ -21,6 +21,8 @@ fields.
                               frames from every shot, to catch an off-model character
   picture SPEC [--out]        join shots/clip/tail into one silent picture (for one lip-sync pass);
                               a shot's "xfade" dissolves into it instead of hard-cutting
+  refs SPEC                   before any paid still: the approved scene and pose references are
+                              named in the spec and exist (required from Short 47)
   lipsync-track SPEC [--tail|--full] [--out]
                               voice-only lines at their positions, padded to the clip;
                               --tail: the sign-off, placed inside the tail clip
@@ -162,10 +164,44 @@ def cmd_pauses(a):
         print(f"  silence {s:6.2f} -> {e:6.2f}  ({e - s:.2f}s)")
 
 
+REFS_FROM = 47  # Shorts from this number on must name their references
+
+
+def ref_problems(sp):
+    """Every new Short starts from an approved scene reference and an approved pose reference.
+    "refs": {"scene": "refs/scenes/x.png", "pose": "refs/characters/poses/y.png"}; when no pose
+    fits, "pose": null needs a "pose_note" saying why."""
+    m = re.search(r"short(\d+)", os.path.basename(sp.path))
+    r = sp.d.get("refs")
+    if not r:
+        return ['no "refs": name the approved scene and pose references'] if m and int(m[1]) >= REFS_FROM else []
+    out = []
+    for key, folder in (("scene", "refs/scenes/"), ("pose", "refs/characters/poses/")):
+        p = r.get(key)
+        if not p:
+            if not r.get(f"{key}_note"):
+                out.append(f'refs: no {key} reference, and no "{key}_note" saying why')
+        elif not p.startswith(folder) or not os.path.exists(os.path.join(REPO, p)):
+            out.append(f"refs: {p} is not an approved {key} reference in {folder}")
+        elif m and int(m[1]) >= REFS_FROM and os.path.exists(os.path.join(REPO, p[:-4] + "_v2.png")):
+            out.append(f"refs: {p} has been replaced, use {p[:-4]}_v2.png")
+    return out
+
+
+def cmd_refs(a):
+    """Run before paying for a still: are the scene and pose references named and real?"""
+    sp = Spec(a.spec)
+    problems = ref_problems(sp)
+    r = sp.d.get("refs") or {}
+    print(f"scene: {r.get('scene')}\npose:  {r.get('pose') or r.get('pose_note')}")
+    print("\n".join(f"CHECK: {p}" for p in problems) or "OK")
+    return 1 if problems else 0
+
+
 def cmd_check(a):
     sp = Spec(a.spec)
     lines = sp.lines()
-    problems = []
+    problems = ref_problems(sp)
     for i, (t, *_ , f, l) in enumerate(lines, 1):
         print(f"line {i}: {f:5.2f}-{l:5.2f}s  {t}")
     for i in range(1, len(lines)):
@@ -520,6 +556,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("pauses").add_argument("take")
     sub.add_parser("check").add_argument("spec")
+    sub.add_parser("refs").add_argument("spec")
     pp = sub.add_parser("prompt")
     pp.add_argument("spec")
     pp.add_argument("--shot", type=int, help="prompt for chained shot N (1-based), 4s")
@@ -559,7 +596,7 @@ def main():
             p.add_argument("--full", action="store_true",
                            help="lines + sign-off over the whole joined picture (shots + tail)")
     a = ap.parse_args()
-    fn = {"pauses": cmd_pauses, "check": cmd_check, "prompt": cmd_prompt, "sheet": cmd_sheet,
+    fn = {"pauses": cmd_pauses, "check": cmd_check, "refs": cmd_refs, "prompt": cmd_prompt, "sheet": cmd_sheet,
           "retime": cmd_retime, "lipsync-track": cmd_lipsync_track, "mix": cmd_mix,
           "picture": cmd_picture, "assemble-take": cmd_assemble_take,
           "seams": cmd_seams, "sync-check": cmd_sync_check, "refcheck": cmd_refcheck}[a.cmd]

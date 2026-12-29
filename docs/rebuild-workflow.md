@@ -79,7 +79,13 @@ ElevenLabs workspaces and only the Pro one has the voices.
    - **Pose ref** that suits the opening line *and* its tone: wave or proud for
      party, point for classroom, thinking for a quiet or puzzled secret opening.
      Sidekick Nugget: cheer or hop for party, look up for secret, salute for
-     classroom. A guide only; leave it out if none fits.
+     classroom. **Attach the pose picture itself; describing the pose in words doesn't count**
+     (Shorts 37-46 skipped all ten). Leave it out only when none fits, and write why.
+   - **Write both in the spec** (`refs.scene`, `refs.pose`) and run
+     `tools/mix_short.py refs SPEC` before paying for a still. It fails if either is missing.
+     Show the plan's scene and pose pictures to the user with the plan.
+   - **Keep the set as it is.** Only story props are added. Don't move, resize or swap the
+     buildings, windmill or character size.
    - **Character ref**: right variant (hero or sidekick Nugget, with or without a prop).
    - **Tone samples** for the tones in the plan, and the outro file.
    Each reference has one job: set, pose, identity or voice. If two disagree (a pose
@@ -694,3 +700,25 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 - **Patch frames in one pass.** Mixing separately extracted frames slipped by a frame and
   left a double edge.
 - **Cost:** about 67,800 credits, ~$11.19 for ten (~$1.12 each) including two redos.
+
+### Shorts 37-46 (Dec 2026) — second batch of ten, all approved
+
+- **Two of anything in his hands: put both in the first frame.** Sprocket's second drumstick
+  popped in and another vanished. Restarting from a frame with both sticks held fixed it (46).
+- **Say "no captions ever appear" in the prompt too, not only the negatives.** Veo burned in wrong
+  captions (46). On a plain, locked background they paint out free from a clean frame.
+- **Silent tails drop, roll away or add props after ~2.7s** (oil can 40, ball 43, a whole drum 46).
+  Freeze just that patch from an earlier frame, or end before it and slow the hold.
+- **Never crossfade a tail back into the main clip.** The body and prop sit in other places and
+  ghost. Hold the last good pose and keep only the background moving (37).
+- **Time words from a sound picture, free.** ffmpeg `showspectrumpic` at 200 px a second shows each
+  word's start and end in Veo's audio and in the voice takes. One transcript at the end still
+  checks the words.
+- **Keep Veo's own effects** (squeak 40, rolling 43, taps 46): cut from its audio where nobody speaks.
+- **Show the change itself.** An umbrella went from closed to open in two frames and nobody
+  flagged it (37). Step through every prop change frame by frame; it needs about ten frames.
+- **Look at the background for things that make no sense**, not only at the character. A windmill
+  floated on a hill that faded into sky (40), and the flaw came from the approved scene ref.
+- **The windmill drifts** when Veo turns it: extra windows, sticks, a stray paddle (40). Ask for
+  still sails, and check it against `refs/props/windmill_standard.png` in the first and last frame.
+- **Cost:** about 65,000 credits, ~$10.70 for ten (~$1.07 each) including one redo.
