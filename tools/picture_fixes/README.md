@@ -11,4 +11,6 @@ They need numpy and OpenCV.
 - `sail_shadow.py`: removes the sails' moving shadow from the tower and door (55)
 - `rainbow_outro.py`: puts the rainbow back behind the stilled windmill in the outro (48)
 - `match_outro_colours.py`: matches an outro's colours to the main clip's last frame (all ten)
+- `match_outro_background.py`: second pass, matches straw, hay and grass area by area (all ten)
+- `mixed_speed_retime.py`: slows only the still moments, fills dark edge lines, eases the head into the outro pose (51)
 - `smooth_retime.py`: slows or speeds a clip with true in-between frames, so nothing jitters

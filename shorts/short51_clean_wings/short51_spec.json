@@ -19,28 +19,28 @@
     {
       "text": "Uh-oh. Sticky wings!",
       "take": [
-        0.36,
-        2.18
+        0.14,
+        2.66
       ],
-      "at": 0.36,
+      "at": 0.14,
       "note": "CLASSROOM"
     },
     {
       "text": "All clean!",
       "take": [
-        3.4,
-        4.56
+        3.19,
+        4.23
       ],
-      "at": 3.4,
+      "at": 3.19,
       "note": "PARTY"
     },
     {
       "text": "Soap washes the dirt away!",
       "take": [
-        4.79,
-        6.86
+        4.47,
+        6.34
       ],
-      "at": 4.79,
+      "at": 4.47,
       "note": "PARTY"
     }
   ],
@@ -52,7 +52,7 @@
   ],
   "signoff": {
     "file": "short51_vo_nugget_signoff.mp3",
-    "at": 7.402,
+    "at": 7.068,
     "note": "Approved party outro, natural speed."
   },
   "sfx": [],
@@ -68,9 +68,9 @@
     {
       "clip": "short51_clip_v1_speaking.mp4",
       "from": 0.0,
-      "use": 7.042,
+      "use": 6.708,
       "start_frame": "short51_still.png",
-      "note": "The one paid redo (in the first try the mud came back after \"All clean!\"). Brown specks left on the wings from 2.9s to 6.3s were painted out locally; the start is slowed about 25% and 3.6-4.7s sped up to match the voice."
+      "note": "Third main clip, from a new start still, so he is the full-size hero from first to last frame (the outro start frame was its end frame). Done locally: dark edge lines filled, 1.8-2.3s slowed while the wings are still, the wings-up hold shortened, head eased into the outro pose."
     }
   ],
   "tail": {

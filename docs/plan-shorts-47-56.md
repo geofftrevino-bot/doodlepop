@@ -36,7 +36,7 @@ only, never by ear, so please listen to every voice and the lip sync.
 | 48 | 10.8s | The rainbow is drawn in, growing from the right at about 2s; it stays through the outro, now behind the windmill too |
 | 49 | 10.7s | The freeze is held a bit longer; the windmill is mostly hidden behind him after 3s |
 | 50 | 10.6s | The light switches from red to green at about 2.3s, in one step like a real light |
-| 51 | 10.5s | Leftover mud was painted out, some foam stays on his wings; he turns away while washing |
+| 51 | 10.5s | New still and main clip (fourth version); only the near wing visibly dips, the far one comes clean under foam; foam stays on his wingtips at "All clean!" |
 | 52 | 10.2s | Clover smells the flower quietly for about a second; she holds nearly still at the end |
 | 53 | 10.5s | Rocco crouches beside Nugget for the whispered line |
 | 54 | 10.6s | Seeds crossing the windmill at about 3s were redrawn; Veo's own puff sound |
@@ -47,4 +47,5 @@ Second versions (Dec 29): outro colours matched to the main clip in all ten; hat
 rainbow fixed in 48's outro; windmill shadow removed in 55. The sound did not change.
 
 Third versions (Dec 29): jitter removed in 49 and in the outros of 47, 51, 52, 55 and 56.
-Still to do: 51 needs a new still and main clip so Nugget is the full-size hero from the first frame.
+Fourth versions (Dec 29): 51 has a new still and main clip (~$0.79), Nugget is the full-size hero throughout.
+Straw, hay and grass in all ten outros now match the main clip (they turned paler at the join).

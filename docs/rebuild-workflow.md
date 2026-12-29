@@ -745,6 +745,13 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   0.7s (47, 52), or play earlier frames backwards to a closed beak (56).
 - **Veo said a line twice** (52). Voice only the one where her mouth moves.
 - **Dirt comes back after "All clean!"** (51), even in the redo. Paint it out.
+- **Straw, hay and grass can still change colour at the outro join** when the whole picture matches on
+  average (51). Compare area by area; fix with `tools/picture_fixes/match_outro_background.py`.
+- **Smooth in-betweens smear fast wings and flying foam** (51). Keep fast movement at its original
+  speed and slow only the still moments (`mixed_speed_retime.py`). Look at the fastest frames.
+- **Veo can leave thin dark lines on the side edges** (51). Check the outer 8 pixels of every clip.
+- **Give the main clip the outro's start picture as its end frame,** and draw the start still from that
+  same picture: size, place and background then match (51).
 - **Things grow in the corners and behind props** (a striped stick 54, a second wrench 55). Look at
   an enlarged crop round every prop, not only the whole frame.
 - **Cost:** about 73,000 credits, ~$12 for ten (~$1.20 each) including two redos (51, 52).
