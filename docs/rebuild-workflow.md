@@ -735,6 +735,12 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 - **Veo re-tints every outro from its first frame.** Match the outro's colours to the main clip's last
   frame before mixing (`tools/picture_fixes/match_outro_colours.py`, free), then compare the frames
   on both sides of the cut.
+- **Alone, Nugget is the hero; in a shared Short he is the helper, for the whole Short.** Start the
+  still with the full-size hero, keep his chest facing us in the action, and compare his size, body
+  and patch in the first, middle and last frames (51 grew from small and round to tall).
+- **Never re-time by repeating or skipping whole frames:** it looks like jitter (49, and the outros
+  of 47, 51, 52, 55, 56). Use `tools/picture_fixes/smooth_retime.py`, and stretch a pause only where
+  he is already still.
 - **Silent tails keep talking after the outro ends.** Hold a closed-mouth pose for the last
   0.7s (47, 52), or play earlier frames backwards to a closed beak (56).
 - **Veo said a line twice** (52). Voice only the one where her mouth moves.

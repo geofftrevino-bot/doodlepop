@@ -45,3 +45,6 @@ only, never by ear, so please listen to every voice and the lip sync.
 
 Second versions (Dec 29): outro colours matched to the main clip in all ten; hat fixed in 47;
 rainbow fixed in 48's outro; windmill shadow removed in 55. The sound did not change.
+
+Third versions (Dec 29): jitter removed in 49 and in the outros of 47, 51, 52, 55 and 56.
+Still to do: 51 needs a new still and main clip so Nugget is the full-size hero from the first frame.
