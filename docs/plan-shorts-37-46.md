@@ -16,3 +16,21 @@ Test versions first; none is final until the user approves it.
 | 44 | Clover: Will It Float? | Clover | garden_beds | Will this orange float? / *(puts it in)* / It floats! / Oranges can float! | secret, party, classroom | 35: same lead; different question, answer, lesson |
 | 45 | Nugget's Peekaboo | Nugget (hero) | fence_lawn | Where's Nugget? / *(pops up)* / Peekaboo! / I always come back! | secret, party, party | 21: same lead and set; different idea and lesson |
 | 46 | Sprocket's Music | Sprocket | workshop_pegboard | Listen to this! / *(taps the pots)* / Tap, tap, tap! / Pots make music! | party all through | 28: same lead; different question, answer, prop |
+
+## Review list (test versions, awaiting approval)
+
+Watch `shorts/shortNN_*/shortNN_test.mp4`. The sound was checked by measurement and transcript
+only, never by ear, so please listen to every voice and the lip sync.
+
+| # | Length | Please look at |
+|---|---|---|
+| 37 | 10.6s | A leftover closed umbrella was painted out beside the pole; he holds still for the last 0.4s while the rain falls |
+| 38 | 11.0s | Whisper, then party, then teacher voice |
+| 39 | 10.6s | The shadow copies him |
+| 40 | 11.3s | The oil drop and shiny hinge are drawn in; in the outro his arm and the oil can are held still from 2.7s |
+| 41 | 9.8s | He looks calmer rather than taking a big visible breath; "I feel grumpy" is about 25% faster than recorded |
+| 42 | 10.5s | The colour words are about 20-35% faster than recorded |
+| 43 | 10.4s | The ball was repainted as a plain red ball; rolling sound |
+| 44 | 9.9s | Whisper, then party, then teacher voice |
+| 45 | 11.3s | He ducks low in the barrel; his wingtips were painted out |
+| 46 | 9.2s | Pot taps under "Tap, tap, tap!"; his arms move a little faster around 5s |

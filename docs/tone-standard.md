@@ -82,6 +82,16 @@ all landed the same way, consider another landing, but the story decides.
 | 34 | Rocco | classroom all through | classroom | approved; every line re-voiced |
 | 35 | Clover | secret all through | secret | approved; every line re-voiced |
 | 36 | Sprocket | classroom, party, party | party | approved; every line re-voiced |
+| 37 | Rocco | party all through | party | test, awaiting approval; every line re-voiced |
+| 38 | Clover | secret, party, classroom | classroom | test, awaiting approval; every line re-voiced |
+| 39 | Nugget | secret, party, party | party | test, awaiting approval; every line re-voiced |
+| 40 | Sprocket | classroom, secret, classroom | classroom | test, awaiting approval; every line re-voiced |
+| 41 | Nugget | classroom (pouty), secret, secret | secret | test, awaiting approval; every line re-voiced |
+| 42 | Rocco | classroom all through | classroom | test, awaiting approval; every line re-voiced |
+| 43 | Sprocket | classroom, party, party | party | test, awaiting approval; every line re-voiced |
+| 44 | Clover | secret, party, classroom | classroom | test, awaiting approval; every line re-voiced |
+| 45 | Nugget | secret, party, party | party | test, awaiting approval; every line re-voiced |
+| 46 | Sprocket | party all through | party | test, awaiting approval; every line re-voiced |
 
 **Targets to match:** `audio/tones/tone_<character>_<mood>.mp3`, three typical main
 lines each. They are references: match the feeling, never reuse the lines or copy

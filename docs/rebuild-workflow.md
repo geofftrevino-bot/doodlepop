@@ -694,3 +694,19 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 - **Patch frames in one pass.** Mixing separately extracted frames slipped by a frame and
   left a double edge.
 - **Cost:** about 67,800 credits, ~$11.19 for ten (~$1.12 each) including two redos.
+
+### Shorts 37-46 (Dec 2026) — second batch of ten, test versions
+
+- **Two of anything in his hands: put both in the first frame.** Sprocket's second drumstick
+  popped in and another vanished. Restarting from a frame with both sticks held fixed it (46).
+- **Never put the spoken line in quotes twice, and ask for "no captions".** Veo burned in wrong
+  captions (46). On a plain, locked background they paint out free from a clean frame.
+- **Silent tails drop, roll away or add props after ~2.7s** (oil can 40, ball 43, a whole drum 46).
+  Freeze just that patch from an earlier frame, or end before it and slow the hold.
+- **Never crossfade a tail back into the main clip.** The body and prop sit in other places and
+  ghost. Hold the last good pose and keep only the background moving (37).
+- **Time words from a sound picture, free.** ffmpeg `showspectrumpic` at 200 px a second shows each
+  word's start and end in Veo's audio and in the voice takes. One transcript at the end still
+  checks the words.
+- **Keep Veo's own effects** (squeak 40, rolling 43, taps 46): cut from its audio where nobody speaks.
+- **Cost:** about 65,000 credits, ~$10.70 for ten (~$1.07 each) including one redo.

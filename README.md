@@ -85,6 +85,16 @@ archive/                  superseded takes, old doc versions, exact duplicates
 | 34 | `short34_sorry` | Rocco |
 | 35 | `short35_nose_knows` | Clover |
 | 36 | `short36_leaky_bucket` | Sprocket |
+| 37 | `short37_umbrella` | Rocco (test, awaiting approval) |
+| 38 | `short38_butterfly` | Clover (test, awaiting approval) |
+| 39 | `short39_shadow` | Nugget (test, awaiting approval) |
+| 40 | `short40_squeaky_gate` | Sprocket (test, awaiting approval) |
+| 41 | `short41_big_breath` | Nugget (test, awaiting approval) |
+| 42 | `short42_pattern` | Rocco (test, awaiting approval) |
+| 43 | `short43_ramp` | Sprocket (test, awaiting approval) |
+| 44 | `short44_will_it_float` | Clover (test, awaiting approval) |
+| 45 | `short45_peekaboo` | Nugget (test, awaiting approval) |
+| 46 | `short46_music` | Sprocket (test, awaiting approval) |
 
 ## Naming convention
 
