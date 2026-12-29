@@ -69,6 +69,10 @@ ElevenLabs workspaces and only the Pro one has the voices.
    one is different. The shelved "Rattly Tractor" repeated Short 14 (Sprocket,
    tractor, loose bolt) and wasted ~$4.90 because this check didn't exist.
 
+0b. **Pick one mood for the whole Short: party, classroom or secret**
+   (`docs/tone-standard.md`). The main lines and the outro both use it. Name it in
+   the plan and say why it fits.
+
 **Setup**
 1. Fast-forward the branch to `main` (start fresh once a PR has merged) and open
    a draft PR for the Short.
@@ -131,6 +135,8 @@ ElevenLabs workspaces and only the Pro one has the voices.
    - **Sprocket:** "the tools in his belt stay in his belt the whole time"
      (step 4), and the tool he uses named as the only one of its kind.
    - The bible's description line and "keep exactly on-model".
+   - **The mood block** from `docs/tone-standard.md`, the character's line for that
+     mood, a few mood words on every spoken line, and the mood's negatives.
    - "The camera is LOCKED OFF… never pushes in"; crates/props "stay fully in frame".
    - Timed segments, each line in quotes, in plain lowercase (all caps gets spelled
      out) plus "He speaks in ordinary words, never spelling anything out".
@@ -161,18 +167,15 @@ ElevenLabs workspaces and only the Pro one has the voices.
    Veo's late camera push-in (usually the last ~0.7s). Never on a blink. Save it
    as `shortNN_tailstart.png`; **the main clip ends at this exact frame** (main
    `use` = its time), so there's no jump back at the cut.
-10. **Size the sign-off's SPEAKING window to the shared recording's real length**
-    (trim its silence and measure it): Rocco 2.09s, Nugget ~2.0s, Sprocket 1.18s,
-    Clover 1.10s. Mouth closed 0–0.3s, SPEAKING 0.3s to 0.3s + that length,
-    mouth closed after; only the sign-off in quotes; face to camera, no walking.
-    This is what made the Short 10, 2 and 19 tails sync with no lip-sync pass
-    (Short 19: a 2.1s window for Rocco's 2.09s line gave a 2.08s mouth).
-    **But Veo won't mouth "we can fix anything!" in under ~1.7s**, whatever the
-    window: Short 18 (2s window, Sprocket) gave 1.78s and Short 20 (1.1s window,
-    Clover) gave 1.72s. So Sprocket's and Clover's short recordings never fill the
-    mouth: slow them at most 15% (`atempo` 0.87), put the first word on the mouth
-    onset, and accept ~0.4s of mouth after the audio — or re-record those two
-    shared sign-offs at ~1.8s once. **Run the tail silent (`generate_audio:
+10. **Tone check first (free):** play the re-voiced main lines straight into the
+    outro and get the user's OK on the pair before paying for the tail. Wrong tone,
+    right picture = re-voice the lines (`docs/tone-standard.md` step 3), no re-roll.
+    The outro is the plan's mood (`docs/outro-standard.md`: gestures, file lengths).
+    Then **size the SPEAKING window to that recording's
+    length** (2.0-2.35s): mouth closed 0-0.3s, SPEAKING from 0.3s, mouth closed
+    after, holding the end of the gesture; only the sign-off in quotes; face to
+    camera, no walking. The old 1.1-1.2s Clover and Sprocket recordings trailed off
+    because Veo won't mouth the line in under ~1.7s. **Run the tail silent (`generate_audio:
     false`, $0.80 — rule C2)** and read the mouth span off a 6–8 fps face grid
     of the tail (first and last frame with the mouth open). Grid it and cut before the push-in, walk-off, or any extra
     unscripted word ("Huh?", "Ha.") Veo adds after the line.
@@ -199,8 +202,8 @@ ElevenLabs workspaces and only the Pro one has the voices.
 
 **Assemble**
 14. Take = the main clip's converted voice. **Sign-off = the shared
-    `audio/signoffs/signoff_<character>.mp3`**, silence trimmed, at natural speed
-    (or `atempo` 0.9–1.1 at most), saved as `shortNN_vo_<character>_signoff.mp3`.
+    `audio/signoffs/signoff_<character>_<mood>.mp3`**, silence trimmed, at natural speed
+    (or `atempo` 0.9–1.15 at most, trimming the beat first), saved as `shortNN_vo_<character>_signoff.mp3`.
     Never voice-change the tail: on short clips the voice changer garbles words
     ("anythang", "Let him fix for me the lineman") and makes the first word
     halting. Check the shared file is in the right character's voice first
@@ -560,7 +563,7 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 ### Short 22 (Dec 2026) — Rocco on Veo lite
 
 - **Lite passed on a second character** (~$0.47 charged, ~$0.90 list): Rocco held
-  on-model in both clips, first try, no re-rolls. Still untested with props.
+  on-model in both clips, first try, no re-rolls. (Props: see Short 23.)
 - **Several one-word lines in a row worked**: "Three." / "Two." / "One." each got
   its own nod with the beak closed between. The gaps came out at 0.2-0.4s, not
   the 0.6s asked for.
@@ -578,3 +581,25 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   drift. Put "solid windmill blades that barely turn" in windmill prompts; the
   tail had that and stayed clean.
 - **Tail:** beak 0.31-2.08s, sign-off at `atempo` 1.1. Used to 2.6s, before a blink.
+
+### Short 23 (Dec 2026) — two characters and a prop on Veo lite
+
+- **Lite passed with two characters and a prop**, both clips first try: ~$0.68
+  charged, ~$1.30 list, including one still. Only one character speaks; the
+  prompt says "NUGGET NEVER SPEAKS: his beak stays closed" and tags lines by species.
+- **One still option was enough** (~$0.40 list). Its one flaw, the red line level
+  with the top of Nugget's head, was moved to his eye level locally for free. Fix
+  a flat, simple prop locally before paying for another still.
+- **Pick the tail's start frame for the silent character too.** At 7.4s Nugget's
+  beak was wide open, which would have looked like he said the sign-off. Cutting
+  at 6.92s (beak closed) kept it shut for the whole tail.
+- **Lite grows extras on background buildings**: windmill blades sprouted behind
+  the silo from ~1s. The camera is locked, so a feathered patch of the clean barn
+  from 0.33s covered them. The tail prompt said "nothing on the roof and nothing
+  turning" and stayed clean.
+- **Zoom in on small characters' blinks.** Nugget's eyes went glassy for 4 frames
+  in the tail; his own later blink, played in reverse, replaced them.
+- **The voice changer made a stray sound after the last word again** (birdsong,
+  7.2-8.0s), as in Short 22. Silencing after the last word is a standard step.
+- **Tail:** mouth 0.38-2.2s, Clover's sign-off at `atempo` 0.87, cut at 2.29s
+  before she blinks and turns away.

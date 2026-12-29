@@ -36,7 +36,8 @@ refs/
 audio/
   theme/                    theme_full.mp3, theme_sting.mp3
   catchphrases/             catch_<character>.mp3
-  signoffs/                 signoff_<character>.mp3
+  signoffs/                 signoff_<character>_<mood>.mp3 (party, classroom, secret)
+  tones/                    tone_<character>_<mood>.mp3 (main-line targets)
 shorts/
   shortNN_<slug>/           everything for one Short (see below)
 tools/
@@ -70,6 +71,7 @@ archive/                  superseded takes, old doc versions, exact duplicates
 | 20 | `short20_stuck_carrot` | Clover |
 | 21 | `short21_up_and_down` | Nugget |
 | 22 | `short22_new_year_countdown` | Rocco |
+| 23 | `short23_look_how_youve_grown` | Clover |
 
 ## Naming convention
 
