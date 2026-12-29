@@ -69,6 +69,7 @@ all landed the same way, consider another landing, but the story decides.
 | Short | Character | Tones | Lands on | Result |
 |---|---|---|---|---|
 | 23 | Clover | party all through | party | approved; main lines re-voiced after the clip |
+| 24 | Sprocket | secret, secret, party, party | party | approved; first mixed Short, the turn is the pinwheel spinning; all lines re-voiced |
 
 **Targets to match:** `audio/tones/tone_<character>_<mood>.mp3`, three typical main
 lines each. They are references: match the feeling, never reuse the lines or copy
@@ -126,6 +127,10 @@ also show the wrong mood.
 Generate all the lines of one tone in one go with `[pause]` between them, so the
 tone stays even (mixed tones: one go per tone), then cut and place each phrase
 separately. Measure the placed file against the old take: FFmpeg's `amix` with `adelay` landed everything 0.32s early (Short 23).
+
+**Whispers:** `eleven_v4` whispers come out almost all breath and about 8 dB under the
+party lines. Raise them until they sit 3-5 dB under the cheers (Short 24: +8 dB), and set
+`"keep_dynamics": true` in the spec, or the mix lifts them to the level of the cheers.
 
 | Mood | `eleven_v4` tags |
 |---|---|

@@ -1,7 +1,8 @@
 # Outro standard: three moods
 
-Recordings approved 2026-12-28 (take 1 of each). The gestures are untested on Veo
-lite until the first Short uses each one.
+Recordings approved 2026-12-28 (take 1 of each). Gestures tested on Veo
+lite: party (Short 24: one arm up when the other holds a prop). Classroom and secret are
+untested until the first Short uses them.
 
 Every Short still ends on **"We can fix anything!"**, in one shape:
 **"We can fix…" + a short beat + "anything!"**. The mood changes with the Short.
