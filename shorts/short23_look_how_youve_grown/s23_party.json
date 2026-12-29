@@ -7,7 +7,7 @@
     "id": "EGiEBftkMhETd6Cyyfyj",
     "model": "Veo native dialogue, isolated and re-voiced with eleven_multilingual_sts_v2"
   },
-  "take": "short23_vo_clover_take.mp3",
+  "take": "s23_take.mp3",
   "lines": [
     { "text": "Nugget, stand up tall!", "take": [0.3, 2.75], "at": 0.3, "note": "0.34-2.70, where spoken." },
     { "text": "This was last year.", "take": [3.2, 4.75], "at": 3.2, "note": "3.29-4.69." },

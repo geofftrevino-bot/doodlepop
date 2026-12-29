@@ -1,4 +1,6 @@
-# Tone standard: one mood for the whole Short (DRAFT, samples waiting for approval)
+# Tone standard: one mood for the whole Short
+
+Samples approved 2026-12-28. The Veo wording is untested until the next main clip.
 
 **One mood per Short: party, classroom or secret.** The main lines and the outro
 use the same one (`docs/outro-standard.md` says when to use each). Until now Veo
@@ -51,10 +53,12 @@ then fit each to its own mouth span (`atempo` 0.85-1.15, first word on the mouth
 onset). A new main clip is $0.64 list, so only re-roll if the face or gestures
 also show the wrong mood.
 
+Generate all the lines in one go with `[pause]` between them, so the tone stays
+even, then cut and place each phrase separately. Measure the placed file against
+the old take: FFmpeg's `amix` with `adelay` landed everything 0.32s early (Short 23).
+
 | Mood | `eleven_v4` tags |
 |---|---|
 | party | `[excited] [cheering]`, the key word in CAPITALS |
 | classroom | `[warmly] [clearly, like a teacher]` |
 | secret | `[hushed, sharing a secret] [playful]`, full stops, no exclamation marks |
-
-The Veo wording above is untested until the next Short's main clip.

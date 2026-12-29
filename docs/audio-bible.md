@@ -70,6 +70,10 @@ episodes; a character who changes voice reads as a different character.
 ⚠️ **Confirm all four are saved to your Voice Library.** An unsaved Voice Design
 generation cannot be recovered once the session ends.
 
+**Tone is locked too.** Each character has a party, classroom and secret tone
+(`docs/tone-standard.md`, samples in `audio/tones/`). A Short uses one of them from
+the first line to the outro.
+
 **Settings to lock too.** Whatever platform you use, the stability /
 similarity / style sliders affect the read as much as the voice choice does.
 Write down the values you settle on and reuse them for every line. Same voice

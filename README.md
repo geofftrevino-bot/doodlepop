@@ -37,6 +37,7 @@ audio/
   theme/                    theme_full.mp3, theme_sting.mp3
   catchphrases/             catch_<character>.mp3
   signoffs/                 signoff_<character>_<mood>.mp3 (party, classroom, secret)
+  tones/                    tone_<character>_<mood>.mp3 (main-line targets)
 shorts/
   shortNN_<slug>/           everything for one Short (see below)
 tools/

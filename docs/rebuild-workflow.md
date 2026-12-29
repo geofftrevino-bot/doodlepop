@@ -69,6 +69,10 @@ ElevenLabs workspaces and only the Pro one has the voices.
    one is different. The shelved "Rattly Tractor" repeated Short 14 (Sprocket,
    tractor, loose bolt) and wasted ~$4.90 because this check didn't exist.
 
+0b. **Pick one mood for the whole Short: party, classroom or secret**
+   (`docs/tone-standard.md`). The main lines and the outro both use it. Name it in
+   the plan and say why it fits.
+
 **Setup**
 1. Fast-forward the branch to `main` (start fresh once a PR has merged) and open
    a draft PR for the Short.
@@ -131,6 +135,8 @@ ElevenLabs workspaces and only the Pro one has the voices.
    - **Sprocket:** "the tools in his belt stay in his belt the whole time"
      (step 4), and the tool he uses named as the only one of its kind.
    - The bible's description line and "keep exactly on-model".
+   - **The mood block** from `docs/tone-standard.md`, the character's line for that
+     mood, a few mood words on every spoken line, and the mood's negatives.
    - "The camera is LOCKED OFF… never pushes in"; crates/props "stay fully in frame".
    - Timed segments, each line in quotes, in plain lowercase (all caps gets spelled
      out) plus "He speaks in ordinary words, never spelling anything out".
@@ -161,9 +167,11 @@ ElevenLabs workspaces and only the Pro one has the voices.
    Veo's late camera push-in (usually the last ~0.7s). Never on a blink. Save it
    as `shortNN_tailstart.png`; **the main clip ends at this exact frame** (main
    `use` = its time), so there's no jump back at the cut.
-10. **Pick the outro mood first: party, classroom or secret**
-    (`docs/outro-standard.md`: when to use each, the gesture, the file lengths).
-    Name it in the plan. Then **size the SPEAKING window to that recording's
+10. **Tone check first (free):** play the re-voiced main lines straight into the
+    outro and get the user's OK on the pair before paying for the tail. Wrong tone,
+    right picture = re-voice the lines (`docs/tone-standard.md` step 3), no re-roll.
+    The outro is the plan's mood (`docs/outro-standard.md`: gestures, file lengths).
+    Then **size the SPEAKING window to that recording's
     length** (2.0-2.35s): mouth closed 0-0.3s, SPEAKING from 0.3s, mouth closed
     after, holding the end of the gesture; only the sign-off in quotes; face to
     camera, no walking. The old 1.1-1.2s Clover and Sprocket recordings trailed off
