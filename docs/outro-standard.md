@@ -3,7 +3,8 @@
 Recordings approved 2026-12-28 (take 1 of each). Gestures tested on Veo
 lite: party (Short 24: one arm up when the other holds a prop). Secret
 (Short 25: a lean with one wing upright beside the cheek, on the side away from the
-other character). Classroom is untested until the first Short uses it.
+other character). Classroom
+(Short 26: asked for one raised wing, Veo opened both wings wide instead; approved).
 
 Every Short still ends on **"We can fix anything!"**, in one shape:
 **"We can fix…" + a short beat + "anything!"**. The mood changes with the Short.

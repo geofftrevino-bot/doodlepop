@@ -658,3 +658,20 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   other character) and ask for clear space beside the beak. It stayed clear.
 - **Tail:** beak 0.5-2.4s. Rocco's secret outro at natural speed, beat trimmed by 0.08s.
   Cut at 3.1s, before the wing drops.
+
+### Short 26 (Dec 2026) — classroom, one big prop
+
+- **The first still cut off the wheel** (~$0.20 wasted). A prop as tall as Nugget's body
+  doesn't fit beside him in 9:16. When the whole shape matters, ask for it at about the
+  size of his head, raised on something, with a clear gap to the picture edge, and on the
+  LEFT (YouTube's buttons are on the right). Moving a set prop leaves a copy behind: the
+  old wheel stayed in the background and was painted out locally, free.
+- **Read the scene ref at full size before calling a prop "already there".** The wagon wheel
+  was small and half hidden, so a still was needed after all.
+- **Lite adds effects of its own.** A white ring glowed around the wheel during "Round and
+  round." It suited the lesson, so it stayed. Nugget pointed instead of tracing a circle.
+- **Nugget turned see-through from ~7.5s.** Cut at 6.625s, in the hold after the last line.
+- **The tail's beak can pause too long** (0.8s before "anything", then a slow word). Re-timing
+  the picture locally (that stretch at 1.6-2.5x) fitted it to the approved recording at
+  natural speed, so no second tail was needed.
+- **Cost:** 7,476 credits, ~$1.23 charged, with only the images at half price.
