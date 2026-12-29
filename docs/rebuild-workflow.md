@@ -619,3 +619,22 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   7.2-8.0s), as in Short 22. Silencing after the last word is a standard step.
 - **Tail:** mouth 0.38-2.2s, Clover's sign-off at `atempo` 0.87, cut at 2.29s
   before she blinks and turns away.
+
+### Short 24 (Dec 2026) — the first mixed-tone Short
+
+- **Secret, then party, worked on lite**: still, main and tail all first try, ~$0.68
+  charged, ~$1.30 list. The face changed with the turn. The voices were re-recorded.
+- **One line before a silent action, again** (Shorts 17, 19, 20). The plan had two
+  whispered lines before the blow, and Veo put the blow between them. Swapping the
+  two lines in the re-voice fixed the story for free ("Watch this." → blows →
+  "Come close."). Look at what the mouth does before paying for a re-roll.
+- **When Sprocket lifts a leg, the silver tool in his pouch turns into a wrench.** It
+  happened in both clips, even with "both feet flat" and "no wrench" in the tail
+  prompt. Free fix: draw a rounded silver end over the jaws, tracked to the belt
+  frame by frame. Check the pouch in every frame of a kick, not a sample.
+- **He moved the pinwheel out of frame at the end** (from ~7.4s). Cut before it, and
+  say "stays fully in the picture" in the tail prompt (that worked).
+- **A spinning pinwheel gains a blade or two.** The blades stayed solid; accepted.
+- **Mixed tones need `keep_dynamics`** in the spec (see `docs/tone-standard.md`).
+- **Tail:** mouth 0.25-2.6s with a close at 0.67s. Sprocket's party outro: "We can
+  fix" at `atempo` 1.12, beat trimmed to ~0.1s, "anything!" at natural speed. Cut at 3.2s.
