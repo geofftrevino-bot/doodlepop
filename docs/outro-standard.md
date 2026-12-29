@@ -14,7 +14,8 @@ Every Short still ends on **"We can fix anything!"**, in one shape:
 
 ## Rules
 
-- **The main lines use the same mood** (`docs/tone-standard.md`).
+- **The last main line uses the same mood** as the outro. Earlier lines may differ
+  if the plan says so (`docs/tone-standard.md`).
 - **Pick the mood in the plan**, before the main clip, and tell the user which and why.
 - **Files:** `audio/signoffs/signoff_<character>_<mood>.mp3`. The old
   `signoff_<character>.mp3` files stay only for Shorts already finished; don't use

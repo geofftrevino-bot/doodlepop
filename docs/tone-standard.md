@@ -1,16 +1,85 @@
-# Tone standard: one mood for the whole Short
+# Tone standard: planned tones, a matched landing
 
 Samples approved 2026-12-28. The Veo wording is untested until the next main clip.
 
-**One mood per Short: party, classroom or secret.** The main lines and the outro
-use the same one (`docs/outro-standard.md` says when to use each). Until now Veo
-chose the main tone: Clover's main lines measured about 276 Hz in Short 20 and
-333 Hz in Short 23, so a fixed outro could land after any tone.
+Three **core tones** (also called moods): party, classroom, secret. Before this, Veo chose the main tone
+(Clover's main lines measured about 276 Hz in Short 20 and 333 Hz in Short 23), so a
+fixed outro could land after anything.
+
+## What never bends
+
+1. **Every tone is planned.** The plan names the tone of each line and why.
+2. **The landing matches.** The last main line and the outro use the same core tone.
+3. **A change of tone has a cause the viewer can see**: a reveal, a surprise, a
+   fix, something falling asleep. It happens between lines, never inside one.
+4. **It still sounds like the character**, and is never scary, mean or sarcastic.
+5. **The user hears it before the tail is paid for** (the tone check below).
+
+## What can flex: mixing tones
+
+One tone all the way through is the simple default. Mix when it helps the Short land.
+Normally one change, so two tones, because an 8s Short only has about three lines.
+More than that needs a reason in the plan.
+
+| Arc | Good for | Where it turns |
+|---|---|---|
+| secret → party | a surprise, a reveal | the reveal |
+| classroom → party | learn it, then do it | the moment it works |
+| party → classroom | big hook, then the lesson | when the explaining starts |
+| classroom → secret | a lesson with a special tip | the tip |
+| party → secret | winding down, bedtime | when things go quiet |
+| secret → classroom | noticing something, then naming it | the answer |
+
+These are starting points, not the only ones. **Choose the ending first**: how should
+the viewer feel at the last line? That sets the outro. Then choose how to open.
+
+If a change feels sudden, let a silent action or a clear pause carry it. Don't fix it
+with a halfway voice.
+
+## Guest tones: now and then
+
+A moment may need something else: sleepy, amazed, worried, silly, proud. Use one when
+no core tone fits, not for variety alone.
+
+- One guest tone in a Short, normally for one line or beat.
+- Return to a core tone by the last main line, so the outro still matches.
+- Worried stays mild and is solved within the Short.
+- Record the line as a sample first (`eleven_v4`, about a cent) and let the user hear
+  it before the main clip. Save it as `audio/tones/guest_<character>_<tone>.mp3`.
+- Add it to the log below, with what the user thought.
+
+## How tones grow
+
+- **Guest to standard:** when a guest tone has worked in about three Shorts, or the
+  user asks, propose making it standard. That means a sample for each character who
+  needs it, a prompt block, a gesture, and an outro if Shorts will end on it. It can
+  belong to one character only.
+- **A core tone can develop** (more playful, more detailed). Record the new version
+  next to the old one, play both to the user, and replace it only on their yes.
+  Finished Shorts keep what they shipped with.
+- **Tone that keeps missing:** if one needs re-voicing twice, fix its prompt wording
+  or sample before using it again.
+- These rules can change too. Note the Short that showed why.
+
+## Tone log
+
+Add a row for every finished Short. Check it when planning: if the last few Shorts
+all landed the same way, consider another landing, but the story decides.
+
+| Short | Character | Tones | Lands on | Result |
+|---|---|---|---|---|
+| 23 | Clover | party all through | party | approved; main lines re-voiced after the clip |
 
 **Targets to match:** `audio/tones/tone_<character>_<mood>.mp3`, three typical main
-lines each. They are references, not lines to reuse in a Short.
+lines each. They are references: match the feeling, never reuse the lines or copy
+the exact melody.
 
-## 1. In the main prompt: add the mood block and the character line
+## 1. In the main prompt: add the tone block and the character line
+
+**Mixed tones:** open with "At first the clip feels like…" instead of "The whole
+clip…", write "from the first word to the last" as "until <the turn>", put
+each line's tone on that line, and describe the turn as an action ("she gasps, then
+in a bright, cheering voice says…"). Leave out negatives that forbid the other tone.
 
 The mood block goes before the timed segments, and again in a few words on each
 line ("says in the same hushed, playful voice").
@@ -37,12 +106,13 @@ line ("says in the same hushed, playful voice").
 Negative prompt: party "whispering, flat voice"; classroom "shouting, whispering";
 secret "shouting, cheering, loud voice".
 
-One mood does not mean one note. Lines can still build, and the outro is the peak.
+One tone does not mean one note. Lines can still build toward the outro.
 
 ## 2. Before paying for the tail: the tone check (free)
 
 1. Join the re-voiced main lines to the chosen outro and send that to the user with
-   the matching tone sample. They approve the pair, not the main voice alone.
+   the matching tone sample (both samples if it's mixed). They approve the whole
+   run, including the change, not the main voice alone.
 2. Compare pitch and loudness with the sample. A clear mismatch is a warning; the
    user's ear decides.
 
@@ -53,9 +123,9 @@ then fit each to its own mouth span (`atempo` 0.85-1.15, first word on the mouth
 onset). A new main clip is $0.64 list, so only re-roll if the face or gestures
 also show the wrong mood.
 
-Generate all the lines in one go with `[pause]` between them, so the tone stays
-even, then cut and place each phrase separately. Measure the placed file against
-the old take: FFmpeg's `amix` with `adelay` landed everything 0.32s early (Short 23).
+Generate all the lines of one tone in one go with `[pause]` between them, so the
+tone stays even (mixed tones: one go per tone), then cut and place each phrase
+separately. Measure the placed file against the old take: FFmpeg's `amix` with `adelay` landed everything 0.32s early (Short 23).
 
 | Mood | `eleven_v4` tags |
 |---|---|

@@ -13,6 +13,7 @@
     { "text": "This was last year.", "take": [3.2, 4.75], "at": 3.2, "note": "3.28-4.70." },
     { "text": "Look how you've grown!", "take": [5.0, 6.9], "at": 5.0, "note": "5.06-6.80." }
   ],
+  "tones": ["party", "party", "party", "lands party"],
   "signoff": {
     "file": "short23_vo_clover_signoff.mp3",
     "at": 7.297,

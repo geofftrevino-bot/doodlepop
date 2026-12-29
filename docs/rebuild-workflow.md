@@ -69,9 +69,24 @@ ElevenLabs workspaces and only the Pro one has the voices.
    one is different. The shelved "Rattly Tractor" repeated Short 14 (Sprocket,
    tractor, loose bolt) and wasted ~$4.90 because this check didn't exist.
 
-0b. **Pick one mood for the whole Short: party, classroom or secret**
-   (`docs/tone-standard.md`). The main lines and the outro both use it. Name it in
-   the plan and say why it fits.
+0b. **Plan the tones** (`docs/tone-standard.md`). Choose the landing first (party,
+   classroom or secret), then the opening: same tone all through, or a planned
+   change at a story beat. The last main line and the outro always match. Name each
+   line's tone in the plan and say why; a guest tone needs its sample heard first.
+0c. **Choose the references in the plan, and open every one before using it:**
+   - **Scene ref** for the set, by story, not habit. Check when that character last
+     used it (`docs/shorts-catalog.md` and recent stills).
+   - **Pose ref** that suits the opening line *and* its tone: wave or proud for
+     party, point for classroom, thinking for a quiet or puzzled secret opening.
+     Sidekick Nugget: cheer or hop for party, look up for secret, salute for
+     classroom. A guide only; leave it out if none fits.
+   - **Character ref**: right variant (hero or sidekick Nugget, with or without a prop).
+   - **Tone samples** for the tones in the plan, and the outro file.
+   Each reference has one job: set, pose, identity or voice. If two disagree (a pose
+   ref's hand holds something, a prop in the ref isn't in the story), say in the
+   prompt which one wins. After every still and clip, compare the result with the
+   refs side by side before showing it. Never edit or overwrite an approved ref; add
+   a new one beside it, with the user's OK.
 
 **Setup**
 1. Fast-forward the branch to `main` (start fresh once a PR has merged) and open
@@ -135,8 +150,9 @@ ElevenLabs workspaces and only the Pro one has the voices.
    - **Sprocket:** "the tools in his belt stay in his belt the whole time"
      (step 4), and the tool he uses named as the only one of its kind.
    - The bible's description line and "keep exactly on-model".
-   - **The mood block** from `docs/tone-standard.md`, the character's line for that
-     mood, a few mood words on every spoken line, and the mood's negatives.
+   - **The tone block** from `docs/tone-standard.md`, the character's line for that
+     tone, a few tone words on every spoken line, and the tone's negatives. For mixed
+     tones, the action that carries the change.
    - "The camera is LOCKED OFF… never pushes in"; crates/props "stay fully in frame".
    - Timed segments, each line in quotes, in plain lowercase (all caps gets spelled
      out) plus "He speaks in ordinary words, never spelling anything out".
@@ -170,7 +186,7 @@ ElevenLabs workspaces and only the Pro one has the voices.
 10. **Tone check first (free):** play the re-voiced main lines straight into the
     outro and get the user's OK on the pair before paying for the tail. Wrong tone,
     right picture = re-voice the lines (`docs/tone-standard.md` step 3), no re-roll.
-    The outro is the plan's mood (`docs/outro-standard.md`: gestures, file lengths).
+    The outro is the plan's landing tone (`docs/outro-standard.md`: gestures, file lengths).
     Then **size the SPEAKING window to that recording's
     length** (2.0-2.35s): mouth closed 0-0.3s, SPEAKING from 0.3s, mouth closed
     after, holding the end of the gesture; only the sign-off in quotes; face to
