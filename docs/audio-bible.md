@@ -71,8 +71,8 @@ episodes; a character who changes voice reads as a different character.
 generation cannot be recovered once the session ends.
 
 **Tone is locked too.** Each character has a party, classroom and secret tone
-(`docs/tone-standard.md`, samples in `audio/tones/`). A Short uses one of them from
-the first line to the outro.
+(`docs/tone-standard.md`, samples in `audio/tones/`). A Short can stay in one
+or change at a story beat; its last line and outro always match.
 
 **Settings to lock too.** Whatever platform you use, the stability /
 similarity / style sliders affect the read as much as the voice choice does.

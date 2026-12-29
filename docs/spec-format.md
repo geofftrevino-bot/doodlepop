@@ -22,6 +22,7 @@ Paths resolve against the Short's folder first, then the repo root, so
 | `voice` | `name`, ElevenLabs `id`, `model`. Fast path: **`eleven_v3`**, one line per generation with audio tags, joined by `assemble-take` (v3 ignores `<break>`, which doesn't matter then). Single-take recordings with `<break>` tags must use `eleven_multilingual_v2` |
 | `take` | The single VO take, e.g. `short14_vo_sprocket_take.mp3` |
 | `lines[]` | One entry per spoken line, in order (below) |
+| `tones` | Optional note, not read by the mixer: each line's tone and the landing, e.g. `["secret", "party", "party"]`, lands `party` |
 | `signoff` | `file` (the reusable `audio/signoffs/signoff_<character>_<mood>.mp3`, see `docs/outro-standard.md`) and `at`. `null` = 0.72s after the last line ends |
 | `sfx[]` | `file`, `at` (seconds), `gain_db` (default −8) |
 | `music` | Bed under the whole Short, ducked under the voice. Normally `audio/theme/theme_sting.mp3` |
