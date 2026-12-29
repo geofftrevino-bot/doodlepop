@@ -1,0 +1,77 @@
+{
+  "title": "Rocco's Umbrella",
+  "status": "TEST, awaiting approval",
+  "character": "rocco",
+  "cast": [
+    "rocco"
+  ],
+  "voice": {
+    "name": "Rocco",
+    "id": "YaTcUhI4B60lebDaAPcL",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short37_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Uh-oh. Raindrops!",
+      "take": [
+        0.4,
+        2.84
+      ],
+      "at": 0.4,
+      "note": "PARTY"
+    },
+    {
+      "text": "Nice and dry!",
+      "take": [
+        3.4,
+        4.8
+      ],
+      "at": 3.4,
+      "note": "PARTY"
+    },
+    {
+      "text": "Umbrellas keep us dry!",
+      "take": [
+        5.12,
+        7.08
+      ],
+      "at": 5.12,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "party",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short37_vo_rocco_signoff.mp3",
+    "at": 7.88,
+    "note": "Approved party outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short37_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Rain starts and Rocco puts up a yellow umbrella. No music."
+  },
+  "notes": "Teaches: an umbrella keeps you dry. See docs/plan-shorts-37-46.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short37_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.5,
+      "start_frame": "short37_still.png",
+      "note": "Accepted first try. A leftover closed umbrella behind the pole was painted out locally."
+    }
+  ],
+  "tail": {
+    "clip": "short37_clip_tail.mp4",
+    "use": 3.1,
+    "note": "Lite, silent; sped up to match the approved outro, last pose held with the rain still falling."
+  }
+}

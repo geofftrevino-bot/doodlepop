@@ -1,0 +1,77 @@
+{
+  "title": "Nugget's Big Breath",
+  "status": "TEST, awaiting approval",
+  "character": "nugget",
+  "cast": [
+    "nugget"
+  ],
+  "voice": {
+    "name": "Nugget",
+    "id": "wHdWNyHIEKti3ZPcVIFa",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short41_vo_take.mp3",
+  "lines": [
+    {
+      "text": "I feel grumpy.",
+      "take": [
+        0.11,
+        1.52
+      ],
+      "at": 0.11,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Breathe in, and out.",
+      "take": [
+        1.58,
+        3.52
+      ],
+      "at": 1.58,
+      "note": "SECRET"
+    },
+    {
+      "text": "Big breaths help.",
+      "take": [
+        4.44,
+        5.66
+      ],
+      "at": 4.44,
+      "note": "SECRET"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "secret",
+    "secret",
+    "lands secret"
+  ],
+  "signoff": {
+    "file": "short41_vo_nugget_signoff.mp3",
+    "at": 6.983,
+    "note": "Approved secret outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short41_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Grumpy hero NUGGET takes a slow breath and feels better. No music."
+  },
+  "notes": "Teaches: a big breath helps when you feel grumpy. See docs/plan-shorts-37-46.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short41_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.583,
+      "start_frame": "short41_still.png",
+      "note": "Accepted first try."
+    }
+  ],
+  "tail": {
+    "clip": "short41_clip_tail.mp4",
+    "use": 3.25,
+    "note": "Lite, silent; the end of the last word sped up locally to match the approved outro."
+  }
+}

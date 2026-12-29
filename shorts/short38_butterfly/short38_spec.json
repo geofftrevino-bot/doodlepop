@@ -1,0 +1,77 @@
+{
+  "title": "Clover's Butterfly",
+  "status": "TEST, awaiting approval",
+  "character": "clover",
+  "cast": [
+    "clover"
+  ],
+  "voice": {
+    "name": "Clover",
+    "id": "EGiEBftkMhETd6Cyyfyj",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short38_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Something's wiggling!",
+      "take": [
+        0.4,
+        1.8
+      ],
+      "at": 0.4,
+      "note": "SECRET"
+    },
+    {
+      "text": "A butterfly!",
+      "take": [
+        2.52,
+        3.82
+      ],
+      "at": 2.52,
+      "note": "PARTY"
+    },
+    {
+      "text": "Caterpillars become butterflies!",
+      "take": [
+        4.44,
+        6.78
+      ],
+      "at": 4.44,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "secret",
+    "party",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short38_vo_clover_signoff.mp3",
+    "at": 7.733,
+    "note": "Approved classroom outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short38_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Clover watches a chrysalis open into a butterfly. No music."
+  },
+  "notes": "Teaches: caterpillars become butterflies. See docs/plan-shorts-37-46.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short38_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.333,
+      "start_frame": "short38_still.png",
+      "note": "Accepted first try."
+    }
+  ],
+  "tail": {
+    "clip": "short38_clip_tail.mp4",
+    "use": 3.7,
+    "note": "Lite, silent, natural speed."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Sprocket's Music",
+  "status": "TEST, awaiting approval",
+  "character": "sprocket",
+  "cast": [
+    "sprocket"
+  ],
+  "voice": {
+    "name": "Sprocket",
+    "id": "7cz9fvECOZ5B0zNWkN2v",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short46_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Listen to this!",
+      "take": [
+        0.14,
+        1.12
+      ],
+      "at": 0.14,
+      "note": "PARTY"
+    },
+    {
+      "text": "Tap, tap, tap!",
+      "take": [
+        1.64,
+        3.22
+      ],
+      "at": 1.64,
+      "note": "PARTY"
+    },
+    {
+      "text": "Pots make music!",
+      "take": [
+        3.6,
+        5.18
+      ],
+      "at": 3.6,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "party",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short46_vo_sprocket_signoff.mp3",
+    "at": 6.137,
+    "note": "Approved party outro, natural speed."
+  },
+  "sfx": [
+    {
+      "file": "short46_sfx_taps.mp3",
+      "at": 1.335,
+      "gain_db": -2
+    }
+  ],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short46_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Sprocket plays three upside-down pots with two drumsticks. No music."
+  },
+  "notes": "Teaches: everyday things can make music. See docs/plan-shorts-37-46.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short46_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 5.917,
+      "start_frame": "short46_still.png",
+      "note": "The one paid redo (in the first try a second drumstick popped in and one vanished). Veo burned in wrong captions on the floor; painted out locally. 4.7-6.45s sped up locally so his mouth stops with the voice."
+    }
+  ],
+  "tail": {
+    "clip": "short46_clip_tail.mp4",
+    "use": 3.25,
+    "note": "Lite, silent. Veo rolled a drum into the scene from 2.8s, so frames before it are slowed into the hold."
+  }
+}
