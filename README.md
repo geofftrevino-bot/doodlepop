@@ -75,6 +75,16 @@ archive/                  superseded takes, old doc versions, exact duplicates
 | 24 | `short24_secret_spinner` | Sprocket |
 | 25 | `short25_quiet_voice` | Rocco |
 | 26 | `short26_nugget_circle` | Nugget |
+| 27 | `short27_busy_bee` | Clover (test, awaiting approval) |
+| 28 | `short28_sticky_magnet` | Sprocket (test, awaiting approval) |
+| 29 | `short29_strawberry` | Rocco (test, awaiting approval) |
+| 30 | `short30_little_light` | Nugget (test, awaiting approval) |
+| 31 | `short31_clover_shares` | Clover (test, awaiting approval) |
+| 32 | `short32_heavy_light` | Sprocket (test, awaiting approval) |
+| 33 | `short33_puddle` | Nugget (test, awaiting approval) |
+| 34 | `short34_sorry` | Rocco (test, awaiting approval) |
+| 35 | `short35_nose_knows` | Clover (test, awaiting approval) |
+| 36 | `short36_leaky_bucket` | Sprocket (test, awaiting approval) |
 
 ## Naming convention
 

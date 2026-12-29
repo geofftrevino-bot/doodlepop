@@ -1,0 +1,78 @@
+{
+  "title": "Rocco: Rocco Says Sorry",
+  "status": "TEST, awaiting approval",
+  "character": "rocco",
+  "cast": [
+    "rocco",
+    "nugget"
+  ],
+  "voice": {
+    "name": "Rocco",
+    "id": "YaTcUhI4B60lebDaAPcL",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short34_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Oops! I bumped you.",
+      "take": [
+        0.28,
+        2.58
+      ],
+      "at": 0.28,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "I'm sorry, Nugget.",
+      "take": [
+        3.02,
+        4.4
+      ],
+      "at": 3.02,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Sorry helps friends feel better!",
+      "take": [
+        4.92,
+        6.92
+      ],
+      "at": 4.92,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "classroom",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short34_vo_rocco_signoff.mp3",
+    "at": 7.463,
+    "note": "Approved classroom outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short34_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Rocco has bumped sidekick Nugget and says sorry. No music."
+  },
+  "notes": "Teaches: saying sorry. See docs/plan-shorts-27-36.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short34_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.083,
+      "start_frame": "short34_still.png",
+      "note": "Accepted first try."
+    }
+  ],
+  "tail": {
+    "clip": "short34_clip_tail.mp4",
+    "use": 3.38,
+    "note": "Lite, silent; the end of the last word sped up locally to match the approved outro."
+  }
+}

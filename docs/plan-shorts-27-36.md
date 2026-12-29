@@ -15,3 +15,22 @@ its silent action, 12 words or fewer, and a planned landing. None is final until
 | 34 | Rocco Says Sorry | Rocco (+ Nugget) | barn_ext | Oops! I bumped you. / *(leans down)* / I'm sorry, Nugget. / Sorry helps friends feel better! | classroom all through | 25: same cast; different problem, answer, lesson |
 | 35 | Clover's Nose Knows | Clover | garden_bench | Something smells good. / *(sniffs)* / Mmm. Berry pie. / My nose knows. | secret all through | 11: also a sense; different lead, sense, answer |
 | 36 | Sprocket Fixes a Leak | Sprocket | workshop_pegboard | Uh-oh. A leaky bucket! / *(presses on a patch)* / No more drips! / Patches fix holes! | classroom, party, party | 18: also a fix; different problem, fix, prop |
+
+
+## Review list (test versions, nothing final)
+
+Watch `shorts/shortNN_*/shortNN_test.mp4`. The sound was checked by measurement and transcript
+only, never by ear, so please listen to every voice and the lip sync.
+
+| # | Length | Please look at |
+|---|---|---|
+| 27 | 11.2s | Whisper, then teacher voice |
+| 28 | 9.2s | Two clips joined at 2.5s; Sprocket holds still for the last 0.7s; the magnet's tips point up |
+| 29 | 11.1s | The bite at 2.1s: two repainted wing frames, and the falling strawberry painted out. In the outro his beak briefly looks like it has red lips |
+| 30 | 11.2s | Lantern glows at 1.7s, a little before "A little light!" |
+| 31 | 11.3s | Clover's apple was put back from 5.5s on |
+| 32 | 10.4s | The last smile is slowed down before the feather vanishes |
+| 33 | 10.7s | The barn and fence are missing from this set; "Splash!" comes about a second after the splash |
+| 34 | 10.5s | Nugget only listens; his beak stays nearly closed |
+| 35 | 10.6s | Whispered all through; the last line is about 11% faster than recorded |
+| 36 | 11.1s | The hole is painted over once the patch is on |

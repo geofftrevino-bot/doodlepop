@@ -72,6 +72,16 @@ all landed the same way, consider another landing, but the story decides.
 | 24 | Sprocket | secret, secret, party, party | party | approved; first mixed Short, the turn is the pinwheel spinning; all lines re-voiced |
 | 25 | Rocco | party, then secret, secret, secret | secret | approved; the turn is seeing Nugget asleep; whispers +6.5 dB, about 4 dB under the party line; all lines re-voiced |
 | 26 | Nugget | classroom all through | classroom | approved; first classroom Short; all lines re-voiced, natural pace fitted within 4%; lines ~380 Hz into a ~310 Hz outro, and the user was happy with it |
+| 27 | Clover | secret, classroom, classroom | classroom | test, awaiting approval; every line re-voiced |
+| 28 | Sprocket | classroom, party, party | party | test, awaiting approval; every line re-voiced |
+| 29 | Rocco | secret, party, party | party | test, awaiting approval; every line re-voiced |
+| 30 | Nugget | secret, party, party | party | test, awaiting approval; every line re-voiced |
+| 31 | Clover | party all through | party | test, awaiting approval; every line re-voiced |
+| 32 | Sprocket | classroom all through | classroom | test, awaiting approval; every line re-voiced |
+| 33 | Nugget | party all through | party | test, awaiting approval; every line re-voiced |
+| 34 | Rocco | classroom all through | classroom | test, awaiting approval; every line re-voiced |
+| 35 | Clover | secret all through | secret | test, awaiting approval; every line re-voiced |
+| 36 | Sprocket | classroom, party, party | party | test, awaiting approval; every line re-voiced |
 
 **Targets to match:** `audio/tones/tone_<character>_<mood>.mp3`, three typical main
 lines each. They are references: match the feeling, never reuse the lines or copy
