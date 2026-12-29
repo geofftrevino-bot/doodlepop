@@ -676,7 +676,7 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   natural speed, so no second tail was needed.
 - **Cost:** 7,476 credits, ~$1.23 charged, with only the images at half price.
 
-### Shorts 27-36 (Dec 2026) — ten test versions in one batch
+### Shorts 27-36 (Dec 2026) — ten Shorts in one batch, all approved
 
 - **Batching works.** One flow, all stills, then all clips, then all tails. One transcript of
   the ten joined soundtracks (fixed 8s or 12s slots) replaces ten separate ones.

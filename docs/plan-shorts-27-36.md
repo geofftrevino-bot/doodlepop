@@ -1,7 +1,7 @@
 # Plan: Shorts 27-36 (batch, made while the user was away)
 
 Duplicate check run against Shorts 1-26 and against each other. Each has one line before
-its silent action, 12 words or fewer, and a planned landing. None is final until the user approves it.
+its silent action, 12 words or fewer, and a planned landing. All ten were approved as final on 2026-12-29.
 
 | # | Title | Lead (+ cast) | Set | Lines | Tones, landing last | Closest Short, and why it differs |
 |---|---|---|---|---|---|---|
@@ -17,9 +17,9 @@ its silent action, 12 words or fewer, and a planned landing. None is final until
 | 36 | Sprocket Fixes a Leak | Sprocket | workshop_pegboard | Uh-oh. A leaky bucket! / *(presses on a patch)* / No more drips! / Patches fix holes! | classroom, party, party | 18: also a fix; different problem, fix, prop |
 
 
-## Review list (test versions, nothing final)
+## Review list (all ten approved as final, 2026-12-29)
 
-Watch `shorts/shortNN_*/shortNN_test.mp4`. The sound was checked by measurement and transcript
+Watch `shorts/shortNN_*/shortNN_final.mp4`. The sound was checked by measurement and transcript
 only, never by ear, so please listen to every voice and the lip sync.
 
 | # | Length | Please look at |

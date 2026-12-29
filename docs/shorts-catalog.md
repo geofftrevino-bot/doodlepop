@@ -50,16 +50,16 @@ the user ("closest existing: Short 14 — different because …").
 | 24 | Sprocket's Secret Spinner | Sprocket | workshop | what makes a pinwheel spin? | he blows on it | moving air (wind) pushes things | yellow pinwheel |
 | 25 | Rocco's Quiet Voice | Rocco (+ Nugget) | barn interior | he booms good morning beside sleeping Nugget | he drops to a whisper | use a quiet voice when someone is sleeping | hay stack (Nugget's bed) |
 | 26 | Nugget Finds a Circle | Nugget (hero) | barn interior | what shape is the wheel? | it's a circle, round and round | shapes: circles; wheels are circles | wagon wheel on a hay bale |
-| 27 | Clover's Busy Bee *(test)* | Clover | fence_flowers | what is the bee doing? | she visits every flower | bees help flowers grow | sunflower, bee |
-| 28 | Sprocket's Sticky Magnet *(test)* | Sprocket | workshop_bench | what does a magnet do? | the spoon sticks | magnets pull metal | red magnet, spoon |
-| 29 | Rocco Tries a Strawberry *(test)* | Rocco | windmill_field | a food he's never tried | he eats it: yum | trying something new | strawberry |
-| 30 | Nugget's Little Light *(test)* | Nugget (hero) | barn_int, evening | the barn is dark | a lantern glows | a little light helps you feel brave | lantern on a hay bale |
-| 31 | Clover Shares *(test)* | Clover (+ Nugget) | garden_beds | two apples, two friends | one each | sharing is fun | two apples, bench |
-| 32 | Sprocket: Heavy and Light *(test)* | Sprocket | barn_ext | the pumpkin won't lift | the feather does | opposites: heavy / light | pumpkin, feather |
-| 33 | Nugget's Puddle *(test)* | Nugget (hero) | fence_lawn | a puddle! | splash | rain makes puddles | puddle |
-| 34 | Rocco Says Sorry *(test)* | Rocco (+ Nugget) | barn_ext | he bumped Nugget | he says sorry | sorry helps friends feel better | hay bale |
-| 35 | Clover's Nose Knows *(test)* | Clover | garden_bench | what smells good? | berry pie | sense of smell | berry pie |
-| 36 | Sprocket Fixes a Leak *(test)* | Sprocket | workshop_pegboard | the bucket leaks | press on a patch | patches fix holes | blue bucket, red patch |
+| 27 | Clover's Busy Bee | Clover | fence_flowers | what is the bee doing? | she visits every flower | bees help flowers grow | sunflower, bee |
+| 28 | Sprocket's Sticky Magnet | Sprocket | workshop_bench | what does a magnet do? | the spoon sticks | magnets pull metal | red magnet, spoon |
+| 29 | Rocco Tries a Strawberry | Rocco | windmill_field | a food he's never tried | he eats it: yum | trying something new | strawberry |
+| 30 | Nugget's Little Light | Nugget (hero) | barn_int, evening | the barn is dark | a lantern glows | a little light helps you feel brave | lantern on a hay bale |
+| 31 | Clover Shares | Clover (+ Nugget) | garden_beds | two apples, two friends | one each | sharing is fun | two apples, bench |
+| 32 | Sprocket: Heavy and Light | Sprocket | barn_ext | the pumpkin won't lift | the feather does | opposites: heavy / light | pumpkin, feather |
+| 33 | Nugget's Puddle | Nugget (hero) | fence_lawn | a puddle! | splash | rain makes puddles | puddle |
+| 34 | Rocco Says Sorry | Rocco (+ Nugget) | barn_ext | he bumped Nugget | he says sorry | sorry helps friends feel better | hay bale |
+| 35 | Clover's Nose Knows | Clover | garden_bench | what smells good? | berry pie | sense of smell | berry pie |
+| 36 | Sprocket Fixes a Leak | Sprocket | workshop_pegboard | the bucket leaks | press on a patch | patches fix holes | blue bucket, red patch |
 | ~~21~~ | The Rattly Tractor — **SHELVED** | Sprocket | tractor yard | tractor rattles | tighten a loose bolt | listen for the problem | tractor, screwdriver |
 
 **The Rattly Tractor was shelved (2026-11-12)**: a duplicate of Short 14 (same
