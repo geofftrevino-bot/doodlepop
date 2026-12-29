@@ -70,6 +70,16 @@ the user ("closest existing: Short 14 — different because …").
 | 44 | Clover: Will It Float? | Clover | garden_beds | will an orange float? | it floats | oranges float | orange, tub |
 | 45 | Nugget's Peekaboo | Nugget (hero) | fence_lawn | where's Nugget? | peekaboo | I always come back | barrel |
 | 46 | Sprocket's Music | Sprocket | workshop_pegboard | what sound do pots make? | taps them | pots make music | three pots, drumsticks |
+| 47 | Rocco's Morning Stretch *(test)* | Rocco | windmill_field | good morning, stretch with me | reaches up high | stretching wakes us up | — |
+| 48 | Clover's Rainbow *(test)* | Clover | garden_beds | what's up there? | a rainbow | sun and rain make rainbows | rainbow |
+| 49 | Nugget's Freeze Dance *(test)* | Nugget (hero) | fence_lawn | dance with me | freeze! | I can stop my body | — |
+| 50 | Sprocket's Stop and Go *(test)* | Sprocket | tractor_yard | red means stop | the light turns green | green means go | toy traffic light |
+| 51 | Nugget's Clean Wings *(test)* | Nugget (hero) | barn_int, day | sticky, muddy wings | washes them | soap washes dirt away | tub of bubbles |
+| 52 | Clover Says Thank You *(test)* | Clover (+ Nugget) | garden_bench | is that for me? | says thank you | thank you feels nice | pink flower |
+| 53 | Rocco: Big and Little *(test)* | Rocco (+ Nugget) | barn_int | I'm big | Nugget is little | big and little are friends | — |
+| 54 | Clover's Dandelion *(test)* | Clover | fence_flowers | ready? big puff | seeds fly away | seeds travel on the wind | dandelion |
+| 55 | Sprocket's Tall Tower *(test)* | Sprocket | workshop_bench | can I build it tall? | last block on top | big blocks go first | three blocks |
+| 56 | Nugget's Sleepy Time *(test)* | Nugget (hero) | barn_int, evening | I'm not sleepy | a big yawn | a yawn means bedtime | — |
 | ~~21~~ | The Rattly Tractor — **SHELVED** | Sprocket | tractor yard | tractor rattles | tighten a loose bolt | listen for the problem | tractor, screwdriver |
 
 **The Rattly Tractor was shelved (2026-11-12)**: a duplicate of Short 14 (same
@@ -84,17 +94,18 @@ isn't tried a fourth time.
 - **Sprocket:** a loose bolt / tighten it (14, 18, 21); fixing the tractor (4,
   14, 21); "what is this tool?" (6, 10);
   a pinwheel / breath makes wind (24); magnets (28); heavy and light (32); patching a
-  leaky bucket (36); oiling a squeaky gate (40); ramps (43); music on pots (46).
+  leaky bucket (36); oiling a squeaky gate (40); ramps (43); music on pots (46); traffic lights (50); block towers (55).
 - **Rocco:** quiet voice / someone asleep (25); the tractor's sound (11); job lists / routines (9, 15);
   counting down / New Year (22); trying a new food (29); saying sorry (34);
-  rain / an umbrella (37); colour patterns (42).
+  rain / an umbrella (37); colour patterns (42); morning stretch (47); big and little (53).
 - **Clover:** watering a plant / what plants need (3, 8, 16); naming colours (13);
   measuring how Nugget has grown (23); bees and flowers (27); sharing apples (31);
-  smelling a pie (35); caterpillar to butterfly (38); floating (44).
+  smelling a pie (35); caterpillar to butterfly (38); floating (44); rainbows (48); saying thank you (52);
+  dandelion seeds (54).
 - **Nugget:** counting carrots (12); sorting bolts (7); flying (17);
   up and down (21); circles / the wagon wheel (26); scared of the dark / a lantern
   (30); puddles and rain (33); shadows (39); grumpy / a big breath (41);
-  peekaboo (45).
+  peekaboo (45); freeze dance (49); washing wings (51); a yawn at bedtime (56).
 - **Any character:** "this is <name>" intros (1–5).
 
 ## Fresh ground (not yet done — starting points, not scripts)
@@ -102,7 +113,7 @@ isn't tried a fourth time.
 - **Sprocket:** measure twice (a too-short plank); the right tool for the job
   (a hammer won't turn a screw); fixing something *with* a friend; a fix that
   doesn't work the first time.
-- **Rocco:** wind or snow / what to wear; big and small (barn vs. Nugget).
+- **Rocco:** wind or snow / what to wear.
 - **Clover:** seasons; planting a seed in a row; how tall is a sunflower (measuring).
 - **Nugget:** shapes other than circles (square, triangle); helping Rocco tidy (sidekick); opposites other than up/down and
-  heavy/light (in/out, big/little).
+  heavy/light (in/out).
