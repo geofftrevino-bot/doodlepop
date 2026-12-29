@@ -699,7 +699,7 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 
 - **Two of anything in his hands: put both in the first frame.** Sprocket's second drumstick
   popped in and another vanished. Restarting from a frame with both sticks held fixed it (46).
-- **Never put the spoken line in quotes twice, and ask for "no captions".** Veo burned in wrong
+- **Say "no captions ever appear" in the prompt too, not only the negatives.** Veo burned in wrong
   captions (46). On a plain, locked background they paint out free from a clean frame.
 - **Silent tails drop, roll away or add props after ~2.7s** (oil can 40, ball 43, a whole drum 46).
   Freeze just that patch from an earlier frame, or end before it and slow the hold.
