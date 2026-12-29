@@ -1,0 +1,81 @@
+{
+  "title": "Sprocket's Tall Tower",
+  "status": "TEST, awaiting approval",
+  "character": "sprocket",
+  "cast": [
+    "sprocket"
+  ],
+  "refs": {
+    "scene": "refs/scenes/sprocket_workshop_bench_v2.png",
+    "pose": "refs/characters/poses/sprocket_pose_wave.png"
+  },
+  "voice": {
+    "name": "Sprocket",
+    "id": "7cz9fvECOZ5B0zNWkN2v",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short55_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Can I build it tall?",
+      "take": [
+        0.34,
+        1.88
+      ],
+      "at": 0.34,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "It's so tall!",
+      "take": [
+        2.46,
+        4.08
+      ],
+      "at": 2.46,
+      "note": "PARTY"
+    },
+    {
+      "text": "Big blocks go first!",
+      "take": [
+        4.82,
+        6.48
+      ],
+      "at": 4.82,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "party",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short55_vo_sprocket_signoff.mp3",
+    "at": 7.362,
+    "note": "Approved classroom outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short55_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Sprocket puts the last block on a tower of three. No music."
+  },
+  "notes": "Teaches: big blocks go at the bottom. See docs/plan-shorts-47-56.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short55_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.042,
+      "start_frame": "short55_still.png",
+      "note": "Accepted first try. Sails frozen locally."
+    }
+  ],
+  "tail": {
+    "clip": "short55_clip_tail.mp4",
+    "use": 3.4,
+    "note": "Lite, silent, sails frozen locally; slowed about 10% to match the approved outro."
+  }
+}

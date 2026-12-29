@@ -1,0 +1,81 @@
+{
+  "title": "Sprocket's Stop and Go",
+  "status": "TEST, awaiting approval",
+  "character": "sprocket",
+  "cast": [
+    "sprocket"
+  ],
+  "refs": {
+    "scene": "refs/scenes/sprocket_tractor_yard_v2.png",
+    "pose": "refs/characters/poses/sprocket_pose_point.png"
+  },
+  "voice": {
+    "name": "Sprocket",
+    "id": "7cz9fvECOZ5B0zNWkN2v",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short50_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Red means stop!",
+      "take": [
+        0.14,
+        1.68
+      ],
+      "at": 0.14,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Green light!",
+      "take": [
+        3.14,
+        4.02
+      ],
+      "at": 3.14,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Green means go!",
+      "take": [
+        4.99,
+        6.58
+      ],
+      "at": 4.99,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "classroom",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short50_vo_sprocket_signoff.mp3",
+    "at": 7.587,
+    "note": "Approved classroom outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short50_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Sprocket's toy traffic light turns from red to green. No music."
+  },
+  "notes": "Teaches: red means stop, green means go. See docs/plan-shorts-47-56.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short50_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.167,
+      "start_frame": "short50_still.png",
+      "note": "Accepted first try. Veo changed the lamp itself at about 2.2s; sails frozen locally."
+    }
+  ],
+  "tail": {
+    "clip": "short50_clip_tail.mp4",
+    "use": 3.4,
+    "note": "Lite, silent, natural speed; sails frozen locally."
+  }
+}

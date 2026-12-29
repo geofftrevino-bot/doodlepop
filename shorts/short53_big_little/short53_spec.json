@@ -1,0 +1,83 @@
+{
+  "title": "Rocco: Big and Little",
+  "status": "TEST, awaiting approval",
+  "character": "rocco",
+  "cast": [
+    "rocco",
+    "nugget"
+  ],
+  "refs": {
+    "scene": "refs/scenes/rocco_barn_int.png",
+    "pose": "refs/characters/poses/rocco_pose_proud.png",
+    "pose_2": "refs/characters/poses/nugget_sidekick_pose_look_up.png"
+  },
+  "voice": {
+    "name": "Rocco",
+    "id": "YaTcUhI4B60lebDaAPcL",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short53_vo_take.mp3",
+  "lines": [
+    {
+      "text": "I'm big!",
+      "take": [
+        0.32,
+        1.48
+      ],
+      "at": 0.32,
+      "note": "PARTY"
+    },
+    {
+      "text": "Nugget is little!",
+      "take": [
+        1.82,
+        3.36
+      ],
+      "at": 1.82,
+      "note": "SECRET"
+    },
+    {
+      "text": "Big and little are friends!",
+      "take": [
+        3.79,
+        5.98
+      ],
+      "at": 3.79,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "party",
+    "secret",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short53_vo_rocco_signoff.mp3",
+    "at": 7.322,
+    "note": "Approved party outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short53_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Tall Rocco and little sidekick Nugget side by side. No music."
+  },
+  "notes": "Teaches: big and little. See docs/plan-shorts-47-56.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short53_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.042,
+      "start_frame": "short53_still.png",
+      "note": "Accepted first try. 6.2-7.6s sped up locally (his grin after the line ran long)."
+    }
+  ],
+  "tail": {
+    "clip": "short53_clip_tail.mp4",
+    "use": 3.4,
+    "note": "Lite, silent; sped up about 17% to match the approved outro."
+  }
+}

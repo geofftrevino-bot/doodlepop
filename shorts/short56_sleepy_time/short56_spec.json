@@ -1,0 +1,87 @@
+{
+  "title": "Nugget's Sleepy Time",
+  "status": "TEST, awaiting approval",
+  "character": "nugget",
+  "cast": [
+    "nugget"
+  ],
+  "refs": {
+    "scene": "refs/scenes/nugget_barn_int.png",
+    "pose": "refs/characters/poses/nugget_hero_pose_proud.png"
+  },
+  "voice": {
+    "name": "Nugget",
+    "id": "wHdWNyHIEKti3ZPcVIFa",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short56_vo_take.mp3",
+  "lines": [
+    {
+      "text": "I'm not sleepy.",
+      "take": [
+        0.34,
+        1.68
+      ],
+      "at": 0.34,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Maybe a little.",
+      "take": [
+        3.12,
+        4.36
+      ],
+      "at": 3.12,
+      "note": "SECRET"
+    },
+    {
+      "text": "Time for bed, farm.",
+      "take": [
+        4.68,
+        6.34
+      ],
+      "at": 4.68,
+      "note": "SECRET"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "secret",
+    "secret",
+    "lands secret"
+  ],
+  "signoff": {
+    "file": "short56_vo_nugget_signoff.mp3",
+    "at": 7.445,
+    "note": "Approved secret outro, natural speed."
+  },
+  "sfx": [
+    {
+      "file": "short56_sfx_yawn.mp3",
+      "at": 1.66,
+      "gain_db": -2
+    }
+  ],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short56_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Hero NUGGET says he is not sleepy, then yawns. No music."
+  },
+  "notes": "Teaches: a yawn means it is bedtime. See docs/plan-shorts-47-56.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short56_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.125,
+      "start_frame": "short56_still.png",
+      "note": "Accepted first try. Veo's own yawn sound is kept."
+    }
+  ],
+  "tail": {
+    "clip": "short56_clip_tail.mp4",
+    "use": 3.25,
+    "note": "Lite, silent. Ends on his sleepy half-closed eyes, because Veo kept him talking."
+  }
+}
