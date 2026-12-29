@@ -1,0 +1,129 @@
+{
+  "title": "Sprocket: Sprocket's Secret Spinner",
+  "character": "sprocket",
+  "cast": [
+    "sprocket"
+  ],
+  "voice": {
+    "name": "Sprocket",
+    "id": "7cz9fvECOZ5B0zNWkN2v",
+    "model": "eleven_v4, secret then party, fitted to Veo's mouth spans"
+  },
+  "take": "short24_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Watch this.",
+      "take": [
+        0.86,
+        1.64
+      ],
+      "at": 0.86,
+      "note": "SECRET. Speech 0.90-1.54."
+    },
+    {
+      "text": "Come close.",
+      "take": [
+        2.48,
+        3.34
+      ],
+      "at": 2.48,
+      "note": "SECRET. 2.52-3.24, side-on smile."
+    },
+    {
+      "text": "It's spinning!",
+      "take": [
+        3.76,
+        4.96
+      ],
+      "at": 3.76,
+      "note": "PARTY. 3.80-4.88."
+    },
+    {
+      "text": "My breath made wind!",
+      "take": [
+        5.22,
+        7.02
+      ],
+      "at": 5.22,
+      "note": "PARTY. 5.28-6.94."
+    }
+  ],
+  "tones": [
+    "secret",
+    "secret",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short24_vo_sprocket_signoff.mp3",
+    "at": 7.32,
+    "note": "Party outro: first half atempo 1.12, beat trimmed, anything at natural speed. Tail mouth 0.25-2.6 with a close at 0.67 (12 fps face grid)."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "video": {
+    "start_frame": "short24_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "SPROCKET holds ONE yellow pinwheel. He whispers, blows on it, it spins and he cheers. Only Sprocket speaks. No music.",
+    "negative": [
+      "wrench",
+      "second pinwheel",
+      "see-through blades",
+      "tools leaving the belt",
+      "pinwheel spinning before he blows",
+      "camera push-in",
+      "scene change",
+      "music",
+      "text"
+    ]
+  },
+  "beats": [
+    {
+      "from": 0.86,
+      "to": 1.6,
+      "mouth": "open",
+      "action": "ACCEPTED v1: whispers 'Watch this.'"
+    },
+    {
+      "from": 1.6,
+      "to": 2.45,
+      "mouth": "closed",
+      "action": "ACCEPTED v1: blows on the pinwheel, it spins up"
+    },
+    {
+      "from": 2.48,
+      "to": 3.4,
+      "mouth": "open",
+      "action": "ACCEPTED v1: 'Come close.'"
+    },
+    {
+      "from": 3.76,
+      "to": 5.0,
+      "mouth": "open",
+      "action": "ACCEPTED v1: 'It's spinning!'"
+    },
+    {
+      "from": 5.2,
+      "to": 7.02,
+      "mouth": "open",
+      "action": "ACCEPTED v1: free hoof and leg up, 'My breath made wind!'"
+    }
+  ],
+  "notes": "11 words + sign-off. Teaches: moving air can push things. Closest Short is 18 (same lead and workshop, something turning; different problem, answer, lesson and prop). Veo spoke the whispered lines as 'Come close.' / 'Watch this.' and blew between them, so the two lines were swapped in the re-voice. short24_clip_v1_clean.mp4 = the silver tool turned into an open-ended wrench at 4.96-6.9s; its jaws are covered by a rounded silver end that follows the belt (local, free).",
+  "shots": [
+    {
+      "clip": "short24_clip_v1_clean.mp4",
+      "from": 0.0,
+      "use": 7.083,
+      "start_frame": "short24_still.png",
+      "note": "Cut at 7.083 (frame 170, the tail's exact start frame): mouth closed, eyes open. From ~7.4 he moves the pinwheel out of frame."
+    }
+  ],
+  "tail": {
+    "clip": "short24_clip_tail_clean.mp4",
+    "use": 3.2,
+    "note": "Lite, silent. Wrench jaws covered at 1.1-2.8s, same fix as the main clip. Cut at 3.2 on the held closed smile."
+  },
+  "history": "TEST 2026-12-28. ElevenLabs flow 1vRNVqMCS74unVGi5b0l (Pro workspace)."
+}
