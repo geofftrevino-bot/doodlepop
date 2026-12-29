@@ -701,7 +701,7 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   left a double edge.
 - **Cost:** about 67,800 credits, ~$11.19 for ten (~$1.12 each) including two redos.
 
-### Shorts 37-46 (Dec 2026) — second batch of ten, test versions
+### Shorts 37-46 (Dec 2026) — second batch of ten, all approved
 
 - **Two of anything in his hands: put both in the first frame.** Sprocket's second drumstick
   popped in and another vanished. Restarting from a frame with both sticks held fixed it (46).

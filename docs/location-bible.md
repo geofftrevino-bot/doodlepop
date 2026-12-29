@@ -173,13 +173,13 @@ in `refs/scenes/_sheets/`. Four sets per character (two for Nugget).
   with chunky clouds; warm bright light indoors).
 - No other characters, no text.
 
-### Standard-windmill versions (`_v2`, made 2026-12-29, **waiting for the user's approval**)
+### Standard-windmill versions (`_v2`, approved 2026-12-29)
 
 Nine scene refs drew the windmill differently: `rocco_fence_gate` had a rainbow tower and a
 grey roof, and `sprocket_barn_ext` had its hill fading into sky, so the windmill floated.
 Each has a `_v2` beside it with the standard windmill (and a solid hill for Sprocket); the only
-other change is one cloud removed behind the sails in `sprocket_workshop_bench`. Before and after: `_sheets/windmill_v2_before_after.png`. Once approved, start every
-new Short from the `_v2`. The other five need none: two already match, three show no windmill.
+other change is one cloud removed behind the sails in `sprocket_workshop_bench`. Before and after: `_sheets/windmill_v2_before_after.png`. **Start every
+new Short from the `_v2`;** the first versions stay only as a record, and `mix_short.py refs` refuses them. The other five need none: two already match, three show no windmill.
 
 `rocco_barn_ext` `rocco_fence_gate` `clover_fence_flowers` `clover_garden_beds`
 `clover_garden_bench` `sprocket_barn_ext` `sprocket_tractor_yard` `sprocket_workshop_bench`
@@ -189,8 +189,8 @@ new Short from the `_v2`. The other five need none: two already match, three sho
 
 | File | Set (plate) | Use for |
 |---|---|---|
-| `rocco_barn_ext.png` | `barn_ext` — barn centred, dirt path toward camera | farm-wide scenes, arrivals, announcements |
-| `rocco_fence_gate.png` | `fence_line` — wooden gate in the split-rail fence right behind him, barn and windmill beyond | gate / safety / routine scenes (Short 15's beat) |
+| `rocco_barn_ext_v2.png` | `barn_ext` — barn centred, dirt path toward camera | farm-wide scenes, arrivals, announcements |
+| `rocco_fence_gate_v2.png` | `fence_line` — wooden gate in the split-rail fence right behind him, barn and windmill beyond | gate / safety / routine scenes (Short 15's beat) |
 | `rocco_barn_int.png` | `barn_int` — open doors centred, hayloft, lantern, crates, milk cans | indoor jobs, tidying, rainy-day scenes |
 | `rocco_windmill_field.png` | `windmill_field` — windmill above his hat, curving path, patchwork fields | weather, looking-out-over-the-farm, big-reveal scenes |
 
@@ -198,9 +198,9 @@ new Short from the `_v2`. The other five need none: two already match, three sho
 
 | File | Set (plate) | Use for |
 |---|---|---|
-| `clover_garden_beds.png` | `garden` — raised beds both sides, gate, barn and windmill behind | planting, growing, harvesting, garden problems |
-| `clover_garden_bench.png` | `garden` — potting bench of empty terracotta pots right behind her | potting, seeds, sorting, "what does a plant need?" |
-| `clover_fence_flowers.png` | `fence_line` — split-rail fence lined with sunflowers and daisies | flowers, bees and bugs, colours, nature walks |
+| `clover_garden_beds_v2.png` | `garden` — raised beds both sides, gate, barn and windmill behind | planting, growing, harvesting, garden problems |
+| `clover_garden_bench_v2.png` | `garden` — potting bench of empty terracotta pots right behind her | potting, seeds, sorting, "what does a plant need?" |
+| `clover_fence_flowers_v2.png` | `fence_line` — split-rail fence lined with sunflowers and daisies | flowers, bees and bugs, colours, nature walks |
 | `clover_windmill_field.png` | `windmill_field` — windmill beside her ears, path, patchwork fields | weather, sunshine and rain, seasons, big reveals |
 
 Clover-specific rules: made from `clover_noprop_ref.png` (empty pocket) plus
@@ -214,9 +214,9 @@ the sets — those are per-Short story props.
 | File | Set (plate) | Use for |
 |---|---|---|
 | `sprocket_workshop_pegboard.png` | `workshop` — pegboard of hung tools centred behind him, red tool chest, green lamps | tool lessons, "which tool?", tidying tools |
-| `sprocket_workshop_bench.png` | `workshop` — workbench with the red vise (top clear), tyres, windmill through the open side | fixing small things on the bench, building, step-by-step jobs |
-| `sprocket_tractor_yard.png` | `tractor_yard` — the blue tractor with its grille face behind him, hay, wagon wheel, windmill | tractor and machine fixes, wheels, engines |
-| `sprocket_barn_ext.png` | `barn_ext` — barn centred, dirt path, apple tree, windmill | farm-wide fix-it jobs, arrivals, announcements |
+| `sprocket_workshop_bench_v2.png` | `workshop` — workbench with the red vise (top clear), tyres, windmill through the open side | fixing small things on the bench, building, step-by-step jobs |
+| `sprocket_tractor_yard_v2.png` | `tractor_yard` — the blue tractor with its grille face behind him, hay, wagon wheel, windmill | tractor and machine fixes, wheels, engines |
+| `sprocket_barn_ext_v2.png` | `barn_ext` — barn centred, dirt path, apple tree, windmill | farm-wide fix-it jobs, arrivals, announcements |
 
 Sprocket-specific rules: made from `sprocket_noprop_ref.png` + plate. **His
 pouches hold only the red screwdriver, a small silver tool and the
@@ -231,7 +231,7 @@ larger than the standard (~50% of the height); it was the only clean option.
 | File | Set (plate) | Use for |
 |---|---|---|
 | `nugget_barn_int.png` | `barn_int` — open barn doors centred, hayloft, lantern, wagon wheel, sunflowers | sorting, counting, indoor helping |
-| `nugget_fence_lawn.png` | `fence_line` — fence with sunflowers and daisies, barn and windmill beyond, wide lawn | outdoor learning, practising (flying, hopping), nature beats |
+| `nugget_fence_lawn_v2.png` | `fence_line` — fence with sunflowers and daisies, barn and windmill beyond, wide lawn | outdoor learning, practising (flying, hopping), nature beats |
 
 Nugget gets **two** sets, not four: he spends most of his time helping in the
 other characters' sets, so a Nugget-led Short often starts from another

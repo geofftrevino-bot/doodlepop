@@ -2,7 +2,7 @@
 
 Approved with a $16 limit and at most one paid redo per Short. Checked for duplicates against
 Shorts 1-36 and each other. Each has one line before its silent action and 12 words or fewer.
-Test versions first; none is final until the user approves it.
+Test versions first; all ten were approved as final on 2026-12-29.
 
 | # | Title | Lead | Set | Lines | Tones, landing last | Closest Short, and why it differs |
 |---|---|---|---|---|---|---|
@@ -17,9 +17,9 @@ Test versions first; none is final until the user approves it.
 | 45 | Nugget's Peekaboo | Nugget (hero) | fence_lawn | Where's Nugget? / *(pops up)* / Peekaboo! / I always come back! | secret, party, party | 21: same lead and set; different idea and lesson |
 | 46 | Sprocket's Music | Sprocket | workshop_pegboard | Listen to this! / *(taps the pots)* / Tap, tap, tap! / Pots make music! | party all through | 28: same lead; different question, answer, prop |
 
-## Review list (test versions, awaiting approval)
+## Review list (all ten approved as final, 2026-12-29)
 
-Watch `shorts/shortNN_*/shortNN_test.mp4`. The sound was checked by measurement and transcript
+Watch `shorts/shortNN_*/shortNN_final.mp4`. The sound was checked by measurement and transcript
 only, never by ear, so please listen to every voice and the lip sync.
 
 | # | Length | Please look at |

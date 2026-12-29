@@ -60,16 +60,16 @@ the user ("closest existing: Short 14 — different because …").
 | 34 | Rocco Says Sorry | Rocco (+ Nugget) | barn_ext | he bumped Nugget | he says sorry | sorry helps friends feel better | hay bale |
 | 35 | Clover's Nose Knows | Clover | garden_bench | what smells good? | berry pie | sense of smell | berry pie |
 | 36 | Sprocket Fixes a Leak | Sprocket | workshop_pegboard | the bucket leaks | press on a patch | patches fix holes | blue bucket, red patch |
-| 37 | Rocco's Umbrella *(test)* | Rocco | barn_ext, rainy | raindrops! | opens an umbrella | umbrellas keep us dry | yellow umbrella |
-| 38 | Clover's Butterfly *(test)* | Clover | windmill_field | something's wiggling | a butterfly comes out | caterpillars become butterflies | chrysalis, butterfly |
-| 39 | Nugget's Shadow *(test)* | Nugget (hero) | fence_lawn, wall | who's that? | it's his shadow | shadows copy you | shadow |
-| 40 | Sprocket's Squeaky Gate *(test)* | Sprocket | barn_ext, gate | the gate squeaks | oils the hinge | oil stops a squeak | oil can |
-| 41 | Nugget's Big Breath *(test)* | Nugget (hero) | barn_int, day | he feels grumpy | breathes in and out | big breaths help | — |
-| 42 | Rocco's Pattern *(test)* | Rocco | fence_gate | what comes next? | red | patterns | four flags |
-| 43 | Sprocket's Ramp *(test)* | Sprocket | tractor_yard | will the ball go? | it rolls down | ramps help things roll | ramp, red ball |
-| 44 | Clover: Will It Float? *(test)* | Clover | garden_beds | will an orange float? | it floats | oranges float | orange, tub |
-| 45 | Nugget's Peekaboo *(test)* | Nugget (hero) | fence_lawn | where's Nugget? | peekaboo | I always come back | barrel |
-| 46 | Sprocket's Music *(test)* | Sprocket | workshop_pegboard | what sound do pots make? | taps them | pots make music | three pots, drumsticks |
+| 37 | Rocco's Umbrella | Rocco | barn_ext, rainy | raindrops! | opens an umbrella | umbrellas keep us dry | yellow umbrella |
+| 38 | Clover's Butterfly | Clover | windmill_field | something's wiggling | a butterfly comes out | caterpillars become butterflies | chrysalis, butterfly |
+| 39 | Nugget's Shadow | Nugget (hero) | fence_lawn, wall | who's that? | it's his shadow | shadows copy you | shadow |
+| 40 | Sprocket's Squeaky Gate | Sprocket | barn_ext, gate | the gate squeaks | oils the hinge | oil stops a squeak | oil can |
+| 41 | Nugget's Big Breath | Nugget (hero) | barn_int, day | he feels grumpy | breathes in and out | big breaths help | — |
+| 42 | Rocco's Pattern | Rocco | fence_gate | what comes next? | red | patterns | four flags |
+| 43 | Sprocket's Ramp | Sprocket | tractor_yard | will the ball go? | it rolls down | ramps help things roll | ramp, red ball |
+| 44 | Clover: Will It Float? | Clover | garden_beds | will an orange float? | it floats | oranges float | orange, tub |
+| 45 | Nugget's Peekaboo | Nugget (hero) | fence_lawn | where's Nugget? | peekaboo | I always come back | barrel |
+| 46 | Sprocket's Music | Sprocket | workshop_pegboard | what sound do pots make? | taps them | pots make music | three pots, drumsticks |
 | ~~21~~ | The Rattly Tractor — **SHELVED** | Sprocket | tractor yard | tractor rattles | tighten a loose bolt | listen for the problem | tractor, screwdriver |
 
 **The Rattly Tractor was shelved (2026-11-12)**: a duplicate of Short 14 (same

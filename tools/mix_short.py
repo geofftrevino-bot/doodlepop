@@ -183,6 +183,8 @@ def ref_problems(sp):
                 out.append(f'refs: no {key} reference, and no "{key}_note" saying why')
         elif not p.startswith(folder) or not os.path.exists(os.path.join(REPO, p)):
             out.append(f"refs: {p} is not an approved {key} reference in {folder}")
+        elif m and int(m[1]) >= REFS_FROM and os.path.exists(os.path.join(REPO, p[:-4] + "_v2.png")):
+            out.append(f"refs: {p} has been replaced, use {p[:-4]}_v2.png")
     return out
 
 
