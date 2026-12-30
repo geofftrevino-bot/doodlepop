@@ -107,6 +107,16 @@ archive/                  superseded takes, old doc versions, exact duplicates
 | 54 | `short54_dandelion` | Clover |
 | 55 | `short55_tall_tower` | Sprocket |
 | 56 | `short56_sleepy_time` | Nugget |
+| 57 | `short57_lost_hat` | Rocco |
+| 58 | `short58_little_snail` | Clover |
+| 59 | `short59_barn_echo` | Nugget |
+| 60 | `short60_measures_first` | Sprocket |
+| 61 | `short61_high_five` | Rocco |
+| 62 | `short62_silly_face` | Nugget |
+| 63 | `short63_string_phone` | Sprocket |
+| 64 | `short64_orange_leaf` | Clover |
+| 65 | `short65_takes_turns` | Rocco |
+| 66 | `short66_recycles` | Sprocket |
 
 ## Naming convention
 

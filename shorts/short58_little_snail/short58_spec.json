@@ -1,0 +1,80 @@
+{
+  "title": "Clover's Little Snail",
+  "character": "clover",
+  "cast": [
+    "clover"
+  ],
+  "refs": {
+    "scene": "refs/scenes/clover_garden_bench_v2.png",
+    "pose": "refs/characters/poses/clover_pose_thinking.png"
+  },
+  "voice": {
+    "name": "Clover",
+    "id": "EGiEBftkMhETd6Cyyfyj",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short58_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Shh! A little snail.",
+      "take": [
+        0,
+        2.48
+      ],
+      "at": 0,
+      "note": "SECRET"
+    },
+    {
+      "text": "He's so slow.",
+      "take": [
+        2.92,
+        4.51
+      ],
+      "at": 2.92,
+      "note": "SECRET"
+    },
+    {
+      "text": "His shell is his home.",
+      "take": [
+        4.92,
+        6.72
+      ],
+      "at": 4.92,
+      "note": "SECRET"
+    }
+  ],
+  "tones": [
+    "secret",
+    "secret",
+    "secret",
+    "lands secret"
+  ],
+  "signoff": {
+    "file": "short58_vo_clover_signoff.mp3",
+    "at": 7.8,
+    "note": "Approved secret outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short58_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Clover whispers about a little snail on the garden table. No music."
+  },
+  "notes": "Teaches: a snail's shell is its home. See docs/plan-shorts-57-66.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short58_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.5,
+      "start_frame": "short58_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. Sails frozen locally."
+    }
+  ],
+  "tail": {
+    "clip": "short58_clip_tail.mp4",
+    "use": 3.4,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. A second windmill that grew on the barn roof was painted out locally."
+  }
+}

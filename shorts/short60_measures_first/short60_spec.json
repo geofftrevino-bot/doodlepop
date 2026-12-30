@@ -1,0 +1,80 @@
+{
+  "title": "Sprocket Measures First",
+  "character": "sprocket",
+  "cast": [
+    "sprocket"
+  ],
+  "refs": {
+    "scene": "refs/scenes/sprocket_workshop_bench_v2.png",
+    "pose": "refs/characters/poses/sprocket_pose_thinking.png"
+  },
+  "voice": {
+    "name": "Sprocket",
+    "id": "7cz9fvECOZ5B0zNWkN2v",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short60_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Will this plank fit?",
+      "take": [
+        0.28,
+        1.81
+      ],
+      "at": 0.28,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Too short!",
+      "take": [
+        2.48,
+        3.42
+      ],
+      "at": 2.48,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Measure first, then build!",
+      "take": [
+        3.74,
+        5.86
+      ],
+      "at": 3.74,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "classroom",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short60_vo_sprocket_signoff.mp3",
+    "at": 7.467,
+    "note": "Approved classroom outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short60_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Sprocket holds a plank between two posts and it is too short. No music."
+  },
+  "notes": "Teaches: measure before you build. See docs/plan-shorts-57-66.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short60_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.167,
+      "start_frame": "short60_still.png",
+      "note": "The one paid redo (in the first try the plank floated). Side edges trimmed, background held still, sails frozen locally; the quiet end sped up smoothly."
+    }
+  ],
+  "tail": {
+    "clip": "short60_clip_tail.mp4",
+    "use": 3.1,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. Sped up about 35% with smooth in-between frames to match the approved outro."
+  }
+}

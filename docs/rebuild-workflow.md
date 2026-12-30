@@ -126,14 +126,12 @@ ElevenLabs workspaces and only the Pro one has the voices.
    ground in front of the character, and that ground *is* the bottom 30%: put
    story props at chest height or beside the character (on a bench, crate,
    fence rail, the tractor), never on the ground in front of them.
-   **Sprocket never uses a tool from his belt.** The red screwdriver, small
-   silver tool and blue-handled tool are costume (`docs/prop-rules.md`), and Veo
-   refills the pouch the moment he takes one out, so the tool appears twice
-   (the shelved "Rattly Tractor": a red screwdriver in his hoof *and* in the pouch). The tool he
-   uses is a separate prop: the silver wrench (never also in the belt), or
-   something that isn't a belt tool (Short 4's gear from the pouch). It sits
-   in the scene or in his hoof from frame one. In the main prompt say "the
-   tools in his belt stay in his belt the whole time; he never takes one out."
+   **Each of Sprocket's tools is in one place at a time.** He can use any tool,
+   belt tools included, but a tool in his hoof is not in his belt, and a tool on
+   the ground or bench is not in his hoof or belt (`docs/prop-rules.md`). Veo
+   likes to refill a pouch (the shelved "Rattly Tractor": a red screwdriver in his
+   hoof *and* in the pouch), so start from a still with the tool in his hoof and
+   its place in the pouch empty, and say so in the prompt.
 5. The run returns 2 options (C1). **Check every one before picking** — fixing a still
    afterwards costs an edit batch (Short 18: $1.51 to remove a second wrench when
    a clean option was already in the batch):
@@ -153,8 +151,9 @@ ElevenLabs workspaces and only the Pro one has the voices.
 6. Prompt:
    - **Hook in the first 0.8s** (`docs/intro-shorts-pack.md` rule 1): the
      character is already moving or speaking by 0.4s; no slow open.
-   - **Sprocket:** "the tools in his belt stay in his belt the whole time"
-     (step 4), and the tool he uses named as the only one of its kind.
+   - **Sprocket:** name where each tool is (step 4): the one he uses is the only
+     one of its kind and its pouch place is empty; "the other tools stay in his
+     belt the whole time".
    - The bible's description line and "keep exactly on-model".
    - **The tone block** from `docs/tone-standard.md`, the character's line for that
      tone, a few tone words on every spoken line, and the tone's negatives. For mixed
@@ -755,7 +754,7 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   Rocco's hat (47), a faint line in the sky (48), a soft edge on Sprocket's ear (50).
 - **Keep the character clear of the windmill in the still:** hat, ears and wings beside or below the
   sails, not in front, with room for the biggest move. Sails turning behind a moving ear are the
-  hardest thing to hold (Shorts 48, 50, 54), and moving the windmill in the still costs nothing.
+  hardest thing to hold (Shorts 48, 50, 54), so choose a set and a side where they don't meet. Don't move the windmill.
 - **One clip for the whole Short isn't worth it:** Seedance 2.5, 11 s, quoted $6.10 (720p) to $13.65 (1080p).
 
 ### Shorts 47-56 (Dec 2026) — third batch of ten, all approved
@@ -790,3 +789,15 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 - **Things grow in the corners and behind props** (a striped stick 54, a second wrench 55). Look at
   an enlarged crop round every prop, not only the whole frame.
 - **Cost:** about 78,000 credits, ~$13 for ten (~$1.30 each) including three redos (51 twice, 52).
+
+### Shorts 57-66 (Dec 2026) — fourth batch of ten, all approved
+
+- **Background lock held in all ten.** It does not catch things Veo grows *inside* the area kept around
+  the character: a second windmill on the barn roof (58), an extra screwdriver behind Sprocket's belt
+  (63), changing clouds behind the hat (57). Compare that area with the main clip's first frame.
+- **Every save used to come out about 2 levels darker,** so an outro saved once more than its main clip
+  looked duller. Read and write with `accurate_rnd+full_chroma_int` (now in `lock_background.py`).
+- **Outros can drop a prop after the line** (63: the tin can vanished). End on a pose before that.
+- **Check the final frame for a half-closed blink** (63, 64).
+- **All ten Veo clips had 4-5 pixel dark side edges.** Trim before anything else.
+- **Cost:** about 62,000 credits, ~$10.25 for ten including one redo (60).

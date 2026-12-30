@@ -1,0 +1,89 @@
+{
+  "title": "Nugget's Echo",
+  "character": "nugget",
+  "cast": [
+    "nugget"
+  ],
+  "refs": {
+    "scene": "refs/scenes/nugget_barn_int.png",
+    "pose": "refs/characters/poses/nugget_hero_pose_wave.png"
+  },
+  "voice": {
+    "name": "Nugget",
+    "id": "wHdWNyHIEKti3ZPcVIFa",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short59_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Hello, barn!",
+      "take": [
+        0.26,
+        1.88
+      ],
+      "at": 0.26,
+      "note": "PARTY"
+    },
+    {
+      "text": "(soft echo) Hello, barn!",
+      "take": [
+        2.27,
+        3.26
+      ],
+      "at": 2.27,
+      "note": "ECHO, made locally"
+    },
+    {
+      "text": "The barn said hello!",
+      "take": [
+        3.31,
+        5.24
+      ],
+      "at": 3.31,
+      "note": "PARTY"
+    },
+    {
+      "text": "That's my echo!",
+      "take": [
+        5.65,
+        7.29
+      ],
+      "at": 5.65,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "party",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short59_vo_nugget_signoff.mp3",
+    "at": 7.958,
+    "note": "Approved party outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short59_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Hero NUGGET calls into the barn and hears his echo. No music."
+  },
+  "notes": "Teaches: what an echo is. See docs/plan-shorts-57-66.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short59_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.708,
+      "start_frame": "short59_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. The listening pause is slowed with smooth in-between frames; the echo is his own line, softened locally. A sunflower that popped up in the loft is gone."
+    }
+  ],
+  "tail": {
+    "clip": "short59_clip_tail.mp4",
+    "use": 3.3,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. First frames eased into the main clip."
+  }
+}
