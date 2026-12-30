@@ -790,7 +790,7 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   an enlarged crop round every prop, not only the whole frame.
 - **Cost:** about 78,000 credits, ~$13 for ten (~$1.30 each) including three redos (51 twice, 52).
 
-### Shorts 57-66 (Dec 2026) — fourth batch of ten, test versions
+### Shorts 57-66 (Dec 2026) — fourth batch of ten, all approved
 
 - **Background lock held in all ten.** It does not catch things Veo grows *inside* the area kept around
   the character: a second windmill on the barn roof (58), an extra screwdriver behind Sprocket's belt

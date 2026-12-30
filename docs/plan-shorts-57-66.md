@@ -51,9 +51,9 @@ After this batch every character leads 16 or 17 of the 66: Rocco 17, Sprocket 17
 
 Approved with a $14 limit, at most one paid redo per Short. About 67,000 credits of the 387,000 left.
 
-## Review list (test versions, awaiting approval)
+## Review list (all ten approved as final, 2026-12-30)
 
-Watch `shorts/shortNN_*/shortNN_test.mp4`. Picture and sound were checked by frames and measurement,
+Watch `shorts/shortNN_*/shortNN_final.mp4`. Picture and sound were checked by frames and measurement,
 never by ear or at full speed, so please listen to every voice and the lip sync.
 
 | # | Length | Please look at |

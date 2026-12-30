@@ -80,16 +80,16 @@ the user ("closest existing: Short 14 — different because …").
 | 54 | Clover's Dandelion | Clover | fence_flowers | ready? big puff | seeds fly away | seeds travel on the wind | dandelion |
 | 55 | Sprocket's Tall Tower | Sprocket | workshop_bench | can I build it tall? | last block on top | big blocks go first | three blocks |
 | 56 | Nugget's Sleepy Time | Nugget (hero) | barn_int, evening | I'm not sleepy | a big yawn | a yawn means bedtime | — |
-| 57 | Rocco's Lost Hat *(test)* | Rocco | barn_int | where's my hat? | it's on his head | always look twice | his hat |
-| 58 | Clover's Little Snail *(test)* | Clover | garden_bench | shh, a little snail | he's so slow | his shell is his home | snail |
-| 59 | Nugget's Echo *(test)* | Nugget (hero) | barn_int, day | hello, barn! | the barn says hello back | what an echo is | — |
-| 60 | Sprocket Measures First *(test)* | Sprocket | workshop_bench | will this plank fit? | too short | measure first, then build | plank, two posts |
-| 61 | Rocco's High Five *(test)* | Rocco | barn_ext | you did great today | high five | high fives cheer friends on | — |
-| 62 | Nugget's Silly Face *(test)* | Nugget (hero) | barn_int, evening | copy my face | silly! | faces show our feelings | — |
-| 63 | Sprocket's String Phone *(test)* | Sprocket (+ Nugget) | workshop_pegboard | Nugget, can you hear me? | he can | sound travels along string | two tin cans, string |
-| 64 | Clover's Orange Leaf *(test)* | Clover | fence_flowers | an orange leaf | down it goes | leaves fall in the fall | orange leaf |
-| 65 | Rocco Takes Turns *(test)* | Rocco (+ Nugget) | windmill_field | you go first | nice hop | taking turns | — |
-| 66 | Sprocket Recycles *(test)* | Sprocket | barn_ext | is this can trash? | recycle it | old cans become new things | tin can, green bin |
+| 57 | Rocco's Lost Hat | Rocco | barn_int | where's my hat? | it's on his head | always look twice | his hat |
+| 58 | Clover's Little Snail | Clover | garden_bench | shh, a little snail | he's so slow | his shell is his home | snail |
+| 59 | Nugget's Echo | Nugget (hero) | barn_int, day | hello, barn! | the barn says hello back | what an echo is | — |
+| 60 | Sprocket Measures First | Sprocket | workshop_bench | will this plank fit? | too short | measure first, then build | plank, two posts |
+| 61 | Rocco's High Five | Rocco | barn_ext | you did great today | high five | high fives cheer friends on | — |
+| 62 | Nugget's Silly Face | Nugget (hero) | barn_int, evening | copy my face | silly! | faces show our feelings | — |
+| 63 | Sprocket's String Phone | Sprocket (+ Nugget) | workshop_pegboard | Nugget, can you hear me? | he can | sound travels along string | two tin cans, string |
+| 64 | Clover's Orange Leaf | Clover | fence_flowers | an orange leaf | down it goes | leaves fall in the fall | orange leaf |
+| 65 | Rocco Takes Turns | Rocco (+ Nugget) | windmill_field | you go first | nice hop | taking turns | — |
+| 66 | Sprocket Recycles | Sprocket | barn_ext | is this can trash? | recycle it | old cans become new things | tin can, green bin |
 | ~~21~~ | The Rattly Tractor — **SHELVED** | Sprocket | tractor yard | tractor rattles | tighten a loose bolt | listen for the problem | tractor, screwdriver |
 
 **The Rattly Tractor was shelved (2026-11-12)**: a duplicate of Short 14 (same
@@ -104,18 +104,21 @@ isn't tried a fourth time.
 - **Sprocket:** a loose bolt / tighten it (14, 18, 21); fixing the tractor (4,
   14, 21); "what is this tool?" (6, 10);
   a pinwheel / breath makes wind (24); magnets (28); heavy and light (32); patching a
-  leaky bucket (36); oiling a squeaky gate (40); ramps (43); music on pots (46); traffic lights (50); block towers (55).
+  leaky bucket (36); oiling a squeaky gate (40); ramps (43); music on pots (46); traffic lights (50); block towers (55);
+  measuring a plank (60); a string phone (63); recycling a can (66).
 - **Rocco:** quiet voice / someone asleep (25); the tractor's sound (11); job lists / routines (9, 15);
   counting down / New Year (22); trying a new food (29); saying sorry (34);
-  rain / an umbrella (37); colour patterns (42); morning stretch (47); big and little (53).
+  rain / an umbrella (37); colour patterns (42); morning stretch (47); big and little (53);
+  a lost hat (57); a high five (61); taking turns (65).
 - **Clover:** watering a plant / what plants need (3, 8, 16); naming colours (13);
   measuring how Nugget has grown (23); bees and flowers (27); sharing apples (31);
   smelling a pie (35); caterpillar to butterfly (38); floating (44); rainbows (48); saying thank you (52);
-  dandelion seeds (54).
+  dandelion seeds (54); a snail (58); falling leaves (64).
 - **Nugget:** counting carrots (12); sorting bolts (7); flying (17);
   up and down (21); circles / the wagon wheel (26); scared of the dark / a lantern
   (30); puddles and rain (33); shadows (39); grumpy / a big breath (41);
-  peekaboo (45); freeze dance (49); washing wings (51); a yawn at bedtime (56).
+  peekaboo (45); freeze dance (49); washing wings (51); a yawn at bedtime (56);
+  an echo (59); silly faces (62).
 - **Any character:** "this is <name>" intros (1–5).
 
 ## Fresh ground (not yet done — starting points, not scripts)
