@@ -80,6 +80,16 @@ the user ("closest existing: Short 14 — different because …").
 | 54 | Clover's Dandelion | Clover | fence_flowers | ready? big puff | seeds fly away | seeds travel on the wind | dandelion |
 | 55 | Sprocket's Tall Tower | Sprocket | workshop_bench | can I build it tall? | last block on top | big blocks go first | three blocks |
 | 56 | Nugget's Sleepy Time | Nugget (hero) | barn_int, evening | I'm not sleepy | a big yawn | a yawn means bedtime | — |
+| 57 | Rocco's Lost Hat *(test)* | Rocco | barn_int | where's my hat? | it's on his head | always look twice | his hat |
+| 58 | Clover's Little Snail *(test)* | Clover | garden_bench | shh, a little snail | he's so slow | his shell is his home | snail |
+| 59 | Nugget's Echo *(test)* | Nugget (hero) | barn_int, day | hello, barn! | the barn says hello back | what an echo is | — |
+| 60 | Sprocket Measures First *(test)* | Sprocket | workshop_bench | will this plank fit? | too short | measure first, then build | plank, two posts |
+| 61 | Rocco's High Five *(test)* | Rocco | barn_ext | you did great today | high five | high fives cheer friends on | — |
+| 62 | Nugget's Silly Face *(test)* | Nugget (hero) | barn_int, evening | copy my face | silly! | faces show our feelings | — |
+| 63 | Sprocket's String Phone *(test)* | Sprocket (+ Nugget) | workshop_pegboard | Nugget, can you hear me? | he can | sound travels along string | two tin cans, string |
+| 64 | Clover's Orange Leaf *(test)* | Clover | fence_flowers | an orange leaf | down it goes | leaves fall in the fall | orange leaf |
+| 65 | Rocco Takes Turns *(test)* | Rocco (+ Nugget) | windmill_field | you go first | nice hop | taking turns | — |
+| 66 | Sprocket Recycles *(test)* | Sprocket | barn_ext | is this can trash? | recycle it | old cans become new things | tin can, green bin |
 | ~~21~~ | The Rattly Tractor — **SHELVED** | Sprocket | tractor yard | tractor rattles | tighten a loose bolt | listen for the problem | tractor, screwdriver |
 
 **The Rattly Tractor was shelved (2026-11-12)**: a duplicate of Short 14 (same

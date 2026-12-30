@@ -1,0 +1,83 @@
+{
+  "title": "Rocco Takes Turns",
+  "status": "TEST, awaiting approval",
+  "character": "rocco",
+  "cast": [
+    "rocco",
+    "nugget"
+  ],
+  "refs": {
+    "scene": "refs/scenes/rocco_windmill_field.png",
+    "pose": "refs/characters/poses/rocco_pose_point.png",
+    "pose_2": "refs/characters/poses/nugget_sidekick_pose_salute.png"
+  },
+  "voice": {
+    "name": "Rocco",
+    "id": "YaTcUhI4B60lebDaAPcL",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short65_vo_take.mp3",
+  "lines": [
+    {
+      "text": "You go first, Nugget!",
+      "take": [
+        0.18,
+        1.44
+      ],
+      "at": 0.18,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Nice hop!",
+      "take": [
+        2.96,
+        3.76
+      ],
+      "at": 2.96,
+      "note": "PARTY"
+    },
+    {
+      "text": "Now it's my turn!",
+      "take": [
+        4.9,
+        6.2
+      ],
+      "at": 4.9,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short65_vo_rocco_signoff.mp3",
+    "at": 7.008,
+    "note": "Approved party outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short65_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Rocco lets little sidekick Nugget hop first. No music."
+  },
+  "notes": "Teaches: taking turns. See docs/plan-shorts-57-66.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short65_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.708,
+      "start_frame": "short65_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. Sails frozen locally."
+    }
+  ],
+  "tail": {
+    "clip": "short65_clip_tail.mp4",
+    "use": 3.4,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. First frames eased into the main clip."
+  }
+}

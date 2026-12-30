@@ -28,13 +28,14 @@ import numpy as np
 cv2.setNumThreads(3)
 W, H = 1080, 1920
 BT = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709"]
+EXACT = ":flags=bicubic+accurate_rnd+full_chroma_int"   # without this every save comes out about 2 levels darker
 ell = lambda k: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))
 half = lambda f: cv2.resize(f, (W // 2, H // 2), interpolation=cv2.INTER_AREA)
 blur = lambda f, s: cv2.GaussianBlur(f, (0, 0), s)
 
 
 def read(path, W=W, H=H):
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-vf", f"scale={W}:{H}:in_color_matrix=bt709",
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-vf", f"scale={W}:{H}:in_color_matrix=bt709" + EXACT,
                           "-fps_mode", "passthrough", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"],
                          capture_output=True, check=True).stdout
     return np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
@@ -42,7 +43,7 @@ def read(path, W=W, H=H):
 
 def writer(path):
     return subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
-                             "-r", "24", "-i", "-", "-vf", "scale=out_color_matrix=bt709:out_range=tv", "-c:v", "libx264",
+                             "-r", "24", "-i", "-", "-vf", "scale=out_color_matrix=bt709:out_range=tv" + EXACT, "-c:v", "libx264",
                              "-crf", "12", "-preset", "veryfast", "-threads", "4", "-pix_fmt", "yuv420p", *BT, path],
                             stdin=subprocess.PIPE)
 

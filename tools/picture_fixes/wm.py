@@ -3,7 +3,7 @@ import numpy as np,cv2,subprocess
 # hub x,y,R ; plate frame ; frames used for the sail-free plate
 G={47:(542,465,240,0,range(0,32)),48:(160,498,210,0,range(48,176)),49:(646,780,95,0,range(0,68)),50:(238,692,150,0,range(0,70)),54:(972,639,172,0,range(0,190)),55:(241,610,238,0,range(0,168))}
 def rd(f,b=None):
-    vf=[] if b is None else ['-vf',f'crop={b[2]-b[0]}:{b[3]-b[1]}:{b[0]}:{b[1]}']
+    vf=['-vf','scale=in_color_matrix=bt709:flags=bicubic+accurate_rnd+full_chroma_int'] if b is None else ['-vf',f'crop={b[2]-b[0]}:{b[3]-b[1]}:{b[0]}:{b[1]},scale=in_color_matrix=bt709:flags=bicubic+accurate_rnd+full_chroma_int']
     w,h=(1080,1920) if b is None else (b[2]-b[0],b[3]-b[1])
     d=subprocess.run(['ffmpeg','-v','error','-i',f]+vf+['-f','rawvideo','-pix_fmt','bgr24','-'],capture_output=True,check=True).stdout
     return np.frombuffer(d,np.uint8).reshape(-1,h,w,3)

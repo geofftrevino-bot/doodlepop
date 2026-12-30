@@ -102,6 +102,16 @@ all landed the same way, consider another landing, but the story decides.
 | 54 | Clover | secret all through | secret | every line re-voiced |
 | 55 | Sprocket | classroom, party, classroom | classroom | every line re-voiced |
 | 56 | Nugget | classroom (pouty), secret, secret | secret | every line re-voiced |
+| 57 | Rocco | classroom, party, classroom | classroom | test, awaiting approval; every line re-voiced |
+| 58 | Clover | secret all through | secret | test, awaiting approval; every line re-voiced |
+| 59 | Nugget | party all through | party | test, awaiting approval; every line re-voiced |
+| 60 | Sprocket | classroom all through | classroom | test, awaiting approval; every line re-voiced |
+| 61 | Rocco | party all through | party | test, awaiting approval; every line re-voiced |
+| 62 | Nugget | party, party, classroom | classroom | test, awaiting approval; every line re-voiced |
+| 63 | Sprocket | secret, party, party | party | test, awaiting approval; every line re-voiced |
+| 64 | Clover | secret all through | secret | test, awaiting approval; every line re-voiced |
+| 65 | Rocco | classroom, party, party | party | test, awaiting approval; every line re-voiced |
+| 66 | Sprocket | classroom, party, classroom | classroom | test, awaiting approval; every line re-voiced |
 
 **Targets to match:** `audio/tones/tone_<character>_<mood>.mp3`, three typical main
 lines each. They are references: match the feeling, never reuse the lines or copy

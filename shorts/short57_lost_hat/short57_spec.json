@@ -1,0 +1,81 @@
+{
+  "title": "Rocco's Lost Hat",
+  "status": "TEST, awaiting approval",
+  "character": "rocco",
+  "cast": [
+    "rocco"
+  ],
+  "refs": {
+    "scene": "refs/scenes/rocco_barn_int.png",
+    "pose": "refs/characters/poses/rocco_pose_thinking.png"
+  },
+  "voice": {
+    "name": "Rocco",
+    "id": "YaTcUhI4B60lebDaAPcL",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short57_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Where's my hat?",
+      "take": [
+        1.6,
+        2.82
+      ],
+      "at": 1.6,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "It's on my head!",
+      "take": [
+        3.1,
+        4.62
+      ],
+      "at": 3.1,
+      "note": "PARTY"
+    },
+    {
+      "text": "Always look twice!",
+      "take": [
+        5.22,
+        6.84
+      ],
+      "at": 5.22,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "party",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short57_vo_rocco_signoff.mp3",
+    "at": 7.8,
+    "note": "Approved classroom outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short57_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Rocco looks for his hat, which is on his head. No music."
+  },
+  "notes": "Teaches: look carefully, then look again. See docs/plan-shorts-57-66.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short57_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.5,
+      "start_frame": "short57_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. "
+    }
+  ],
+  "tail": {
+    "clip": "short57_clip_tail.mp4",
+    "use": 3.3,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. The loft window is kept from the main clip."
+  }
+}

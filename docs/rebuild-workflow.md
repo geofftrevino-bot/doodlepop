@@ -789,3 +789,15 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 - **Things grow in the corners and behind props** (a striped stick 54, a second wrench 55). Look at
   an enlarged crop round every prop, not only the whole frame.
 - **Cost:** about 78,000 credits, ~$13 for ten (~$1.30 each) including three redos (51 twice, 52).
+
+### Shorts 57-66 (Dec 2026) — fourth batch of ten, test versions
+
+- **Background lock held in all ten.** It does not catch things Veo grows *inside* the area kept around
+  the character: a second windmill on the barn roof (58), an extra screwdriver behind Sprocket's belt
+  (63), changing clouds behind the hat (57). Compare that area with the main clip's first frame.
+- **Every save used to come out about 2 levels darker,** so an outro saved once more than its main clip
+  looked duller. Read and write with `accurate_rnd+full_chroma_int` (now in `lock_background.py`).
+- **Outros can drop a prop after the line** (63: the tin can vanished). End on a pose before that.
+- **Check the final frame for a half-closed blink** (63, 64).
+- **All ten Veo clips had 4-5 pixel dark side edges.** Trim before anything else.
+- **Cost:** about 62,000 credits, ~$10.25 for ten including one redo (60).

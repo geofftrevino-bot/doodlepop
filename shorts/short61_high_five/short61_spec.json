@@ -1,0 +1,81 @@
+{
+  "title": "Rocco's High Five",
+  "status": "TEST, awaiting approval",
+  "character": "rocco",
+  "cast": [
+    "rocco"
+  ],
+  "refs": {
+    "scene": "refs/scenes/rocco_barn_ext_v2.png",
+    "pose": "refs/characters/poses/rocco_pose_wave.png"
+  },
+  "voice": {
+    "name": "Rocco",
+    "id": "YaTcUhI4B60lebDaAPcL",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short61_vo_take.mp3",
+  "lines": [
+    {
+      "text": "You did great today!",
+      "take": [
+        0.12,
+        1.64
+      ],
+      "at": 0.12,
+      "note": "PARTY"
+    },
+    {
+      "text": "High five!",
+      "take": [
+        1.86,
+        2.9
+      ],
+      "at": 1.86,
+      "note": "PARTY"
+    },
+    {
+      "text": "High fives cheer friends on!",
+      "take": [
+        3.98,
+        6.18
+      ],
+      "at": 3.98,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "party",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short61_vo_rocco_signoff.mp3",
+    "at": 7.687,
+    "note": "Approved party outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short61_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Rocco gives the viewer a high five. No music."
+  },
+  "notes": "Teaches: cheering friends on. See docs/plan-shorts-57-66.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short61_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.417,
+      "start_frame": "short61_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. Sails frozen locally."
+    }
+  ],
+  "tail": {
+    "clip": "short61_clip_tail.mp4",
+    "use": 3.3,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. Slowed a little with smooth in-between frames to match the approved outro."
+  }
+}

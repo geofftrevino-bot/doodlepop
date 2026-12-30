@@ -1,7 +1,7 @@
 import sys,os; sys.path[:0]=[os.path.abspath('../pylib'),'.']
 import numpy as np,cv2,subprocess
 from wm import rd
-def enc(dst): return subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r','24','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv','-c:v','libx264','-crf','12','-preset','veryfast','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',dst],stdin=subprocess.PIPE)
+def enc(dst): return subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r','24','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv:flags=bicubic+accurate_rnd+full_chroma_int','-c:v','libx264','-crf','12','-preset','veryfast','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',dst],stdin=subprocess.PIPE)
 CX,CY,RO,W=590,860,735,150; T0,T1=42,72
 h=560; yy,xx=np.mgrid[:h,:1080].astype(np.float32); r=np.hypot(xx-CX,yy-CY); u=(RO-r)/W
 cols=np.array([[60,60,255],[40,150,255],[60,235,255],[90,215,90],[255,170,60],[235,90,150]],np.float32)

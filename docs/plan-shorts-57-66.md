@@ -50,3 +50,21 @@ After this batch every character leads 16 or 17 of the 66: Rocco 17, Sprocket 17
 | **Expected** | **about $1.10** | **about $11** |
 
 Approved with a $14 limit, at most one paid redo per Short. About 67,000 credits of the 387,000 left.
+
+## Review list (test versions, awaiting approval)
+
+Watch `shorts/shortNN_*/shortNN_test.mp4`. Picture and sound were checked by frames and measurement,
+never by ear or at full speed, so please listen to every voice and the lip sync.
+
+| # | Length | Please look at |
+|---|---|---|
+| 57 | 10.8s | Rocco walks forward and gets bigger during the first line |
+| 58 | 10.9s | A second windmill that grew on the barn roof in the outro was painted out beside her ear |
+| 59 | 11.0s | The soft echo at about 2.3s; his listening pause is slowed there |
+| 60 | 10.3s | The plank hides his mouth for "Too short!"; he looks up more than at the viewer; outro sped up |
+| 61 | 10.7s | The high five is a raised wing toward the viewer, no clap sound |
+| 62 | 10.4s | The winking eye at about 4s was repaired |
+| 63 | 10.3s | An extra screwdriver behind his belt was painted out of the outro |
+| 64 | 10.5s | The leaf floats across her face for half a second before it lands |
+| 65 | 10.1s | Nugget opens his beak silently while hopping |
+| 66 | 10.6s | The can drops at about 2.3s, with Veo's own clank; outro sped up |

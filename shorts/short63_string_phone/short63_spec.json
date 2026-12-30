@@ -1,0 +1,83 @@
+{
+  "title": "Sprocket's String Phone",
+  "status": "TEST, awaiting approval",
+  "character": "sprocket",
+  "cast": [
+    "sprocket",
+    "nugget"
+  ],
+  "refs": {
+    "scene": "refs/scenes/sprocket_workshop_pegboard.png",
+    "pose": "refs/characters/poses/sprocket_pose_wave.png",
+    "pose_2": "refs/characters/poses/nugget_sidekick_pose_look_up.png"
+  },
+  "voice": {
+    "name": "Sprocket",
+    "id": "7cz9fvECOZ5B0zNWkN2v",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short63_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Nugget, can you hear me?",
+      "take": [
+        0.36,
+        2.51
+      ],
+      "at": 0.36,
+      "note": "SECRET"
+    },
+    {
+      "text": "He can!",
+      "take": [
+        3.16,
+        4.14
+      ],
+      "at": 3.16,
+      "note": "PARTY"
+    },
+    {
+      "text": "Sound travels along string!",
+      "take": [
+        4.66,
+        6.88
+      ],
+      "at": 4.66,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "secret",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short63_vo_sprocket_signoff.mp3",
+    "at": 7.61,
+    "note": "Approved party outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short63_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Sprocket and sidekick Nugget talk on a tin-can string phone. No music."
+  },
+  "notes": "Teaches: sound travels along string. See docs/plan-shorts-57-66.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short63_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.25,
+      "start_frame": "short63_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. "
+    }
+  ],
+  "tail": {
+    "clip": "short63_clip_tail.mp4",
+    "use": 3.05,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. Settles on his smile, because Veo made his tin can vanish right after."
+  }
+}

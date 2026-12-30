@@ -1,0 +1,81 @@
+{
+  "title": "Clover's Orange Leaf",
+  "status": "TEST, awaiting approval",
+  "character": "clover",
+  "cast": [
+    "clover"
+  ],
+  "refs": {
+    "scene": "refs/scenes/clover_fence_flowers_v2.png",
+    "pose": "refs/characters/poses/clover_pose_point.png"
+  },
+  "voice": {
+    "name": "Clover",
+    "id": "EGiEBftkMhETd6Cyyfyj",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short64_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Look, an orange leaf!",
+      "take": [
+        0.26,
+        2.26
+      ],
+      "at": 0.26,
+      "note": "SECRET"
+    },
+    {
+      "text": "Down it goes!",
+      "take": [
+        2.88,
+        4.01
+      ],
+      "at": 2.88,
+      "note": "SECRET"
+    },
+    {
+      "text": "Leaves fall in the fall!",
+      "take": [
+        5.06,
+        7.11
+      ],
+      "at": 5.06,
+      "note": "SECRET"
+    }
+  ],
+  "tones": [
+    "secret",
+    "secret",
+    "secret",
+    "lands secret"
+  ],
+  "signoff": {
+    "file": "short64_vo_clover_signoff.mp3",
+    "at": 7.75,
+    "note": "Approved secret outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short64_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Clover lets go of an orange leaf and it drifts down. No music."
+  },
+  "notes": "Teaches: leaves fall in autumn. See docs/plan-shorts-57-66.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short64_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.5,
+      "start_frame": "short64_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. Sails frozen locally."
+    }
+  ],
+  "tail": {
+    "clip": "short64_clip_tail.mp4",
+    "use": 2.95,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. "
+  }
+}
