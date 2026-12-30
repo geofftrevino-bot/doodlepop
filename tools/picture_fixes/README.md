@@ -1,5 +1,8 @@
 # Local picture fixes (free, no credits)
 
+**Use `tools/lock_background.py` first** (from Short 57 on). It replaces the sail freeze, the sail
+shadow, and both outro colour scripts below; the rest are for what it can't do.
+
 The scripts used on Shorts 47-56, kept as worked examples. They hold numbers for those
 Shorts (positions, frame numbers), so copy and adjust them; they don't run as they are.
 They need numpy and OpenCV.

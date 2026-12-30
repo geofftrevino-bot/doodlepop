@@ -42,6 +42,8 @@ shorts/
   shortNN_<slug>/           everything for one Short (see below)
 tools/
   mix_short.py              prompt, frame grid, re-time, lip-sync track and mix from a spec
+  lock_background.py        one still background through main clip and outro, and the join check
+  picture_fixes/            older one-off picture repairs
 archive/                  superseded takes, old doc versions, exact duplicates
 ```
 
