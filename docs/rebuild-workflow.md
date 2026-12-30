@@ -202,6 +202,24 @@ ElevenLabs workspaces and only the Pro one has the voices.
     of the tail (first and last frame with the mouth open). Grid it and cut before the push-in, walk-off, or any extra
     unscripted word ("Huh?", "Ha.") Veo adds after the line.
 
+**One background** — free, every Short from 57 on
+10b. **Lock the background before any re-timing or mixing**, on the raw Veo clips:
+    `tools/lock_background.py lock MAIN TAIL --out DIR --preview` (about a minute), look at
+    `lock_sheet.png` (lit = from Veo, dark = locked), then the same without `--preview`.
+    It holds the main clip's first frame as the background of both clips, stills the windmill,
+    matches the outro's colours, and removes side lines and stray things that appear.
+    - `--windmill X,Y,R` whenever the windmill shows (hub and sail length, 1080x1920 pixels).
+    - `--keep` box round each second character and each prop that moves or changes (lamp, block, tub).
+      **Read the `stilled_elsewhere` list: anything in it that belongs to the story needs a box.**
+    - `--scenery` box on hay, grass or the like that has the character's own colours.
+    Use the two `_locked.mp4` files in the spec. The older hand fixes in `tools/picture_fixes/` are
+    only for what this can't do.
+10c. `tools/lock_background.py check MAIN_LOCKED TAIL_LOCKED --sheet IMG`. "LOOK AT" is a prompt to
+    look, not a fail: a pose that differs at the join also shows up. Then view full-size crops
+    round the hat, ears and wings where they cross the windmill, in main and outro.
+10d. **When no prop changes during the story,** give the main clip the outro's start picture as its
+    end frame (lite takes start and end frames at no extra cost), so the pose matches at the join too.
+
 **Voice** — pennies
 11. **Main clip only.** Extract its audio, commit and attach it, then
     `audio_isolation` → `eleven_multilingual_sts_v2` with the character's voice id.
@@ -722,6 +740,23 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 - **The windmill drifts** when Veo turns it: extra windows, sticks, a stray paddle (40). Ask for
   still sails, and check it against `refs/props/windmill_standard.png` in the first and last frame.
 - **Cost:** about 65,000 credits, ~$10.70 for ten (~$1.07 each) including one redo.
+
+### Background lock (Dec 2026)
+
+- **The background change is at the join, not inside a clip.** Measured on the raw clips of 47-56: about
+  1-3 of 255 levels of drift within a clip, a jump of 2-7 at the outro. So one background is held
+  through both clips (`tools/lock_background.py`), instead of matching colours afterwards.
+- **Veo often dissolves to another picture after the hold** at the end of the main clip. The tool
+  cuts at the frame the outro starts from.
+- **Numbers miss local faults.** With a join score near zero, a sail was still drawn over Sprocket's ear.
+  Always look at full-size crops.
+- **Tested on the raw clips of 47-56; the approved Shorts were not changed.** What it still can't do
+  cleanly is a character in front of the turning sails: a nick in Nugget's tuft (49), a green speck by
+  Rocco's hat (47), a faint line in the sky (48), a soft edge on Sprocket's ear (50).
+- **Keep the character clear of the windmill in the still:** hat, ears and wings beside or below the
+  sails, not in front, with room for the biggest move. Sails turning behind a moving ear are the
+  hardest thing to hold (Shorts 48, 50, 54), and moving the windmill in the still costs nothing.
+- **One clip for the whole Short isn't worth it:** Seedance 2.5, 11 s, quoted $6.10 (720p) to $13.65 (1080p).
 
 ### Shorts 47-56 (Dec 2026) — third batch of ten, all approved
 
