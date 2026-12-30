@@ -755,7 +755,7 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   Rocco's hat (47), a faint line in the sky (48), a soft edge on Sprocket's ear (50).
 - **Keep the character clear of the windmill in the still:** hat, ears and wings beside or below the
   sails, not in front, with room for the biggest move. Sails turning behind a moving ear are the
-  hardest thing to hold (Shorts 48, 50, 54), and moving the windmill in the still costs nothing.
+  hardest thing to hold (Shorts 48, 50, 54), so choose a set and a side where they don't meet. Don't move the windmill.
 - **One clip for the whole Short isn't worth it:** Seedance 2.5, 11 s, quoted $6.10 (720p) to $13.65 (1080p).
 
 ### Shorts 47-56 (Dec 2026) — third batch of ten, all approved
