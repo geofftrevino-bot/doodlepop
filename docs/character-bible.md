@@ -126,16 +126,18 @@ eyes, bigger beak. Reference: `refs/characters/rocco_ref.png`; v1 is in
 
 ## NUGGET — the chick who helps with everything
 
-### ⚠️ NUGGET HAS TWO FORMS. Pick by how large he is in frame.
+### ⚠️ NUGGET HAS TWO FORMS. Pick by who else is in the Short.
 
 | Form | When | Chest patch | Reference |
 |---|---|---|---|
-| **SIDEKICK** | He's ≤20% of frame height — beside Sprocket, in a group, background | **No patch.** Too small to read; adding it makes him look dirty | `nugget_sidekick_ref.png` |
-| **HERO** | He's >20% of frame height — his own Short, close-ups, anytime he leads | **Pale cream fuzzy oval on his chest** — mandatory | `nugget_hero_ref.png` |
+| **SIDEKICK** | He's helping someone: any Short he shares with another character | **No patch**, small round body | `nugget_sidekick_ref.png` |
+| **HERO** | He's alone: his own Short | **Pale cream fuzzy oval on his chest** — mandatory | `nugget_hero_ref.png` |
 
 **This is permanent.** The patch was present in Short 7 and missing in Short 12,
-which is exactly the inconsistency to stop. If he's big enough to see, the patch
-is there.
+which is exactly the inconsistency to stop. One form per Short, from the first
+frame to the last (user rule, 2026-12-29; it replaces the old frame-height rule).
+He never changes form, size or body shape partway: in the first version of
+Short 51 he started small and round and grew into the tall hero.
 
 > **NUGGET (sidekick):** a very small round fluffy yellow cartoon chick with soft
 > fuzzy texture, a **three-feather tuft** on top of his head, oversized glossy

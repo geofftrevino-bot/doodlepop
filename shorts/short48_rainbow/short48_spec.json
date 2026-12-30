@@ -1,0 +1,80 @@
+{
+  "title": "Clover's Rainbow",
+  "character": "clover",
+  "cast": [
+    "clover"
+  ],
+  "refs": {
+    "scene": "refs/scenes/clover_garden_beds_v2.png",
+    "pose": "refs/characters/poses/clover_pose_point.png"
+  },
+  "voice": {
+    "name": "Clover",
+    "id": "EGiEBftkMhETd6Cyyfyj",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short48_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Ooh, look up there!",
+      "take": [
+        0.42,
+        2.21
+      ],
+      "at": 0.42,
+      "note": "SECRET"
+    },
+    {
+      "text": "A rainbow!",
+      "take": [
+        2.79,
+        4.21
+      ],
+      "at": 2.79,
+      "note": "PARTY"
+    },
+    {
+      "text": "Sun and rain make rainbows!",
+      "take": [
+        4.99,
+        7.28
+      ],
+      "at": 4.99,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "secret",
+    "party",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short48_vo_clover_signoff.mp3",
+    "at": 7.783,
+    "note": "Approved classroom outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short48_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Clover watches a rainbow grow across the sky after rain. No music."
+  },
+  "notes": "Teaches: sun and rain make rainbows. See docs/plan-shorts-47-56.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short48_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.333,
+      "start_frame": "short48_still.png",
+      "note": "Accepted first try. The rainbow is drawn in locally, growing from 1.75s to 3.0s; sails frozen locally."
+    }
+  ],
+  "tail": {
+    "clip": "short48_clip_tail.mp4",
+    "use": 3.5,
+    "note": "Colours matched to the main clip locally. Lite, silent, natural speed; sails frozen locally, rainbow stays."
+  }
+}

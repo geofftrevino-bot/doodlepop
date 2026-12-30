@@ -1,0 +1,86 @@
+{
+  "title": "Clover's Dandelion",
+  "character": "clover",
+  "cast": [
+    "clover"
+  ],
+  "refs": {
+    "scene": "refs/scenes/clover_fence_flowers_v2.png",
+    "pose": "refs/characters/poses/clover_pose_wave.png"
+  },
+  "voice": {
+    "name": "Clover",
+    "id": "EGiEBftkMhETd6Cyyfyj",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short54_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Ready? Big puff!",
+      "take": [
+        0.24,
+        1.94
+      ],
+      "at": 0.24,
+      "note": "SECRET"
+    },
+    {
+      "text": "There they go!",
+      "take": [
+        4.24,
+        5.24
+      ],
+      "at": 4.24,
+      "note": "SECRET"
+    },
+    {
+      "text": "Seeds fly on the wind!",
+      "take": [
+        5.66,
+        7.31
+      ],
+      "at": 5.66,
+      "note": "SECRET"
+    }
+  ],
+  "tones": [
+    "secret",
+    "secret",
+    "secret",
+    "lands secret"
+  ],
+  "signoff": {
+    "file": "short54_vo_clover_signoff.mp3",
+    "at": 7.773,
+    "note": "Approved secret outro, natural speed."
+  },
+  "sfx": [
+    {
+      "file": "short54_sfx_puff.mp3",
+      "at": 2.0,
+      "gain_db": -3
+    }
+  ],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short54_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Clover blows a dandelion and the seeds fly away. No music."
+  },
+  "notes": "Teaches: seeds travel on the wind. See docs/plan-shorts-47-56.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short54_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.333,
+      "start_frame": "short54_still.png",
+      "note": "Accepted first try. Sails frozen locally; seeds crossing the windmill (2.6-3.1s) redrawn locally. Veo's own puff sound is kept."
+    }
+  ],
+  "tail": {
+    "clip": "short54_clip_tail.mp4",
+    "use": 3.25,
+    "note": "Colours matched to the main clip locally. Lite, silent, natural speed; sails frozen and a stray striped stick painted out locally. Dissolves from 3.4s, so cut before."
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Nugget's Clean Wings",
+  "character": "nugget",
+  "cast": [
+    "nugget"
+  ],
+  "refs": {
+    "scene": "refs/scenes/nugget_barn_int.png",
+    "pose": "refs/characters/poses/nugget_hero_pose_point.png"
+  },
+  "voice": {
+    "name": "Nugget",
+    "id": "wHdWNyHIEKti3ZPcVIFa",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short51_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Uh-oh. Sticky wings!",
+      "take": [
+        0.14,
+        2.66
+      ],
+      "at": 0.14,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "All clean!",
+      "take": [
+        3.19,
+        4.23
+      ],
+      "at": 3.19,
+      "note": "PARTY"
+    },
+    {
+      "text": "Soap washes the dirt away!",
+      "take": [
+        4.47,
+        6.34
+      ],
+      "at": 4.47,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short51_vo_nugget_signoff.mp3",
+    "at": 7.068,
+    "note": "Approved party outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short51_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Hero NUGGET washes mud off his wings in a tub of bubbles. No music."
+  },
+  "notes": "Teaches: soap washes dirt away. See docs/plan-shorts-47-56.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short51_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.708,
+      "start_frame": "short51_still.png",
+      "note": "Third main clip, from a new start still, so he is the full-size hero from first to last frame (the outro start frame was its end frame). Done locally: dark edge lines filled, 1.8-2.3s slowed while the wings are still, the wings-up hold shortened, head eased into the outro pose."
+    }
+  ],
+  "tail": {
+    "clip": "short51_clip_tail.mp4",
+    "use": 3.5,
+    "note": "Colours matched to the main clip locally. Lite, silent, retimed to match the approved outro."
+  }
+}

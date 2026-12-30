@@ -241,8 +241,8 @@ are in **hero form** (cream chest patch), since the standard frame makes him
 
 **Nugget in other characters' sets:** start from that character's scene ref
 (image 1), add Nugget with a sidekick pose ref when he's small beside them
-(≤20% of the frame height, no patch) or a hero pose ref when he leads the
-shot (>20%, patch). See the hero/sidekick table in `docs/character-bible.md`.
+(he's helping another character, no patch) or a hero pose ref when he leads the
+shot (he's alone, patch). See the hero/sidekick table in `docs/character-bible.md`.
 
 All four characters are done. **Prompt and standard for any new set:** the
 standard frame above and the prompt below. **Run it with

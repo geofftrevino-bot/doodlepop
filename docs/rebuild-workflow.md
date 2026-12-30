@@ -722,3 +722,36 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 - **The windmill drifts** when Veo turns it: extra windows, sticks, a stray paddle (40). Ask for
   still sails, and check it against `refs/props/windmill_standard.png` in the first and last frame.
 - **Cost:** about 65,000 credits, ~$10.70 for ten (~$1.07 each) including one redo.
+
+### Shorts 47-56 (Dec 2026) — third batch of ten, all approved
+
+- **Scene ref plus attached pose ref worked:** all ten stills came from the approved pairs.
+- **Veo lite turned the windmill's sails in all six Shorts that show it (47-50, 54, 55)**, though
+  the prompt asked for still sails. Plan the free local freeze (`tools/picture_fixes/`), and keep small
+  things from flying across the windmill: those had to be redrawn (54).
+- **After freezing the sails, compare with the raw clip** round the character's whole outline, in
+  every few frames of main and outro: the first freeze cut off Rocco's hat (47) and the rainbow (48).
+  Freeze the sails' moving shadow on the tower and door as well (55).
+- **Veo re-tints every outro from its first frame.** Match the outro's colours to the main clip's last
+  frame before mixing (`tools/picture_fixes/match_outro_colours.py`, free), then compare the frames
+  on both sides of the cut.
+- **Alone, Nugget is the hero; in a shared Short he is the helper, for the whole Short.** Start the
+  still with the full-size hero, keep his chest facing us in the action, and compare his size, body
+  and patch in the first, middle and last frames (51 grew from small and round to tall).
+- **Never re-time by repeating or skipping whole frames:** it looks like jitter (49, and the outros
+  of 47, 51, 52, 55, 56). Use `tools/picture_fixes/smooth_retime.py`, and stretch a pause only where
+  he is already still.
+- **Silent tails keep talking after the outro ends.** Hold a closed-mouth pose for the last
+  0.7s (47, 52), or play earlier frames backwards to a closed beak (56).
+- **Veo said a line twice** (52). Voice only the one where her mouth moves.
+- **Dirt comes back after "All clean!"** (51), even in the redo. Paint it out.
+- **Straw, hay and grass can still change colour at the outro join** when the whole picture matches on
+  average (51). Compare area by area; fix with `tools/picture_fixes/match_outro_background.py`.
+- **Smooth in-betweens smear fast wings and flying foam** (51). Keep fast movement at its original
+  speed and slow only the still moments (`mixed_speed_retime.py`). Look at the fastest frames.
+- **Veo can leave thin dark lines on the side edges** (51). Check the outer 8 pixels of every clip.
+- **Give the main clip the outro's start picture as its end frame,** and draw the start still from that
+  same picture: size, place and background then match (51).
+- **Things grow in the corners and behind props** (a striped stick 54, a second wrench 55). Look at
+  an enlarged crop round every prop, not only the whole frame.
+- **Cost:** about 78,000 credits, ~$13 for ten (~$1.30 each) including three redos (51 twice, 52).

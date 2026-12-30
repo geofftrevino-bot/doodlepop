@@ -1,0 +1,80 @@
+{
+  "title": "Rocco's Morning Stretch",
+  "character": "rocco",
+  "cast": [
+    "rocco"
+  ],
+  "refs": {
+    "scene": "refs/scenes/rocco_windmill_field.png",
+    "pose": "refs/characters/poses/rocco_pose_wave.png"
+  },
+  "voice": {
+    "name": "Rocco",
+    "id": "YaTcUhI4B60lebDaAPcL",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short47_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Good morning! Stretch with me!",
+      "take": [
+        0.18,
+        2.76
+      ],
+      "at": 0.18,
+      "note": "PARTY"
+    },
+    {
+      "text": "Reach up high!",
+      "take": [
+        3.02,
+        4.31
+      ],
+      "at": 3.02,
+      "note": "PARTY"
+    },
+    {
+      "text": "Stretching wakes us up!",
+      "take": [
+        4.99,
+        6.68
+      ],
+      "at": 4.99,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "party",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short47_vo_rocco_signoff.mp3",
+    "at": 7.218,
+    "note": "Approved party outro, natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short47_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Rocco stretches both wings up to the sky. No music."
+  },
+  "notes": "Teaches: stretching wakes you up. See docs/plan-shorts-47-56.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short47_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.958,
+      "start_frame": "short47_still.png",
+      "note": "Accepted first try. The turning windmill sails were frozen locally, with his whole hat kept in front; 3.85-4.65s sped up so his mouth stops with the voice."
+    }
+  ],
+  "tail": {
+    "clip": "short47_clip_tail.mp4",
+    "use": 3.2,
+    "note": "Colours matched to the main clip locally. Lite, silent, sails frozen locally. The last pose is held, because Veo kept him talking."
+  }
+}
