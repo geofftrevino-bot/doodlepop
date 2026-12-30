@@ -104,14 +104,14 @@ eyes, bigger beak. Reference: `refs/characters/rocco_ref.png`; v1 is in
 - **Silhouette cue:** the tool belt at his waist.
 - **Props:** silver wrench (his signature), screwdriver, oil can, toolbox.
 - **Never:** without the tool belt.
-- **No wrench in the pouches.** His wrench is a hand prop. In every still and
-  reference his pouches hold only the red screwdriver, a small silver tool and
+- **No wrench in the pouches by default.** His wrench is normally a hand prop. In a
+  still or reference his pouches hold only the red screwdriver, a small silver tool and
   the blue-handled tool, so the wrench never appears twice. Say "no wrench
   anywhere on him" in the prompt and still check each option's pouches —
   `sprocket_noprop_ref.png` shows a wrench in a pouch and the model copies it.
-- **He never takes a tool out of his belt.** Veo refills the pouch, so the tool
-  shows twice (the shelved "Rattly Tractor"). The tool he uses is a separate prop placed in the
-  scene or his hoof from frame one. See `docs/prop-rules.md`.
+- **Each tool is in one place at a time.** He can use any of his tools, belt tools
+  included. A tool in his hoof is not in his belt, and a tool on the ground or
+  bench is not in his hoof or his belt. See `docs/prop-rules.md`.
 - **Pose references** (`refs/characters/poses/`, approved 2026-11-12; see *Pose
   references* below):
 

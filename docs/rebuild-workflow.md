@@ -126,14 +126,12 @@ ElevenLabs workspaces and only the Pro one has the voices.
    ground in front of the character, and that ground *is* the bottom 30%: put
    story props at chest height or beside the character (on a bench, crate,
    fence rail, the tractor), never on the ground in front of them.
-   **Sprocket never uses a tool from his belt.** The red screwdriver, small
-   silver tool and blue-handled tool are costume (`docs/prop-rules.md`), and Veo
-   refills the pouch the moment he takes one out, so the tool appears twice
-   (the shelved "Rattly Tractor": a red screwdriver in his hoof *and* in the pouch). The tool he
-   uses is a separate prop: the silver wrench (never also in the belt), or
-   something that isn't a belt tool (Short 4's gear from the pouch). It sits
-   in the scene or in his hoof from frame one. In the main prompt say "the
-   tools in his belt stay in his belt the whole time; he never takes one out."
+   **Each of Sprocket's tools is in one place at a time.** He can use any tool,
+   belt tools included, but a tool in his hoof is not in his belt, and a tool on
+   the ground or bench is not in his hoof or belt (`docs/prop-rules.md`). Veo
+   likes to refill a pouch (the shelved "Rattly Tractor": a red screwdriver in his
+   hoof *and* in the pouch), so start from a still with the tool in his hoof and
+   its place in the pouch empty, and say so in the prompt.
 5. The run returns 2 options (C1). **Check every one before picking** — fixing a still
    afterwards costs an edit batch (Short 18: $1.51 to remove a second wrench when
    a clean option was already in the batch):
@@ -153,8 +151,9 @@ ElevenLabs workspaces and only the Pro one has the voices.
 6. Prompt:
    - **Hook in the first 0.8s** (`docs/intro-shorts-pack.md` rule 1): the
      character is already moving or speaking by 0.4s; no slow open.
-   - **Sprocket:** "the tools in his belt stay in his belt the whole time"
-     (step 4), and the tool he uses named as the only one of its kind.
+   - **Sprocket:** name where each tool is (step 4): the one he uses is the only
+     one of its kind and its pouch place is empty; "the other tools stay in his
+     belt the whole time".
    - The bible's description line and "keep exactly on-model".
    - **The tone block** from `docs/tone-standard.md`, the character's line for that
      tone, a few tone words on every spoken line, and the tone's negatives. For mixed

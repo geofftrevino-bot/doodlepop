@@ -30,16 +30,31 @@ survived, but only just.
 | **Nugget** | *(no prop — see the two-form rule instead)* | — |
 
 **The tool belt is not a prop.** Sprocket's belt, with its red screwdriver and
-blue-handled tool, is permanent costume and stays in every shot. Only the
-**held** wrench is a prop.
+blue-handled tool, is permanent costume and stays in every shot.
 
-**So he never takes a tool out of the belt.** Veo keeps the belt looking like
-the reference, so a tool pulled from a pouch reappears in the pouch while he
-holds it — two red screwdrivers in the shelved "Rattly Tractor". A tool he uses is a separate prop
-that is not one of the belt tools: the silver wrench (with no wrench in the
-belt — Short 18), or something new like Short 4's gear. Prompt: "the tools in
-his belt stay in his belt the whole time; he never takes one out"; negative:
-`taking a tool from his belt, second screwdriver`.
+**Each tool is in one place at a time** (the user's rule, 2026-12-29). Sprocket may
+use any of his tools, belt tools included. What matters is where the tool is:
+
+| Where the tool is | So it is NOT |
+|---|---|
+| in his hoof | in his belt, on the ground or on the bench |
+| in his belt | in his hoof or anywhere else |
+| on the ground, bench or anywhere else | in his hoof or in his belt |
+
+This replaces the older "he never uses a belt tool" rule, which was stricter than
+the user meant. The problem was two red screwdrivers at once (the shelved "Rattly
+Tractor"), not the tool use.
+
+**How to get it from Veo**, which likes to refill a pouch:
+
+- **Safest:** the start still already has the tool in his hoof and that tool's
+  place in the pouch EMPTY. Prompt: "the red screwdriver is in his hoof; its place
+  in the belt pouch is empty the whole time; there is only ONE red screwdriver".
+- **Taking a tool out or putting it back on screen** is allowed, but riskier: use a
+  start frame and an end frame that each show the right pouch, and step through
+  the change frame by frame. If the pouch refills, paint it out or redo it.
+- **Tools he isn't using** stay in the belt. Prompt: "the other tools stay in his
+  belt". Negative: `second screwdriver, second wrench, duplicate tool`.
 
 Same for Rocco's straw hat and Clover's green overalls — costume, always
 present.
