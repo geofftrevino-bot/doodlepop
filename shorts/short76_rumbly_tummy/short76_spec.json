@@ -38,22 +38,22 @@
       "text": "I must be hungry!",
       "take": [
         4.54,
-        6.08
+        6.12
       ],
       "at": 4.54,
-      "note": "SECRET"
+      "note": "CLASSROOM"
     }
   ],
   "tones": [
     "secret",
     "secret",
-    "secret",
-    "lands secret"
+    "classroom",
+    "lands classroom"
   ],
   "signoff": {
     "file": "short76_vo_nugget_signoff.mp3",
-    "at": 7.653,
-    "note": "Approved secret outro, words at natural speed."
+    "at": 7.673,
+    "note": "Approved classroom outro, words at natural speed."
   },
   "sfx": [
     {
@@ -76,7 +76,7 @@
       "from": 0.0,
       "use": 7.333,
       "start_frame": "short76_still.png",
-      "note": "Accepted first try; dark side edges trimmed and the background held still locally. Sails frozen locally."
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. Sails frozen locally. Last line and outro changed to classroom at the user's request."
     }
   ],
   "tail": {

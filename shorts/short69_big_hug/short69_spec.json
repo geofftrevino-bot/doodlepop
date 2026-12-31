@@ -39,23 +39,23 @@
     {
       "text": "Always ask before hugging!",
       "take": [
-        4.41,
-        6.66
+        4.4,
+        6.64
       ],
-      "at": 4.41,
-      "note": "SECRET"
+      "at": 4.4,
+      "note": "CLASSROOM"
     }
   ],
   "tones": [
     "secret",
     "secret",
-    "secret",
-    "lands secret"
+    "classroom",
+    "lands classroom"
   ],
   "signoff": {
     "file": "short69_vo_clover_signoff.mp3",
-    "at": 7.59,
-    "note": "Approved secret outro, words at natural speed."
+    "at": 7.62,
+    "note": "Approved classroom outro, words at natural speed."
   },
   "sfx": [],
   "music": "audio/theme/theme_sting.mp3",
@@ -72,7 +72,7 @@
       "from": 0.0,
       "use": 7.25,
       "start_frame": "short69_still.png",
-      "note": "Accepted first try; dark side edges trimmed and the background held still locally. Sails frozen locally."
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. Sails frozen locally. Last line and outro changed to classroom at the user's request."
     }
   ],
   "tail": {

@@ -815,6 +815,9 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
   character stands clear of the windmill.
 - **Start an outro with wings and arms down.** Raised wings hide the background, and Veo invents what is
   behind them when they come down (71: extra sunflowers, no barrel).
+- **Compare the character with the approved picture, head to toe, at large size** (68). Veo grew a pink knot on
+  Sprocket's bald head from 1.2s and the checks missed it, because they only looked at joins, mouths and props.
+- **Lesson Shorts land better in classroom than secret** (69, 76: the user asked for the change).
 - **Veo dropped the hay in the barn window as Rocco's hat passed it** (70). Compare first and last frames at
   large size; restored from the first frame.
 - **Outros still drop a prop or turn away after the line** (72: pinecone at 2.9s; 73: turns at 2.7s).
