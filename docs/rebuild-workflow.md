@@ -802,7 +802,7 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 - **All ten Veo clips had 4-5 pixel dark side edges.** Trim before anything else.
 - **Cost:** about 62,000 credits, ~$10.25 for ten including one redo (60).
 
-### Shorts 67-76 (Dec 2026) — fifth batch of ten, test versions
+### Shorts 67-76 (Dec 2026) — fifth batch of ten, all approved
 
 - **Never trim (zoom) an outro whose start picture came from an already trimmed main clip.** The 1% zoom
   shifted every outro, which made the join jump and spoiled the colour matching. Clean only its side

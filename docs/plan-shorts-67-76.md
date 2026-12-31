@@ -2,7 +2,7 @@
 
 Checked for duplicates against Shorts 1-66 and each other. Each has one line before its silent
 action and 12 words or fewer. Every Short starts from an approved scene and an attached pose
-picture (`plan-shorts-67-76.png` shows them). Test versions first; none is final until approved.
+picture (`plan-shorts-67-76.png` shows them). All ten were approved as final on 2026-12-30.
 
 | # | Title | Lead | Scene ref | Pose ref | Lines | Tones, landing last | Lesson | Closest Short, and why it differs |
 |---|---|---|---|---|---|---|---|---|
@@ -46,9 +46,9 @@ Dates would continue weekly from Nov 8, 2027 to Jan 10, 2028.
 
 Approved limit: $15, at most one paid redo per Short. 318,400 credits left; this needs about 74,000.
 
-## Review list (test versions, awaiting approval)
+## Review list (all ten approved as final, 2026-12-30)
 
-Watch `shorts/shortNN_*/shortNN_test.mp4`. Picture and sound were checked by frames and measurement,
+Watch `shorts/shortNN_*/shortNN_final.mp4`. Picture and sound were checked by frames and measurement,
 never by ear or at full speed, so please listen to every voice and the lip sync.
 
 | # | Please look at |

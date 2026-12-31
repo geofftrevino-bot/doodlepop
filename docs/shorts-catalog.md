@@ -90,16 +90,16 @@ the user ("closest existing: Short 14 — different because …").
 | 64 | Clover's Orange Leaf | Clover | fence_flowers | an orange leaf | down it goes | leaves fall in the fall | orange leaf |
 | 65 | Rocco Takes Turns | Rocco (+ Nugget) | windmill_field | you go first | nice hop | taking turns | — |
 | 66 | Sprocket Recycles | Sprocket | barn_ext | is this can trash? | recycle it | old cans become new things | tin can, green bin |
-| 67 | Nugget's Sneeze *(test)* | Nugget (hero) | barn_int, day | my beak feels tickly | ah-choo! | sneeze into your wing | — |
-| 68 | Sprocket's Right Tool *(test)* | Sprocket | workshop_bench | can a hammer turn a screw? | nope! | screws need a screwdriver | hammer, big screw in a wood block |
-| 69 | Clover's Big Hug *(test)* | Clover (+ Nugget) | garden_bench | want a hug? | so cosy | always ask before hugging | — |
-| 70 | Rocco's Warm Scarf *(test)* | Rocco | barn_ext | it's chilly today | nice and toasty | scarves keep us warm | blue scarf |
-| 71 | Nugget on One Foot *(test)* | Nugget (hero) | barn_int, evening | can I stand on one foot? | I did it | wings help (balance) | — |
-| 72 | Clover's Pinecone *(test)* | Clover | fence_flowers | is this pinecone soft? | ooh, prickly | paws help us feel | pinecone |
-| 73 | Sprocket Goes Boing *(test)* | Sprocket | tractor_yard | ready? push it down | boing! | springs bounce right back | big spring on a crate |
-| 74 | Clover's Melting Ice *(test)* | Clover | garden_beds | this ice is cold | it's melting | ice melts into water | ice block on a dish |
-| 75 | Rocco's Heartbeat *(test)* | Rocco | barn_int | I ran so fast | thump, thump | running makes hearts thump | — |
-| 76 | Nugget's Rumbly Tummy *(test)* | Nugget (hero) | fence_lawn | what was that rumble? | it's my tummy | I must be hungry | — |
+| 67 | Nugget's Sneeze | Nugget (hero) | barn_int, day | my beak feels tickly | ah-choo! | sneeze into your wing | — |
+| 68 | Sprocket's Right Tool | Sprocket | workshop_bench | can a hammer turn a screw? | nope! | screws need a screwdriver | hammer, big screw in a wood block |
+| 69 | Clover's Big Hug | Clover (+ Nugget) | garden_bench | want a hug? | so cosy | always ask before hugging | — |
+| 70 | Rocco's Warm Scarf | Rocco | barn_ext | it's chilly today | nice and toasty | scarves keep us warm | blue scarf |
+| 71 | Nugget on One Foot | Nugget (hero) | barn_int, evening | can I stand on one foot? | I did it | wings help (balance) | — |
+| 72 | Clover's Pinecone | Clover | fence_flowers | is this pinecone soft? | ooh, prickly | paws help us feel | pinecone |
+| 73 | Sprocket Goes Boing | Sprocket | tractor_yard | ready? push it down | boing! | springs bounce right back | big spring on a crate |
+| 74 | Clover's Melting Ice | Clover | garden_beds | this ice is cold | it's melting | ice melts into water | ice block on a dish |
+| 75 | Rocco's Heartbeat | Rocco | barn_int | I ran so fast | thump, thump | running makes hearts thump | — |
+| 76 | Nugget's Rumbly Tummy | Nugget (hero) | fence_lawn | what was that rumble? | it's my tummy | I must be hungry | — |
 | ~~21~~ | The Rattly Tractor — **SHELVED** | Sprocket | tractor yard | tractor rattles | tighten a loose bolt | listen for the problem | tractor, screwdriver |
 
 **The Rattly Tractor was shelved (2026-11-12)**: a duplicate of Short 14 (same
@@ -115,28 +115,31 @@ isn't tried a fourth time.
   14, 21); "what is this tool?" (6, 10);
   a pinwheel / breath makes wind (24); magnets (28); heavy and light (32); patching a
   leaky bucket (36); oiling a squeaky gate (40); ramps (43); music on pots (46); traffic lights (50); block towers (55);
-  measuring a plank (60); a string phone (63); recycling a can (66).
+  measuring a plank (60); a string phone (63); recycling a can (66);
+  the right tool / a hammer on a screw (68); a bouncy spring (73).
 - **Rocco:** quiet voice / someone asleep (25); the tractor's sound (11); job lists / routines (9, 15);
   counting down / New Year (22); trying a new food (29); saying sorry (34);
   rain / an umbrella (37); colour patterns (42); morning stretch (47); big and little (53);
-  a lost hat (57); a high five (61); taking turns (65).
+  a lost hat (57); a high five (61); taking turns (65);
+  a scarf on a cold day (70); a thumping heart (75).
 - **Clover:** watering a plant / what plants need (3, 8, 16); naming colours (13);
   measuring how Nugget has grown (23); bees and flowers (27); sharing apples (31);
   smelling a pie (35); caterpillar to butterfly (38); floating (44); rainbows (48); saying thank you (52);
-  dandelion seeds (54); a snail (58); falling leaves (64).
+  dandelion seeds (54); a snail (58); falling leaves (64);
+  asking before a hug (69); a prickly pinecone (72); melting ice (74).
 - **Nugget:** counting carrots (12); sorting bolts (7); flying (17);
   up and down (21); circles / the wagon wheel (26); scared of the dark / a lantern
   (30); puddles and rain (33); shadows (39); grumpy / a big breath (41);
   peekaboo (45); freeze dance (49); washing wings (51); a yawn at bedtime (56);
-  an echo (59); silly faces (62).
+  an echo (59); silly faces (62);
+  sneezing (67); balancing on one foot (71); a rumbly tummy (76).
 - **Any character:** "this is <name>" intros (1–5).
 
 ## Fresh ground (not yet done — starting points, not scripts)
 
-- **Sprocket:** measure twice (a too-short plank); the right tool for the job
-  (a hammer won't turn a screw); fixing something *with* a friend; a fix that
+- **Sprocket:** fixing something *with* a friend; a fix that
   doesn't work the first time.
-- **Rocco:** wind or snow / what to wear.
+- **Rocco:** wind or snow (scarves are done, 70).
 - **Clover:** seasons; planting a seed in a row; how tall is a sunflower (measuring).
 - **Nugget:** shapes other than circles (square, triangle); helping Rocco tidy (sidekick); opposites other than up/down and
   heavy/light (in/out).
