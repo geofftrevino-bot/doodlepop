@@ -1,0 +1,81 @@
+{
+  "title": "Nugget's Sneeze",
+  "status": "TEST, awaiting approval",
+  "character": "nugget",
+  "cast": [
+    "nugget"
+  ],
+  "refs": {
+    "scene": "refs/scenes/nugget_barn_int.png",
+    "pose": "refs/characters/poses/nugget_hero_pose_thinking.png"
+  },
+  "voice": {
+    "name": "Nugget",
+    "id": "wHdWNyHIEKti3ZPcVIFa",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short67_vo_take.mp3",
+  "lines": [
+    {
+      "text": "My beak feels tickly!",
+      "take": [
+        0.19,
+        2.16
+      ],
+      "at": 0.19,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Ah-choo!",
+      "take": [
+        2.96,
+        4.16
+      ],
+      "at": 2.96,
+      "note": "PARTY"
+    },
+    {
+      "text": "Sneeze into your wing!",
+      "take": [
+        5.4,
+        7.08
+      ],
+      "at": 5.4,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "party",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short67_vo_nugget_signoff.mp3",
+    "at": 7.83,
+    "note": "Approved classroom outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short67_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Hero NUGGET feels a tickle and sneezes into his wing. No music."
+  },
+  "notes": "Teaches: sneeze into your arm. See docs/plan-shorts-67-76.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short67_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.5,
+      "start_frame": "short67_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. "
+    }
+  ],
+  "tail": {
+    "clip": "short67_clip_tail.mp4",
+    "use": 3.0,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. "
+  }
+}

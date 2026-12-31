@@ -1,0 +1,81 @@
+{
+  "title": "Clover's Pinecone",
+  "status": "TEST, awaiting approval",
+  "character": "clover",
+  "cast": [
+    "clover"
+  ],
+  "refs": {
+    "scene": "refs/scenes/clover_fence_flowers_v2.png",
+    "pose": "refs/characters/poses/clover_pose_thinking.png"
+  },
+  "voice": {
+    "name": "Clover",
+    "id": "EGiEBftkMhETd6Cyyfyj",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short72_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Is this pinecone soft?",
+      "take": [
+        0.26,
+        2.11
+      ],
+      "at": 0.26,
+      "note": "SECRET"
+    },
+    {
+      "text": "Ooh, prickly!",
+      "take": [
+        3.04,
+        4.91
+      ],
+      "at": 3.04,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Paws help us feel!",
+      "take": [
+        5.04,
+        6.54
+      ],
+      "at": 5.04,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "secret",
+    "classroom",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short72_vo_clover_signoff.mp3",
+    "at": 6.943,
+    "note": "Approved classroom outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short72_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Clover touches a pinecone and finds it prickly. No music."
+  },
+  "notes": "Teaches: the sense of touch. See docs/plan-shorts-67-76.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short72_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.583,
+      "start_frame": "short72_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. Sails frozen locally; the last line's moment slowed a little with smooth in-between frames."
+    }
+  ],
+  "tail": {
+    "clip": "short72_clip_tail.mp4",
+    "use": 3.05,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. Ends before Veo made the pinecone vanish; the closing smile is held a little longer with smooth in-between frames."
+  }
+}

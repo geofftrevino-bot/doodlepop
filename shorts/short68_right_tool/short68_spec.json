@@ -1,0 +1,81 @@
+{
+  "title": "Sprocket's Right Tool",
+  "status": "TEST, awaiting approval",
+  "character": "sprocket",
+  "cast": [
+    "sprocket"
+  ],
+  "refs": {
+    "scene": "refs/scenes/sprocket_workshop_bench_v2.png",
+    "pose": "refs/characters/poses/sprocket_pose_thinking.png"
+  },
+  "voice": {
+    "name": "Sprocket",
+    "id": "7cz9fvECOZ5B0zNWkN2v",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short68_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Can a hammer turn a screw?",
+      "take": [
+        0.24,
+        2.1
+      ],
+      "at": 0.24,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Nope!",
+      "take": [
+        2.86,
+        3.51
+      ],
+      "at": 2.86,
+      "note": "PARTY"
+    },
+    {
+      "text": "Screws need a screwdriver!",
+      "take": [
+        3.74,
+        6.01
+      ],
+      "at": 3.74,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short68_vo_sprocket_signoff.mp3",
+    "at": 7.51,
+    "note": "Approved party outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short68_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Sprocket taps a screw with a hammer and it doesn't work. No music."
+  },
+  "notes": "Teaches: pick the right tool. See docs/plan-shorts-67-76.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short68_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.25,
+      "start_frame": "short68_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. Sails frozen locally."
+    }
+  ],
+  "tail": {
+    "clip": "short68_clip_tail.mp4",
+    "use": 3.2,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. "
+  }
+}

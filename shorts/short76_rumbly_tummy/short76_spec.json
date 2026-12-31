@@ -1,0 +1,87 @@
+{
+  "title": "Nugget's Rumbly Tummy",
+  "status": "TEST, awaiting approval",
+  "character": "nugget",
+  "cast": [
+    "nugget"
+  ],
+  "refs": {
+    "scene": "refs/scenes/nugget_fence_lawn_v2.png",
+    "pose": "refs/characters/poses/nugget_hero_pose_point.png"
+  },
+  "voice": {
+    "name": "Nugget",
+    "id": "wHdWNyHIEKti3ZPcVIFa",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short76_vo_take.mp3",
+  "lines": [
+    {
+      "text": "What was that rumble?",
+      "take": [
+        0.04,
+        1.38
+      ],
+      "at": 0.04,
+      "note": "SECRET"
+    },
+    {
+      "text": "It's my tummy!",
+      "take": [
+        2.44,
+        3.82
+      ],
+      "at": 2.44,
+      "note": "SECRET"
+    },
+    {
+      "text": "I must be hungry!",
+      "take": [
+        4.54,
+        6.08
+      ],
+      "at": 4.54,
+      "note": "SECRET"
+    }
+  ],
+  "tones": [
+    "secret",
+    "secret",
+    "secret",
+    "lands secret"
+  ],
+  "signoff": {
+    "file": "short76_vo_nugget_signoff.mp3",
+    "at": 7.653,
+    "note": "Approved secret outro, words at natural speed."
+  },
+  "sfx": [
+    {
+      "file": "short76_sfx_rumble.mp3",
+      "at": 1.38,
+      "gain_db": -4
+    }
+  ],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short76_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Hero NUGGET hears a rumble and finds it is his tummy. No music."
+  },
+  "notes": "Teaches: a rumbly tummy means you're hungry. See docs/plan-shorts-67-76.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short76_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.333,
+      "start_frame": "short76_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. Sails frozen locally."
+    }
+  ],
+  "tail": {
+    "clip": "short76_clip_tail.mp4",
+    "use": 3.4,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. "
+  }
+}

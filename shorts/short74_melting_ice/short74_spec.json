@@ -1,0 +1,81 @@
+{
+  "title": "Clover's Melting Ice",
+  "status": "TEST, awaiting approval",
+  "character": "clover",
+  "cast": [
+    "clover"
+  ],
+  "refs": {
+    "scene": "refs/scenes/clover_garden_beds_v2.png",
+    "pose": "refs/characters/poses/clover_pose_point.png"
+  },
+  "voice": {
+    "name": "Clover",
+    "id": "EGiEBftkMhETd6Cyyfyj",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short74_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Brr! This ice is cold!",
+      "take": [
+        0.19,
+        2.48
+      ],
+      "at": 0.19,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "It's melting!",
+      "take": [
+        3.36,
+        4.44
+      ],
+      "at": 3.36,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Ice melts into water!",
+      "take": [
+        5.06,
+        6.64
+      ],
+      "at": 5.06,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "classroom",
+    "classroom",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short74_vo_clover_signoff.mp3",
+    "at": 6.958,
+    "note": "Approved classroom outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short74_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Clover holds a dish with an ice block that melts into water. No music."
+  },
+  "notes": "Teaches: ice melts into water. See docs/plan-shorts-67-76.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short74_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.708,
+      "start_frame": "short74_still.png",
+      "note": "The one paid redo (in the first try a second plate appeared). Side edges trimmed, background held still, sails frozen locally."
+    }
+  ],
+  "tail": {
+    "clip": "short74_clip_tail.mp4",
+    "use": 3.15,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. "
+  }
+}
