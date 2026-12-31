@@ -90,6 +90,16 @@ the user ("closest existing: Short 14 — different because …").
 | 64 | Clover's Orange Leaf | Clover | fence_flowers | an orange leaf | down it goes | leaves fall in the fall | orange leaf |
 | 65 | Rocco Takes Turns | Rocco (+ Nugget) | windmill_field | you go first | nice hop | taking turns | — |
 | 66 | Sprocket Recycles | Sprocket | barn_ext | is this can trash? | recycle it | old cans become new things | tin can, green bin |
+| 67 | Nugget's Sneeze *(test)* | Nugget (hero) | barn_int, day | my beak feels tickly | ah-choo! | sneeze into your wing | — |
+| 68 | Sprocket's Right Tool *(test)* | Sprocket | workshop_bench | can a hammer turn a screw? | nope! | screws need a screwdriver | hammer, big screw in a wood block |
+| 69 | Clover's Big Hug *(test)* | Clover (+ Nugget) | garden_bench | want a hug? | so cosy | always ask before hugging | — |
+| 70 | Rocco's Warm Scarf *(test)* | Rocco | barn_ext | it's chilly today | nice and toasty | scarves keep us warm | blue scarf |
+| 71 | Nugget on One Foot *(test)* | Nugget (hero) | barn_int, evening | can I stand on one foot? | I did it | wings help (balance) | — |
+| 72 | Clover's Pinecone *(test)* | Clover | fence_flowers | is this pinecone soft? | ooh, prickly | paws help us feel | pinecone |
+| 73 | Sprocket Goes Boing *(test)* | Sprocket | tractor_yard | ready? push it down | boing! | springs bounce right back | big spring on a crate |
+| 74 | Clover's Melting Ice *(test)* | Clover | garden_beds | this ice is cold | it's melting | ice melts into water | ice block on a dish |
+| 75 | Rocco's Heartbeat *(test)* | Rocco | barn_int | I ran so fast | thump, thump | running makes hearts thump | — |
+| 76 | Nugget's Rumbly Tummy *(test)* | Nugget (hero) | fence_lawn | what was that rumble? | it's my tummy | I must be hungry | — |
 | ~~21~~ | The Rattly Tractor — **SHELVED** | Sprocket | tractor yard | tractor rattles | tighten a loose bolt | listen for the problem | tractor, screwdriver |
 
 **The Rattly Tractor was shelved (2026-11-12)**: a duplicate of Short 14 (same

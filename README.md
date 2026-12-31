@@ -117,6 +117,16 @@ archive/                  superseded takes, old doc versions, exact duplicates
 | 64 | `short64_orange_leaf` | Clover |
 | 65 | `short65_takes_turns` | Rocco |
 | 66 | `short66_recycles` | Sprocket |
+| 67 | `short67_sneeze` | Nugget (test, awaiting approval) |
+| 68 | `short68_right_tool` | Sprocket (test, awaiting approval) |
+| 69 | `short69_big_hug` | Clover (test, awaiting approval) |
+| 70 | `short70_warm_scarf` | Rocco (test, awaiting approval) |
+| 71 | `short71_one_foot` | Nugget (test, awaiting approval) |
+| 72 | `short72_pinecone` | Clover (test, awaiting approval) |
+| 73 | `short73_goes_boing` | Sprocket (test, awaiting approval) |
+| 74 | `short74_melting_ice` | Clover (test, awaiting approval) |
+| 75 | `short75_heartbeat` | Rocco (test, awaiting approval) |
+| 76 | `short76_rumbly_tummy` | Nugget (test, awaiting approval) |
 
 ## Naming convention
 

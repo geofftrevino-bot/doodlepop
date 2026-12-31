@@ -45,3 +45,21 @@ Dates would continue weekly from Nov 8, 2027 to Jan 10, 2028.
 | **Expected** | **about $1.22** | **about $12.20** |
 
 Approved limit: $15, at most one paid redo per Short. 318,400 credits left; this needs about 74,000.
+
+## Review list (test versions, awaiting approval)
+
+Watch `shorts/shortNN_*/shortNN_test.mp4`. Picture and sound were checked by frames and measurement,
+never by ear or at full speed, so please listen to every voice and the lip sync.
+
+| # | Please look at |
+|---|---|
+| 67 | The sneeze at about 3.0-4.1s, behind his wing; a small puff of mist beside it |
+| 68 | The hammer taps at about 2.0-2.5s, and that it stays in his hoof all through |
+| 69 | Clover's paw comes round behind Nugget's head in the hug |
+| 70 | Rocco walks forward and gets bigger during the first line; the hay in the loft window beside his hat was restored |
+| 71 | Outro redone once: Veo had drawn extra sunflowers behind his wings |
+| 72 | The last line's moment and the closing smile are slowed a little |
+| 73 | The spring pops up at about 2.3s with a boing; the closing smile is slowed |
+| 74 | Main clip redone once. Water pours off the dish at about 3.1-4.5s, more than the drips planned |
+| 75 | "Thump, thump!" at about 2.7s, wing on his chest |
+| 76 | The tummy rumble at about 1.4s |

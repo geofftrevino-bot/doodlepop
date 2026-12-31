@@ -52,7 +52,7 @@
   ],
   "signoff": {
     "file": "short71_vo_nugget_signoff.mp3",
-    "at": 6.367,
+    "at": 7.7,
     "note": "Approved party outro, words at natural speed."
   },
   "sfx": [],
@@ -68,14 +68,14 @@
     {
       "clip": "short71_clip_v1_speaking.mp4",
       "from": 0.0,
-      "use": 6.167,
+      "use": 7.5,
       "start_frame": "short71_still.png",
-      "note": "Accepted first try; dark side edges trimmed and the background held still locally. "
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. The still pose after the last line is a little shorter, with smooth in-between frames."
     }
   ],
   "tail": {
     "clip": "short71_clip_tail.mp4",
-    "use": 3.6,
-    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. "
+    "use": 3.15,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. Redone once: the first one started with his wings up, and Veo drew extra sunflowers behind them."
   }
 }
