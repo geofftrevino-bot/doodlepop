@@ -1,0 +1,80 @@
+{
+  "title": "Rocco's Heartbeat",
+  "character": "rocco",
+  "cast": [
+    "rocco"
+  ],
+  "refs": {
+    "scene": "refs/scenes/rocco_barn_int.png",
+    "pose": "refs/characters/poses/rocco_pose_thinking.png"
+  },
+  "voice": {
+    "name": "Rocco",
+    "id": "YaTcUhI4B60lebDaAPcL",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short75_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Phew! I ran so fast!",
+      "take": [
+        0.02,
+        2.5
+      ],
+      "at": 0.02,
+      "note": "PARTY"
+    },
+    {
+      "text": "Thump, thump!",
+      "take": [
+        2.64,
+        3.78
+      ],
+      "at": 2.64,
+      "note": "CLASSROOM"
+    },
+    {
+      "text": "Running makes hearts thump!",
+      "take": [
+        4.1,
+        5.94
+      ],
+      "at": 4.1,
+      "note": "CLASSROOM"
+    }
+  ],
+  "tones": [
+    "party",
+    "classroom",
+    "classroom",
+    "lands classroom"
+  ],
+  "signoff": {
+    "file": "short75_vo_rocco_signoff.mp3",
+    "at": 6.693,
+    "note": "Approved classroom outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short75_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Rocco catches his breath and feels his heart thump. No music."
+  },
+  "notes": "Teaches: running makes your heart beat faster. See docs/plan-shorts-67-76.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short75_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 6.333,
+      "start_frame": "short75_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. "
+    }
+  ],
+  "tail": {
+    "clip": "short75_clip_tail.mp4",
+    "use": 3.5,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. "
+  }
+}

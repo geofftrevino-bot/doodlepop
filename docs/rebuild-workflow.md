@@ -801,3 +801,23 @@ stage speaking moments face-to-camera and give the pass a voice-only track.
 - **Check the final frame for a half-closed blink** (63, 64).
 - **All ten Veo clips had 4-5 pixel dark side edges.** Trim before anything else.
 - **Cost:** about 62,000 credits, ~$10.25 for ten including one redo (60).
+
+### Shorts 67-76 (Dec 2026) — fifth batch of ten, all approved
+
+- **Never trim (zoom) an outro whose start picture came from an already trimmed main clip.** The 1% zoom
+  shifted every outro, which made the join jump and spoiled the colour matching. Clean only its side
+  edges (`fillborders` smear), then the outro lines up to a tenth of a pixel.
+- **Colour matching used to lift black pupils to brown** (about 30 levels). It is now fitted on softened
+  pictures with dark, middle and bright tones counting alike: about 3 levels.
+- **Whatever hasn't moved since the join keeps the main clip's own texture** (`lock_background.py`), so
+  joins now measure 0.2 where 0.5-1 was normal.
+- **Bits of an ear beside the sails** (69, 74): give `--clear-frames A,B`, main frames in which the
+  character stands clear of the windmill.
+- **Start an outro with wings and arms down.** Raised wings hide the background, and Veo invents what is
+  behind them when they come down (71: extra sunflowers, no barrel).
+- **Compare the character with the approved picture, head to toe, at large size** (68). Veo grew a pink knot on
+  Sprocket's bald head from 1.2s and the checks missed it, because they only looked at joins, mouths and props.
+- **Lesson Shorts land better in classroom than secret** (69, 76: the user asked for the change).
+- **Veo dropped the hay in the barn window as Rocco's hat passed it** (70). Compare first and last frames at
+  large size; restored from the first frame.
+- **Outros still drop a prop or turn away after the line** (72: pinecone at 2.9s; 73: turns at 2.7s).

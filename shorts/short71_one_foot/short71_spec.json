@@ -1,0 +1,80 @@
+{
+  "title": "Nugget on One Foot",
+  "character": "nugget",
+  "cast": [
+    "nugget"
+  ],
+  "refs": {
+    "scene": "refs/scenes/nugget_barn_int.png",
+    "pose": "refs/characters/poses/nugget_hero_pose_proud.png"
+  },
+  "voice": {
+    "name": "Nugget",
+    "id": "wHdWNyHIEKti3ZPcVIFa",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short71_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Can I stand on one foot?",
+      "take": [
+        0.29,
+        2.16
+      ],
+      "at": 0.29,
+      "note": "SECRET"
+    },
+    {
+      "text": "I did it!",
+      "take": [
+        2.74,
+        3.84
+      ],
+      "at": 2.74,
+      "note": "PARTY"
+    },
+    {
+      "text": "Wings help!",
+      "take": [
+        4.92,
+        5.98
+      ],
+      "at": 4.92,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "secret",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short71_vo_nugget_signoff.mp3",
+    "at": 7.7,
+    "note": "Approved party outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short71_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Hero NUGGET balances on one foot with his wings out. No music."
+  },
+  "notes": "Teaches: arms out helps you balance. See docs/plan-shorts-67-76.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short71_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.5,
+      "start_frame": "short71_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. The still pose after the last line is a little shorter, with smooth in-between frames."
+    }
+  ],
+  "tail": {
+    "clip": "short71_clip_tail.mp4",
+    "use": 3.15,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. Redone once: the first one started with his wings up, and Veo drew extra sunflowers behind them."
+  }
+}

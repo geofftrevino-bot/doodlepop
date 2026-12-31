@@ -11,6 +11,8 @@ outro starts from. The background of the main clip's first
 frame is used for every frame of both clips; only the characters, their moving props and a thin
 rim round them come from Veo. The outro's colours are matched to the main clip first.
   --windmill  hub and sail length in 1080x1920 pixels: turning sails are recognised and stilled
+  --clear-frames  A,B: main frames in which the character stands clear of the windmill; the sky behind
+              him is taken from those (use it when bits of an ear or a hat are left beside the sails)
   --keep      a box in which every change is part of the story (a lamp, a second character, a
               prop). Without it, only what touches the lead character is kept, and anything
               else that moves is listed and stilled.
@@ -55,11 +57,22 @@ def terms(x):
 
 def colour_map(src, dst):
     """Smooth colour change that turns the outro's first frame into the main clip's matching frame."""
-    s = slice(None, None, 4)
-    A, y = terms(src[s, s]), dst[s, s].reshape(-1, 3).astype(np.float32)
-    w = np.linalg.lstsq(A, y, rcond=None)[0]
-    ok = np.abs(A @ w - y).max(1) < 20
-    return np.linalg.lstsq(A[ok], y[ok], rcond=None)[0]
+    # Fitted on softened pictures, with dark, middle and bright tones counting alike: on the sharp
+    # pictures Veo's redrawn texture bent the fit and lifted black pupils to brown (Shorts 67-76).
+    s = slice(2, None, 4)
+    a, y = (blur(q.astype(np.float32), 3)[s, s].reshape(-1, 3) for q in (src, dst))
+    A = terms(a)
+    same = np.zeros((10, 3), np.float32)
+    same[1, 0] = same[2, 1] = same[3, 2] = 255        # "change nothing", which the fit starts from
+    tone = np.minimum(a.max(1) // 32, 7).astype(int)
+    w, ok = same, np.abs(a - y).max(1) < 25
+    for _ in range(3):
+        k = 1 / np.bincount(tone[ok], minlength=8).clip(ok.sum() * .03)[tone]
+        k = np.sqrt(k / k[ok].mean())[ok, None]
+        G = A[ok] * k
+        w = same + np.linalg.solve(G.T @ G + 1e-4 * ok.sum() * np.eye(10), G.T @ ((y[ok] - A[ok] @ same) * k))
+        ok = np.abs(A @ w - y).max(1) < 12
+    return w.astype(np.float32)
 
 
 def recolour(f, w):
@@ -270,18 +283,34 @@ def lock(a):
             q[big(blur(mill.skin[bins(g)], 1.5) > .4)] = np.nan
         ok = big(near) & (np.sum(~np.isnan(stack[..., 0]), 0) >= 6)
         PF[ys, xs][ok] = np.nanmedian(stack[:, ok], 0)
+        if a.clear_frames:                 # frames in which he stands away from the sails show what is behind him
+            clear = np.stack([f[ys, xs] for f in M[a.clear_frames[0]:a.clear_frames[1]]])
+            yy, xx = np.mgrid[:mill.disc.shape[0], :mill.disc.shape[1]]
+            far = np.hypot(xx - mill.c[0], yy - mill.c[1])
+            sky = (far > .7 * mill.r) & (far < mill.r + 10)                       # a little past the sails, or an outline stays
+            pale = mill.P.min(2) > .72 * mill.P.max(2)                             # white: cloud or ear, never sail
+            sky &= pale | (cv2.dilate((mill.A > 0).astype(np.uint8), ell(3)) == 0)  # the still sails themselves stay
+            PF[ys, xs][big(sky | near)] = np.median(clear[:, big(sky | near)], 0)
         P = half(PF)
         ms, first, others = masks(S, P, Windmill(P, S[:a.sail_frames], *a.windmill), a.keep, len(M), a.scenery, clean=True)
     os.makedirs(a.out, exist_ok=True)
     thumbs = []
     DF = cv2.resize(D, size)
+    T0 = recolour(T[0], w)
+    join = M[j].astype(np.float32) - T0
     ex = ThreadPoolExecutor(6)
+
+    def carried(t):
+        """Recoloured outro frame; whatever hasn't moved since the join keeps the main clip's own texture."""
+        q = blur(np.abs(T[t].astype(np.float32) - T[0]).max(2), 4)
+        q = np.clip((9 - q) / 5, 0, 1)[..., None]
+        return recolour(T[t], w) + DF * ease(t) * (1 - q) + join * q
     for name, F, off in (("main", M, 0), ("tail", T, len(M))):
         p = None if a.preview else writer(f"{a.out}/{name}_locked.mp4")
 
         def one(t):
             al = cv2.resize(blur(ms[off + t].astype(np.float32), 3), size)[..., None]
-            f = F[t].astype(np.float32) if name == "main" else recolour(F[t], w) + DF * ease(t)
+            f = F[t].astype(np.float32) if name == "main" else carried(t)
             return f, np.clip(PF + (f - PF) * al + .5, 0, 255).astype(np.uint8)
         hop = 6 if a.preview else 1
         steps = sorted({*range(0, len(F), hop), len(F) - 1})
@@ -339,7 +368,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("lock"); p.add_argument("main"); p.add_argument("tail"); p.add_argument("--out", required=True)
-    p.add_argument("--windmill", type=ints(3)); p.add_argument("--keep", type=ints(4), action="append", default=[])
+    p.add_argument("--clear-frames", type=ints(2)); p.add_argument("--windmill", type=ints(3)); p.add_argument("--keep", type=ints(4), action="append", default=[])
     p.add_argument("--scenery", type=ints(4), action="append", default=[])
     p.add_argument("--join", type=int, help="main clip frame the outro starts from (found by itself if left out)")
     p.add_argument("--preview", action="store_true", help="half size, only the sheet, no videos")

@@ -1,0 +1,80 @@
+{
+  "title": "Rocco's Warm Scarf",
+  "character": "rocco",
+  "cast": [
+    "rocco"
+  ],
+  "refs": {
+    "scene": "refs/scenes/rocco_barn_ext_v2.png",
+    "pose": "refs/characters/poses/rocco_pose_proud.png"
+  },
+  "voice": {
+    "name": "Rocco",
+    "id": "YaTcUhI4B60lebDaAPcL",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short70_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Brr! It's chilly today!",
+      "take": [
+        0.24,
+        2.76
+      ],
+      "at": 0.24,
+      "note": "PARTY"
+    },
+    {
+      "text": "Nice and toasty!",
+      "take": [
+        3.04,
+        4.71
+      ],
+      "at": 3.04,
+      "note": "PARTY"
+    },
+    {
+      "text": "Scarves keep us warm!",
+      "take": [
+        5.34,
+        7.26
+      ],
+      "at": 5.34,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "party",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short70_vo_rocco_signoff.mp3",
+    "at": 7.863,
+    "note": "Approved party outro, words at natural speed."
+  },
+  "sfx": [],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short70_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Rocco shivers and snuggles into a blue scarf. No music."
+  },
+  "notes": "Teaches: dress warmly when it's cold. See docs/plan-shorts-67-76.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short70_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.583,
+      "start_frame": "short70_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. Sails frozen and the hay in the loft window kept locally."
+    }
+  ],
+  "tail": {
+    "clip": "short70_clip_tail.mp4",
+    "use": 3.6,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. "
+  }
+}

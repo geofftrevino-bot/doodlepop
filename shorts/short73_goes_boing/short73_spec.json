@@ -1,0 +1,96 @@
+{
+  "title": "Sprocket Goes Boing",
+  "character": "sprocket",
+  "cast": [
+    "sprocket"
+  ],
+  "refs": {
+    "scene": "refs/scenes/sprocket_tractor_yard_v2.png",
+    "pose": "refs/characters/poses/sprocket_pose_point.png"
+  },
+  "voice": {
+    "name": "Sprocket",
+    "id": "7cz9fvECOZ5B0zNWkN2v",
+    "model": "eleven_v4, toned takes fitted to Veo's mouth"
+  },
+  "take": "short73_vo_take.mp3",
+  "lines": [
+    {
+      "text": "Ready?",
+      "take": [
+        0.26,
+        0.78
+      ],
+      "at": 0.26,
+      "note": "PARTY"
+    },
+    {
+      "text": "Push it down!",
+      "take": [
+        0.96,
+        2.06
+      ],
+      "at": 0.96,
+      "note": "PARTY"
+    },
+    {
+      "text": "Boing!",
+      "take": [
+        2.78,
+        3.62
+      ],
+      "at": 2.78,
+      "note": "PARTY"
+    },
+    {
+      "text": "Springs bounce right back!",
+      "take": [
+        4.06,
+        6.04
+      ],
+      "at": 4.06,
+      "note": "PARTY"
+    }
+  ],
+  "tones": [
+    "party",
+    "party",
+    "party",
+    "party",
+    "lands party"
+  ],
+  "signoff": {
+    "file": "short73_vo_sprocket_signoff.mp3",
+    "at": 7.49,
+    "note": "Approved party outro, words at natural speed."
+  },
+  "sfx": [
+    {
+      "file": "short73_sfx_boing.mp3",
+      "at": 2.33,
+      "gain_db": -6
+    }
+  ],
+  "music": "audio/theme/theme_sting.mp3",
+  "keep_dynamics": true,
+  "video": {
+    "start_frame": "short73_still.png",
+    "model": "veo-3.1-lite-generate-001",
+    "description": "Sprocket pushes a big spring down and it pops back up. No music."
+  },
+  "notes": "Teaches: springs push back. See docs/plan-shorts-67-76.md for the duplicate check.",
+  "shots": [
+    {
+      "clip": "short73_clip_v1_speaking.mp4",
+      "from": 0.0,
+      "use": 7.25,
+      "start_frame": "short73_still.png",
+      "note": "Accepted first try; dark side edges trimmed and the background held still locally. Sails frozen locally."
+    }
+  ],
+  "tail": {
+    "clip": "short73_clip_tail.mp4",
+    "use": 3.0,
+    "note": "Lite, silent; starts from the main clip's last frame, background held still locally. Ends before Sprocket turns away; the closing smile is held a little longer with smooth in-between frames."
+  }
+}
